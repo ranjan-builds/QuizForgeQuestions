@@ -14,7 +14,7 @@
     "questionCount": 50,
     "difficulty": "Hard",
     "format": "single_select",
-    "timerMinutes": 10,
+    "timerMinutes": 15,
     "includeExplanations": true,
     "includeHints": true,
     "includeLabels": true,
