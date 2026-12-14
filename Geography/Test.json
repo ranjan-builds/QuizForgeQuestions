@@ -1,0 +1,92 @@
+{
+  "id": "quiz_gk5m8p2a_k7x9q",
+  "title": "सामान्य ज्ञान क्विज",
+  "subject": "सामान्य ज्ञान",
+  "topic": "General Knowledge",
+  "difficulty": "Medium",
+  "language": "Hindi",
+  "config": {
+    "subject": "सामान्य ज्ञान",
+    "customSubject": "",
+    "topic": "General Knowledge",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 5,
+    "difficulty": "Medium",
+    "format": "single_select",
+    "timerMinutes": 3,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "भारत का पहला राष्ट्रीय उद्यान कौन-सा है?",
+      "explanation": "जिम कॉर्बेट राष्ट्रीय उद्यान की स्थापना 1936 में हुई थी। इसे पहले हैली नेशनल पार्क कहा जाता था।",
+      "hint": "यह उत्तराखंड में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "General Knowledge",
+      "reference": "",
+      "options": ["काजीरंगा राष्ट्रीय उद्यान", "जिम कॉर्बेट राष्ट्रीय उद्यान", "गिर राष्ट्रीय उद्यान", "कान्हा राष्ट्रीय उद्यान"],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "भारतीय संविधान में मौलिक कर्तव्य किस संविधान संशोधन द्वारा जोड़े गए थे?",
+      "explanation": "42वें संविधान संशोधन अधिनियम, 1976 द्वारा संविधान में मौलिक कर्तव्य जोड़े गए थे।",
+      "hint": "इसे लघु संविधान भी कहा जाता है।",
+      "difficulty": "Medium",
+      "topic": "General Knowledge",
+      "reference": "",
+      "options": ["44वाँ संशोधन", "52वाँ संशोधन", "42वाँ संशोधन", "61वाँ संशोधन"],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "भारत में श्वेत क्रांति के जनक किसे कहा जाता है?",
+      "explanation": "डॉ. वर्गीज कुरियन ने भारत में दुग्ध उत्पादन और सहकारी डेयरी आंदोलन को बढ़ावा देने में महत्वपूर्ण भूमिका निभाई।",
+      "hint": "वे अमूल डेयरी आंदोलन से जुड़े थे।",
+      "difficulty": "Medium",
+      "topic": "General Knowledge",
+      "reference": "",
+      "options": ["डॉ. वर्गीज कुरियन", "एम. एस. स्वामीनाथन", "नॉर्मन बोरलॉग", "होमी जहाँगीर भाभा"],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "किस भारतीय राज्य को मसालों का बगीचा कहा जाता है?",
+      "explanation": "केरल में काली मिर्च, इलायची, दालचीनी और अन्य मसालों का व्यापक उत्पादन होता है।",
+      "hint": "यह भारत के दक्षिण-पश्चिमी तट पर स्थित है।",
+      "difficulty": "Medium",
+      "topic": "General Knowledge",
+      "reference": "",
+      "options": ["असम", "केरल", "पंजाब", "राजस्थान"],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "भारत का पहला उपग्रह आर्यभट्ट किस वर्ष अंतरिक्ष में प्रक्षेपित किया गया था?",
+      "explanation": "आर्यभट्ट उपग्रह को 19 अप्रैल 1975 को सोवियत संघ की सहायता से प्रक्षेपित किया गया था।",
+      "hint": "यह 1970 के दशक के मध्य की घटना है।",
+      "difficulty": "Medium",
+      "topic": "General Knowledge",
+      "reference": "",
+      "options": ["1972", "1974", "1976", "1975"],
+      "correctAnswer": 3
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-14T14:14:00Z"
+}
