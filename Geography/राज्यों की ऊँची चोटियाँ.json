@@ -1,0 +1,1052 @@
+{
+  "id": "quiz_g7m2k9p4_a8xq1",
+  "title": "राज्यों की ऊँची चोटियाँ",
+  "subject": "Geography",
+  "topic": "State highest peaks & north-east hills",
+  "difficulty": "Medium",
+  "language": "Hindi",
+  "config": {
+    "subject": "Geography",
+    "customSubject": "",
+    "topic": "State highest peaks & north-east hills",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 60,
+    "difficulty": "Medium",
+    "format": "single_select",
+    "timerMinutes": 20,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "केरल की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "अनामुडी केरल की सबसे ऊँची चोटी है। इसकी ऊँचाई लगभग 2,695 मीटर है और यह पश्चिमी घाट में स्थित है।",
+      "hint": "यह एराविकुलम राष्ट्रीय उद्यान के क्षेत्र में है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "अगस्त्यमलाई",
+        "अनामुडी (Anamudi)",
+        "चेम्ब्रा पीक",
+        "पोनमुडी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "तमिलनाडु की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "डोड्डाबेट्टा नीलगिरि पर्वतमाला में स्थित है और तमिलनाडु की सबसे ऊँची चोटी है।",
+      "hint": "यह ऊटी के निकट स्थित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "डोड्डाबेट्टा (Doddabetta)",
+        "मुकुर्थी",
+        "अनामुडी",
+        "कोल्लीमलाई"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "कर्नाटक की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "मुल्लयनगिरि कर्नाटक की सबसे ऊँची चोटी है। यह चिकमगलूर जिले के बाबा बुदनगिरि क्षेत्र में स्थित है।",
+      "hint": "इसका नाम मुल्लप्पा स्वामी से जुड़ी स्थानीय मान्यता से संबंधित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "कुद्रेमुख",
+        "ताडियांडामोल",
+        "मुल्लयनगिरि (Mullayanagiri)",
+        "बाबा बुदनगिरि"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "महाराष्ट्र की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "कलसूबाई महाराष्ट्र की सबसे ऊँची चोटी है। यह सह्याद्रि या पश्चिमी घाट में स्थित है।",
+      "hint": "यह अहमदनगर जिले के अकोले क्षेत्र में है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "साल्हेर",
+        "हरिश्चंद्रगढ़",
+        "महाबलेश्वर",
+        "कलसूबाई (Kalsubai)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "राजस्थान की सबसे ऊँची चोटी गुरु शिखर किस पर्वतीय क्षेत्र में स्थित है?",
+      "explanation": "गुरु शिखर अरावली पर्वतमाला की सबसे ऊँची चोटी है। यह माउंट आबू के निकट स्थित है।",
+      "hint": "यह राजस्थान के प्रसिद्ध पर्वतीय पर्यटन स्थल के पास है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "विंध्याचल",
+        "अरावली",
+        "सतपुड़ा",
+        "पश्चिमी घाट"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "मध्य प्रदेश की सबसे ऊँची चोटी धूपगढ़ किस पर्वतीय क्षेत्र में स्थित है?",
+      "explanation": "धूपगढ़ मध्य प्रदेश की सबसे ऊँची चोटी है। यह सतपुड़ा की महादेव पहाड़ियों में स्थित है।",
+      "hint": "यह पचमढ़ी के निकट है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "मैकाल",
+        "विंध्य",
+        "महादेव पहाड़ियाँ",
+        "अरावली"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "गोवा की सबसे ऊँची चोटी के रूप में सामान्यतः किसे जाना जाता है?",
+      "explanation": "संसोगोर को गोवा की सबसे ऊँची चोटी माना जाता है। यह पश्चिमी घाट में स्थित है।",
+      "hint": "इसका नाम गोवा के सत्तारी क्षेत्र से जुड़ा है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "संसोगोर (Sonsogor)",
+        "दूधसागर",
+        "चोरला",
+        "अंजुनेम"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश की सबसे ऊँची चोटी के रूप में किस चोटी का उल्लेख किया जाता है?",
+      "explanation": "अरमा कोंडा, जिसे सीताम्मा कोंडा भी कहा जाता है, आंध्र प्रदेश की सबसे ऊँची चोटी मानी जाती है।",
+      "hint": "यह पूर्वी घाट में विशाखापत्तनम क्षेत्र के पर्वतीय भाग में है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "महेंद्रगिरि",
+        "नल्लामाला",
+        "शेषाचलम",
+        "अरमा कोंडा (Arma Konda)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "तेलंगाना की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "डोली गुट्टा तेलंगाना की सबसे ऊँची चोटी है। यह जयशंकर भूपालपल्ली जिले में स्थित है।",
+      "hint": "इसके नाम में 'गुट्टा' शब्द आता है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "अनंतगिरि",
+        "डोली गुट्टा (Doli Gutta)",
+        "भुवनगिरि",
+        "नारायणगिरि"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की सबसे ऊँची चोटी गौरलाटा किस जिले में स्थित है?",
+      "explanation": "गौरलाटा को छत्तीसगढ़ की सबसे ऊँची चोटी माना जाता है। यह बलरामपुर-रामानुजगंज जिले के सामरी क्षेत्र में है।",
+      "hint": "यह राज्य के उत्तरी भाग में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "बस्तर",
+        "कांकेर",
+        "बलरामपुर-रामानुजगंज",
+        "रायगढ़"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "झारखंड की सबसे ऊँची चोटी पारसनाथ किस पर्वतीय क्षेत्र से संबंधित है?",
+      "explanation": "पारसनाथ पहाड़ी झारखंड की सबसे ऊँची चोटी है। यह गिरिडीह जिले में स्थित जैन तीर्थस्थल भी है।",
+      "hint": "इस पहाड़ी का संबंध जैन तीर्थंकरों से है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "राजमहल पहाड़ियाँ",
+        "दलमा पहाड़ियाँ",
+        "नेतरहाट पठार",
+        "पारसनाथ पहाड़ी"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "ओडिशा की सबसे ऊँची चोटी देवमाली किस पर्वतमाला में स्थित है?",
+      "explanation": "देवमाली ओडिशा की सबसे ऊँची चोटी है। यह कोरापुट जिले में पूर्वी घाट का हिस्सा है।",
+      "hint": "यह कोरापुट क्षेत्र में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "पूर्वी घाट",
+        "पश्चिमी घाट",
+        "अरावली",
+        "सतपुड़ा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "बिहार की सबसे ऊँची चोटी सोमेश्वर पहाड़ी किस क्षेत्र में स्थित है?",
+      "explanation": "सोमेश्वर पहाड़ी बिहार के पश्चिम चंपारण जिले में नेपाल सीमा के निकट है।",
+      "hint": "यह वाल्मीकि टाइगर रिजर्व के आसपास के पहाड़ी क्षेत्र में है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "कैमूर",
+        "राजगीर",
+        "सोमेश्वर पहाड़ी",
+        "बराबर पहाड़ियाँ"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "उत्तर प्रदेश की सबसे ऊँची चोटी के रूप में किस पहाड़ी का उल्लेख किया जाता है?",
+      "explanation": "सोनकर पहाड़ी को उत्तर प्रदेश की सबसे ऊँची चोटी के रूप में सामान्यतः उद्धृत किया जाता है।",
+      "hint": "यह सोनभद्र जिले के दक्षिणी पठारी क्षेत्र में है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "चुनार पहाड़ी",
+        "सोनकर पहाड़ी",
+        "गोवर्धन पहाड़ी",
+        "बरुआसागर पहाड़ी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "हरियाणा की सबसे ऊँची पहाड़ी चोटी करोह किस पर्वतीय क्षेत्र में स्थित है?",
+      "explanation": "करोह चोटी हरियाणा के मोरनी क्षेत्र में है। यह शिवालिक पहाड़ियों का हिस्सा है।",
+      "hint": "यह पंचकूला जिले के मोरनी के पास है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "अरावली",
+        "विंध्य",
+        "धौलाधार",
+        "शिवालिक"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "पंजाब की सबसे ऊँची पहाड़ी चोटी के रूप में किस क्षेत्र का उल्लेख किया जाता है?",
+      "explanation": "पंजाब में शिवालिक पहाड़ी क्षेत्र की ऊँची पहाड़ियों का उल्लेख किया जाता है; किसी एक सर्वमान्य नामित सर्वोच्च चोटी पर स्रोतों में एकरूपता नहीं है।",
+      "hint": "यह प्रश्न पंजाब के शिवालिक पहाड़ी क्षेत्र से संबंधित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "शिवालिक क्षेत्र की ऊँची पहाड़ियाँ",
+        "धौलाधार",
+        "पीर पंजाल",
+        "जास्कर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश की सबसे ऊँची चोटी रियो पुरग्यिल किस जिले में स्थित है?",
+      "explanation": "रियो पुरग्यिल हिमाचल प्रदेश की सबसे ऊँची चोटी है। यह किन्नौर जिले में तिब्बत सीमा के निकट है।",
+      "hint": "यह जिला सतलुज घाटी और भारत-तिब्बत सीमा के लिए प्रसिद्ध है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "कुल्लू",
+        "चंबा",
+        "किन्नौर",
+        "लाहौल-स्पीति"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "उत्तराखंड की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "नंदा देवी उत्तराखंड की सबसे ऊँची चोटी है। इसकी ऊँचाई लगभग 7,816 मीटर है।",
+      "hint": "इस चोटी के नाम पर एक प्रसिद्ध राष्ट्रीय उद्यान भी है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "कामेत",
+        "त्रिशूल",
+        "चौखंबा",
+        "नंदा देवी"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "सिक्किम की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "कंचनजंघा सिक्किम की सबसे ऊँची चोटी है। यह भारत और नेपाल की सीमा पर स्थित है।",
+      "hint": "इसका नाम पाँच खजानों के अर्थ से जुड़ा है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "कंचनजंघा",
+        "पौहुनरी",
+        "सिनीओल्चू",
+        "काब्रू"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "पश्चिम बंगाल की सबसे ऊँची चोटी संदकफू किस पर्वत क्षेत्र में स्थित है?",
+      "explanation": "संदकफू पश्चिम बंगाल की सबसे ऊँची चोटी है। यह सिंगालीला पर्वतमाला में भारत-नेपाल सीमा के निकट है।",
+      "hint": "यहाँ से कंचनजंघा और एवरेस्ट समूह के पर्वतों का दृश्य मिलता है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "दार्जिलिंग हिमालय",
+        "सिंगालीला पर्वतमाला",
+        "जलपाईगुड़ी पहाड़ियाँ",
+        "राजमहल पहाड़ियाँ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "अरुणाचल प्रदेश की सबसे ऊँची चोटी के रूप में किसका उल्लेख किया जाता है?",
+      "explanation": "कांग्टो को अरुणाचल प्रदेश की सबसे ऊँची चोटी माना जाता है। यह पूर्वी हिमालय में भारत-चीन सीमा के निकट है।",
+      "hint": "इसकी ऊँचाई सात हजार मीटर से अधिक है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "गोरोचेन",
+        "न्येगी कांगसांग",
+        "कांग्टो (Kangto)",
+        "तवांग पीक"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "नागालैंड की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "सरामती नागालैंड की सबसे ऊँची चोटी है। यह भारत-म्यांमार सीमा के निकट है।",
+      "hint": "यह किफिरे जिले के पास स्थित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "जाफू",
+        "माउंट इसो",
+        "कोहिमा पीक",
+        "सरामती (Saramati)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "मिजोरम की सबसे ऊँची चोटी फावंगपुई किस नाम से भी जानी जाती है?",
+      "explanation": "फावंगपुई को ब्लू माउंटेन भी कहा जाता है। यह मिजोरम की सबसे ऊँची चोटी है।",
+      "hint": "इसके अंग्रेजी नाम में रंग का उल्लेख है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "ब्लू माउंटेन",
+        "रेड माउंटेन",
+        "ग्रीन पीक",
+        "व्हाइट हिल"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "मेघालय की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "शिलांग पीक मेघालय की सबसे ऊँची चोटी है। यह शिलांग शहर के निकट स्थित है।",
+      "hint": "यह राज्य की राजधानी के पास एक प्रसिद्ध दर्शनीय स्थल है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "लुम सोहपेटबनेंग",
+        "शिलांग पीक",
+        "नोक्रेक",
+        "लुम डिंगिए"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "त्रिपुरा की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "बेतलिंगछिप त्रिपुरा की सबसे ऊँची चोटी है। यह जम्पुई पहाड़ियों में स्थित है।",
+      "hint": "यह त्रिपुरा के उत्तर-पूर्वी पहाड़ी क्षेत्र में है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "देवतमुरा",
+        "अथरमुड़ा",
+        "बेतलिंगछिप (Betlingchhip)",
+        "लॉन्गतराई"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "असम की कार्बी आंगलोंग पहाड़ियों की सबसे ऊँची चोटी कौन-सी है?",
+      "explanation": "सिंहासन चोटी कार्बी आंगलोंग पहाड़ी क्षेत्र की प्रमुख ऊँची चोटी है।",
+      "hint": "इसका नाम एक राजसी आसन से मिलता-जुलता है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "सिंहासन (Singhasan)",
+        "नीलाचल",
+        "चंद्रनाथ",
+        "भुवन पहाड़ी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "उत्तर-पूर्व भारत की पटकाई पहाड़ियाँ मुख्यतः किस देश के साथ भारत की सीमा के निकट फैली हैं?",
+      "explanation": "पटकाई पहाड़ियाँ भारत के उत्तर-पूर्व में भारत-म्यांमार सीमा के साथ फैली हैं।",
+      "hint": "यह देश भारत के पूर्व में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "नेपाल",
+        "भूटान",
+        "बांग्लादेश",
+        "म्यांमार"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "नागा पहाड़ियाँ मुख्यतः किस राज्य में स्थित हैं?",
+      "explanation": "नागा पहाड़ियाँ मुख्य रूप से नागालैंड में फैली हैं और आगे म्यांमार की ओर विस्तृत होती हैं।",
+      "hint": "इस राज्य की राजधानी कोहिमा है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "मणिपुर",
+        "नागालैंड",
+        "मेघालय",
+        "त्रिपुरा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "मिजो या लुशाई पहाड़ियाँ किस राज्य में स्थित हैं?",
+      "explanation": "लुशाई पहाड़ियाँ मिजोरम के प्रमुख पर्वतीय भाग का निर्माण करती हैं।",
+      "hint": "इस राज्य की राजधानी आइजोल है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "असम",
+        "त्रिपुरा",
+        "मिजोरम",
+        "मेघालय"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "गारो, खासी और जयंतिया पहाड़ियाँ किस राज्य के प्रमुख भौतिक विभाग हैं?",
+      "explanation": "गारो, खासी और जयंतिया पहाड़ियाँ मेघालय पठार के प्रमुख भाग हैं।",
+      "hint": "इस राज्य की राजधानी शिलांग है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "मेघालय",
+        "असम",
+        "नागालैंड",
+        "मणिपुर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "मेघालय की तीन प्रमुख पहाड़ी श्रेणियों में सबसे पश्चिमी श्रेणी कौन-सी है?",
+      "explanation": "गारो पहाड़ियाँ मेघालय के पश्चिमी भाग में हैं। इनके पूर्व में खासी और फिर जयंतिया पहाड़ियाँ आती हैं।",
+      "hint": "इस श्रेणी का नाम गारो जनजाति से जुड़ा है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "जयंतिया",
+        "खासी",
+        "मिकिर",
+        "गारो"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "मेघालय पठार का कौन-सा भाग शिलांग शहर के आसपास स्थित है?",
+      "explanation": "खासी पहाड़ियाँ शिलांग और उसके आसपास के क्षेत्र में फैली हैं।",
+      "hint": "यह गारो और जयंतिया पहाड़ियों के बीच का भाग है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "गारो पहाड़ियाँ",
+        "खासी पहाड़ियाँ",
+        "जयंतिया पहाड़ियाँ",
+        "पटकोई पहाड़ियाँ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "जयंतिया पहाड़ियाँ मेघालय के किस भाग में स्थित हैं?",
+      "explanation": "जयंतिया पहाड़ियाँ मेघालय के पूर्वी भाग में स्थित हैं।",
+      "hint": "यह खासी पहाड़ियों के पूर्व में है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "पश्चिमी",
+        "दक्षिणी",
+        "पूर्वी",
+        "उत्तरी"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "बरैल पर्वतमाला मुख्यतः उत्तर-पूर्व भारत के किन राज्यों के क्षेत्रों में फैली है?",
+      "explanation": "बरैल पर्वतमाला असम, नागालैंड और मणिपुर के सीमावर्ती पहाड़ी क्षेत्रों से जुड़ी है।",
+      "hint": "इस पर्वतमाला का नाम असम के एक पहाड़ी क्षेत्र से भी जुड़ा है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "असम, नागालैंड और मणिपुर",
+        "मेघालय, त्रिपुरा और मिजोरम",
+        "सिक्किम, अरुणाचल और असम",
+        "मिजोरम, मेघालय और नागालैंड"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "मणिपुर घाटी के चारों ओर मुख्यतः किस प्रकार की स्थलाकृति पाई जाती है?",
+      "explanation": "मणिपुर की मध्यवर्ती घाटी चारों ओर से पहाड़ियों से घिरी हुई है।",
+      "hint": "इंफाल घाटी के बाहर का बड़ा हिस्सा इसी स्थलरूप से बना है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "रेगिस्तान",
+        "तटीय मैदान",
+        "हिमनद मैदान",
+        "पहाड़ियाँ"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "मणिपुर की प्रसिद्ध जुकू घाटी किस पर्वतीय क्षेत्र से संबंधित है?",
+      "explanation": "जुकू घाटी नागालैंड और मणिपुर की सीमा के निकट स्थित एक ऊँची घाटी है।",
+      "hint": "यह घाटी मौसमी फूलों और घास के मैदानों के लिए प्रसिद्ध है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "गारो पहाड़ियाँ",
+        "जाफू-नागा पहाड़ी क्षेत्र",
+        "लुशाई पहाड़ियाँ",
+        "खासी पहाड़ियाँ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "जाफू चोटी किस राज्य में स्थित है?",
+      "explanation": "जाफू चोटी नागालैंड में कोहिमा के निकट स्थित है।",
+      "hint": "यह राज्य की राजधानी के पास एक लोकप्रिय ट्रेकिंग स्थल है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "मिजोरम",
+        "मणिपुर",
+        "नागालैंड",
+        "मेघालय"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "सरामती चोटी किस पर्वतीय प्रणाली का हिस्सा है?",
+      "explanation": "सरामती नागा पहाड़ियों का प्रमुख उच्च शिखर है।",
+      "hint": "यह नागालैंड की सर्वोच्च चोटी भी है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "नागा पहाड़ियाँ",
+        "खासी पहाड़ियाँ",
+        "मिश्मी पहाड़ियाँ",
+        "लुशाई पहाड़ियाँ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "फावंगपुई पर्वत किस राष्ट्रीय उद्यान के लिए प्रसिद्ध है?",
+      "explanation": "फावंगपुई ब्लू माउंटेन राष्ट्रीय उद्यान मिजोरम के दक्षिण-पूर्वी भाग में स्थित है।",
+      "hint": "इस उद्यान के नाम में पर्वत के अंग्रेजी उपनाम का प्रयोग होता है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "केइबुल लामजाओ राष्ट्रीय उद्यान",
+        "नोक्रेक राष्ट्रीय उद्यान",
+        "बालपाक्रम राष्ट्रीय उद्यान",
+        "फावंगपुई ब्लू माउंटेन राष्ट्रीय उद्यान"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "नोक्रेक पहाड़ियाँ किस राज्य में स्थित हैं?",
+      "explanation": "नोक्रेक पहाड़ियाँ मेघालय के गारो पहाड़ी क्षेत्र में स्थित हैं।",
+      "hint": "यहाँ नोक्रेक राष्ट्रीय उद्यान और जैवमंडल आरक्षित क्षेत्र है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "असम",
+        "मेघालय",
+        "त्रिपुरा",
+        "मिजोरम"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 41,
+      "type": "single_select",
+      "question": "मेघालय की गारो पहाड़ियों का सबसे ऊँचा क्षेत्र किस नाम से जाना जाता है?",
+      "explanation": "नोक्रेक गारो पहाड़ियों का प्रमुख ऊँचा पर्वतीय क्षेत्र है।",
+      "hint": "यह नाम एक राष्ट्रीय उद्यान से भी जुड़ा है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "नोक्रेक",
+        "शिलांग",
+        "लुम सोहपेटबनेंग",
+        "बेतलिंगछिप"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "जम्पुई पहाड़ियाँ किस राज्य में स्थित हैं?",
+      "explanation": "जम्पुई पहाड़ियाँ त्रिपुरा के उत्तर-पूर्वी भाग में स्थित हैं।",
+      "hint": "बेतलिंगछिप इसी पहाड़ी क्षेत्र की सबसे ऊँची चोटी है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "मिजोरम",
+        "असम",
+        "त्रिपुरा",
+        "मेघालय"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "मिश्मी पहाड़ियाँ मुख्यतः किस राज्य में स्थित हैं?",
+      "explanation": "मिश्मी पहाड़ियाँ अरुणाचल प्रदेश के पूर्वी भाग में स्थित हैं।",
+      "hint": "यह क्षेत्र दिबांग और लोहित नदी घाटियों के आसपास है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "असम",
+        "नागालैंड",
+        "मणिपुर",
+        "अरुणाचल प्रदेश"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "दाफला पहाड़ियाँ किस राज्य के हिमालयी पादप्रदेश में स्थित हैं?",
+      "explanation": "दाफला पहाड़ियाँ अरुणाचल प्रदेश के पश्चिमी भाग में स्थित हैं।",
+      "hint": "इनका संबंध अरुणाचल के पश्चिमी सीमावर्ती भाग से है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "मिजोरम",
+        "अरुणाचल प्रदेश",
+        "मेघालय",
+        "त्रिपुरा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "अबोर पहाड़ियाँ मुख्यतः किस नदी घाटी के आसपास स्थित हैं?",
+      "explanation": "अबोर पहाड़ियाँ अरुणाचल प्रदेश के सियांग क्षेत्र से संबंधित हैं।",
+      "hint": "यह नदी आगे चलकर ब्रह्मपुत्र के नाम से जानी जाती है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "सियांग",
+        "बराक",
+        "तीस्ता",
+        "धनसिरी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "कार्बी आंगलोंग की पहाड़ियाँ किस राज्य में स्थित हैं?",
+      "explanation": "कार्बी आंगलोंग असम का एक पहाड़ी जिला है।",
+      "hint": "यह राज्य ब्रह्मपुत्र घाटी के लिए प्रसिद्ध है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "मेघालय",
+        "नागालैंड",
+        "असम",
+        "मणिपुर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "उत्तर-पूर्व भारत का शिलांग पठार किस बड़े प्रायद्वीपीय भू-भाग का उत्तर-पूर्वी विस्तार माना जाता है?",
+      "explanation": "शिलांग पठार को प्रायद्वीपीय भारत के प्राचीन भू-भाग का उत्तर-पूर्वी विस्तार माना जाता है।",
+      "hint": "इसका संबंध भारत के प्राचीन स्थिर भू-खंड से है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "हिमालयी भू-भाग",
+        "प्रायद्वीपीय पठार",
+        "सिंधु मैदान",
+        "तटीय मैदान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "शिलांग पठार को किस नदी घाटी ने मुख्य हिमालयी क्षेत्र से अलग किया है?",
+      "explanation": "ब्रह्मपुत्र घाटी शिलांग पठार को उत्तर में स्थित हिमालयी क्षेत्र से अलग करती है।",
+      "hint": "यह उत्तर-पूर्व भारत की प्रमुख नदी घाटी है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "बराक घाटी",
+        "तीस्ता घाटी",
+        "इंफाल घाटी",
+        "ब्रह्मपुत्र घाटी"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 49,
+      "type": "single_select",
+      "question": "उत्तर-पूर्व भारत की पहाड़ियों की सामान्य दिशा मुख्यतः कैसी है?",
+      "explanation": "उत्तर-पूर्व भारत की अधिकांश पहाड़ी श्रेणियाँ पर्वतीय वक्रता के अनुरूप मुड़ी हुई हैं।",
+      "hint": "इनकी दिशा हिमालय की पूर्वी पर्वतीय वक्रता से जुड़ी है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "उत्तर-दक्षिण",
+        "पूर्व-पश्चिम",
+        "केवल दक्षिण-पश्चिम से उत्तर-पूर्व",
+        "केवल उत्तर-पश्चिम से दक्षिण-पूर्व"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "पूर्वांचल पहाड़ियों का निर्माण मुख्यतः हिमालय की किस दिशा में मुड़ने से संबंधित है?",
+      "explanation": "हिमालय पूर्व में अरुणाचल के पास दक्षिण की ओर मुड़ता है और आगे पूर्वांचल की पहाड़ियों का रूप लेता है।",
+      "hint": "यह हिमालय के पूर्वी छोर की पर्वतीय वक्रता है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "उत्तर-पश्चिम",
+        "दक्षिण",
+        "दक्षिण की ओर",
+        "पश्चिम"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 51,
+      "type": "single_select",
+      "question": "पूर्वांचल की पहाड़ियों में भारत-म्यांमार सीमा के साथ फैली प्रमुख श्रेणी कौन-सी है?",
+      "explanation": "पटकाई श्रेणी भारत-म्यांमार सीमा के निकट फैली पूर्वांचल पर्वतीय प्रणाली का महत्वपूर्ण भाग है।",
+      "hint": "इसका नाम अक्सर नागा पहाड़ियों के साथ लिया जाता है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "अरावली",
+        "पटकाई",
+        "सतपुड़ा",
+        "विंध्य"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 52,
+      "type": "single_select",
+      "question": "लुशाई पहाड़ियों की प्रमुख नदी घाटियों में से एक कौन-सी है?",
+      "explanation": "मिजोरम की पहाड़ियों में त्लावंग और तुइरियल जैसी नदियाँ महत्वपूर्ण घाटियाँ बनाती हैं।",
+      "hint": "यह मिजोरम की प्रमुख नदी प्रणालियों में से एक है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "त्लावंग",
+        "चंबल",
+        "साबरमती",
+        "महानदी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 53,
+      "type": "single_select",
+      "question": "मेघालय की खासी पहाड़ियों में स्थित प्रसिद्ध चेरापूंजी किस विशेषता के लिए प्रसिद्ध है?",
+      "explanation": "चेरापूंजी अत्यधिक वर्षा के लिए प्रसिद्ध है।",
+      "hint": "यह खासी पहाड़ियों के दक्षिणी ढलान पर स्थित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "लवणीय झीलें",
+        "रेतीले टीले",
+        "हिमनद",
+        "अत्यधिक वर्षा"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 54,
+      "type": "single_select",
+      "question": "मेघालय की दक्षिणी खासी पहाड़ियों में वर्षा अत्यधिक होने का प्रमुख भौगोलिक कारण क्या है?",
+      "explanation": "नम मानसूनी हवाएँ खासी पहाड़ियों की दक्षिणी ढलानों से टकराकर ऊपर उठती हैं। इससे पर्वतीय वर्षा होती है।",
+      "hint": "यह पहाड़ों से टकराकर ऊपर उठती नम हवाओं की प्रक्रिया है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "चक्रवातीय अवरोध",
+        "पर्वतीय वर्षा",
+        "लू",
+        "पश्चिमी विक्षोभ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 55,
+      "type": "single_select",
+      "question": "मिजोरम की पहाड़ियों की सामान्य भू-आकृति कैसी है?",
+      "explanation": "मिजोरम में समानांतर पहाड़ी श्रेणियाँ और संकरी घाटियाँ प्रमुख रूप से पाई जाती हैं।",
+      "hint": "यहाँ लंबी पहाड़ी धाराओं के बीच संकरी घाटियाँ मिलती हैं।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "समतल जलोढ़ मैदान",
+        "रेगिस्तानी पठार",
+        "समानांतर पहाड़ियाँ और घाटियाँ",
+        "हिमानी मैदान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 56,
+      "type": "single_select",
+      "question": "नागालैंड की सरामती चोटी किस जिले के निकट स्थित है?",
+      "explanation": "सरामती चोटी नागालैंड के किफिरे जिले के पूर्वी भाग में भारत-म्यांमार सीमा के पास है।",
+      "hint": "यह नागालैंड का पूर्वी सीमावर्ती जिला है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "किफिरे",
+        "दीमापुर",
+        "पेरेन",
+        "मोन"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 57,
+      "type": "single_select",
+      "question": "अरुणाचल प्रदेश की गोरीचेन चोटी किस पर्वतीय क्षेत्र में स्थित है?",
+      "explanation": "गोरीचेन चोटी अरुणाचल प्रदेश के तवांग क्षेत्र के पूर्वी हिमालयी भाग में स्थित है।",
+      "hint": "यह तवांग के आसपास के हिमालयी क्षेत्र से जुड़ी है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "मिश्मी पहाड़ियाँ",
+        "तवांग हिमालय",
+        "गारो पहाड़ियाँ",
+        "नागा पहाड़ियाँ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 58,
+      "type": "single_select",
+      "question": "सिक्किम में कंचनजंघा के अतिरिक्त प्रसिद्ध ऊँची चोटी सिनीओल्चू किस पर्वतीय क्षेत्र में स्थित है?",
+      "explanation": "सिनीओल्चू सिक्किम हिमालय की प्रसिद्ध ऊँची चोटियों में से एक है।",
+      "hint": "यह सिक्किम के उत्तर-पूर्वी हिमालयी क्षेत्र से संबंधित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "अरावली",
+        "नीलगिरि",
+        "सिक्किम हिमालय",
+        "सतपुड़ा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 59,
+      "type": "single_select",
+      "question": "पश्चिम बंगाल की संदकफू चोटी किस जिले में स्थित है?",
+      "explanation": "संदकफू दार्जिलिंग जिले के सिंगालीला क्षेत्र में स्थित है।",
+      "hint": "यह जिला चाय बागानों और हिमालयी पर्यटन के लिए प्रसिद्ध है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "कालिम्पोंग",
+        "जलपाईगुड़ी",
+        "अलीपुरद्वार",
+        "दार्जिलिंग"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 60,
+      "type": "single_select",
+      "question": "भारत के उत्तर-पूर्वी राज्यों में स्थित पूर्वांचल पहाड़ियों का दक्षिणी विस्तार किस पर्वतीय क्षेत्र की ओर जाता है?",
+      "explanation": "पूर्वांचल की पहाड़ियाँ दक्षिण की ओर म्यांमार की अराकान योमा पर्वत प्रणाली से जुड़ती हैं।",
+      "hint": "यह पर्वतीय क्षेत्र म्यांमार के पश्चिमी भाग में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "State highest peaks & north-east hills",
+      "reference": "",
+      "options": [
+        "काराकोरम",
+        "अराकान योमा",
+        "हिंदूकुश",
+        "जास्कर"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-15T00:00:00Z"
+}
