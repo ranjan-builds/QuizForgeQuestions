@@ -1,0 +1,1494 @@
+{
+  "id": "quiz_c8m4n2p7_k5r9x",
+  "title": "छत्तीसगढ़ी आभूषण",
+  "subject": "Chhattishgarh",
+  "topic": "Chhattisgarhi aabhushan",
+  "difficulty": "Easy",
+  "language": "Hindi",
+  "config": {
+    "subject": "Chhattishgarh",
+    "customSubject": "",
+    "topic": "Chhattisgarhi aabhushan",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 80,
+    "difficulty": "Easy",
+    "format": "single_select",
+    "timerMinutes": 27,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "मांगमोती किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में मांगमोती को सिर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "पटिया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में पटिया को सिर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "माथा",
+        "सिर",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "कौड़ी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कौड़ी को सिर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "माथा",
+        "कान",
+        "सिर",
+        "नाक"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "बालपिन किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बालपिन को सिर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "माथा",
+        "कान",
+        "नाक",
+        "सिर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "कंघी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कंघी को सिर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "ककई किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में ककई को सिर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "माथा",
+        "सिर",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "बेनीफूल-झबली किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बेनीफूल-झबली को सिर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "माथा",
+        "कान",
+        "सिर",
+        "नाक"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "सिंगी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में सिंगी को सिर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "माथा",
+        "कान",
+        "नाक",
+        "सिर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "बिंदिया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बिंदिया को माथा के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "माथा",
+        "सिर",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "टिकली किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में टिकली को माथा के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "झुमका किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में झुमका को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "तार किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में तार को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "नाक",
+        "कान"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "तरकी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में तरकी को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "कान",
+        "सिर",
+        "माथा",
+        "नाक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "खिनवां किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में खिनवां को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "कान",
+        "माथा",
+        "नाक"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "आभारिंग किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में आभारिंग को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "बारी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बारी को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "नाक",
+        "कान"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "फूलसंकरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में फूलसंकरी को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "कान",
+        "सिर",
+        "माथा",
+        "नाक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "लुरकी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में लुरकी को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "कान",
+        "माथा",
+        "नाक"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "लवंग-फूल किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में लवंग-फूल को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "खुंटी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में खुंटी को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "नाक",
+        "कान"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "तितरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में तितरी को कान के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "कान",
+        "सिर",
+        "माथा",
+        "नाक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "फुल्ली किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में फुल्ली को नाक के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "नाक",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "नथ किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में नथ को नाक के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "नाक",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "नथनी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में नथनी को नाक के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "लवंग किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में लवंग को नाक के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "नाक",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "बेसर किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बेसर को नाक के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "नाक",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "बुलाक किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बुलाक को नाक के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "नाक",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "खेबना किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में खेबना को नाक के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "सुता/सुतिया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में सुता/सुतिया को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "गला",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "सुर्रा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में सुर्रा को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "गला",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "सपया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में सपया को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "गला",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "हंसली किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में हंसली को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "गला"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "हमेल किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में हमेल को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "गला",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "दुलरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में दुलरी को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "गला",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "तिलरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में तिलरी को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "गला",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "पुतरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में पुतरी को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "गला"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "संकरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में संकरी को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "गला",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "मोहर किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में मोहर को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "गला",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "बांधा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बांधा को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "गला",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "पुरती किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में पुरती को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "गला"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 41,
+      "type": "single_select",
+      "question": "गोप किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में गोप को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "गला",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "ठोलकी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में ठोलकी को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "गला",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "तावीज किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में तावीज को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "गला",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "सोनपत्ती किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में सोनपत्ती को गला के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "गला"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "कमरबंद किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कमरबंद को कमर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "कमर",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "करधन किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में करधन को कमर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "कमर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "कौड़ी के आभूषण किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कौड़ी के आभूषण को कमर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कमर",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "चुरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में चुरी को कलाई के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "कलाई"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 49,
+      "type": "single_select",
+      "question": "कड़ा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कड़ा को कलाई के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "कलाई",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "हरैया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में हरैया को कलाई के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "कलाई",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 51,
+      "type": "single_select",
+      "question": "बनुरिया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बनुरिया को कलाई के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कलाई",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 52,
+      "type": "single_select",
+      "question": "ककनी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में ककनी को कलाई के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "कलाई"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 53,
+      "type": "single_select",
+      "question": "पट्टा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में पट्टा को कलाई के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "कलाई",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 54,
+      "type": "single_select",
+      "question": "ऐंठी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में ऐंठी को कलाई के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "कलाई",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 55,
+      "type": "single_select",
+      "question": "नागमोरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में नागमोरी को बाजू के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "बाजू",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 56,
+      "type": "single_select",
+      "question": "बहुटा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बहुटा को बाजू के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "बाजू"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 57,
+      "type": "single_select",
+      "question": "केयूर किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में केयूर को बाजू के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "बाजू",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 58,
+      "type": "single_select",
+      "question": "पहुंची किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में पहुंची को बाजू के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "बाजू",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 59,
+      "type": "single_select",
+      "question": "बनबरिया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बनबरिया को बाजू के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "बाजू",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 60,
+      "type": "single_select",
+      "question": "मुंदरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में मुंदरी को हाथ की उंगलियाँ के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "हाथ की उंगलियाँ"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 61,
+      "type": "single_select",
+      "question": "छपाही किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में छपाही को हाथ की उंगलियाँ के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "हाथ की उंगलियाँ",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 62,
+      "type": "single_select",
+      "question": "देवारीही किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में देवारीही को हाथ की उंगलियाँ के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "हाथ की उंगलियाँ",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 63,
+      "type": "single_select",
+      "question": "भंवराही किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में भंवराही को हाथ की उंगलियाँ के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "हाथ की उंगलियाँ",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 64,
+      "type": "single_select",
+      "question": "पायल किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में पायल को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "पैर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 65,
+      "type": "single_select",
+      "question": "पईजनल किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में पईजनल को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "पैर",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 66,
+      "type": "single_select",
+      "question": "पैरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में पैरी को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "पैर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 67,
+      "type": "single_select",
+      "question": "तोड़ा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में तोड़ा को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "पैर",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 68,
+      "type": "single_select",
+      "question": "सांटी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में सांटी को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "पैर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 69,
+      "type": "single_select",
+      "question": "गठिया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में गठिया को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "पैर",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 70,
+      "type": "single_select",
+      "question": "कटहर किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कटहर को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "पैर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 71,
+      "type": "single_select",
+      "question": "चुनवा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में चुनवा को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "पैर",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 72,
+      "type": "single_select",
+      "question": "घुंघरू किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में घुंघरू को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "पैर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 73,
+      "type": "single_select",
+      "question": "कावरा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कावरा को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "पैर",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 74,
+      "type": "single_select",
+      "question": "झांझर किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में झांझर को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "पैर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 75,
+      "type": "single_select",
+      "question": "लच्छा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में लच्छा को पैर के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "पैर",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 76,
+      "type": "single_select",
+      "question": "चुटकी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में चुटकी को पैर की उंगलियाँ के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "पैर की उंगलियाँ"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 77,
+      "type": "single_select",
+      "question": "बिछिया किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बिछिया को पैर की उंगलियाँ के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "पैर की उंगलियाँ",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 78,
+      "type": "single_select",
+      "question": "कोतरी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कोतरी को पैर की उंगलियाँ के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "पैर की उंगलियाँ",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 79,
+      "type": "single_select",
+      "question": "बधनमाला किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में बधनमाला को बच्चों के आभूषण के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "बच्चों के आभूषण",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 80,
+      "type": "single_select",
+      "question": "टुमड़ा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में टुमड़ा को बच्चों के आभूषण के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "बच्चों के आभूषण"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 81,
+      "type": "single_select",
+      "question": "भुला किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में भुला को बच्चों के आभूषण के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "बच्चों के आभूषण",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 82,
+      "type": "single_select",
+      "question": "मुंगुवा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में मुंगुवा को बच्चों के आभूषण के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "बच्चों के आभूषण",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 83,
+      "type": "single_select",
+      "question": "ताबीज किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में ताबीज को बच्चों के आभूषण के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "बच्चों के आभूषण",
+        "कान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 84,
+      "type": "single_select",
+      "question": "खुरसवा किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में खुरसवा को पुरुषों के आभूषण के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "माथा",
+        "कान",
+        "पुरुषों के आभूषण"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 85,
+      "type": "single_select",
+      "question": "कान की बारी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में कान की बारी को पुरुषों के आभूषण के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "पुरुषों के आभूषण",
+        "सिर",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 86,
+      "type": "single_select",
+      "question": "गले की कंठी किस श्रेणी का आभूषण है?",
+      "explanation": "दी गई पुस्तक की सूची में गले की कंठी को पुरुषों के आभूषण के आभूषणों में रखा गया है।",
+      "hint": "तस्वीर में शरीर के आभूषणों वाली सूची की संबंधित श्रेणी याद करें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi aabhushan",
+      "reference": "",
+      "options": [
+        "सिर",
+        "पुरुषों के आभूषण",
+        "माथा",
+        "कान"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-15T10:56:00Z"
+}
