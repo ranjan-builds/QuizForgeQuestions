@@ -1,0 +1,882 @@
+{
+  "id": "quiz_cg50vyan_9k4m2",
+  "title": "छत्तीसगढ़ी पारंपरिक व्यंजन प्रश्नोत्तरी",
+  "subject": "Chhattisgarh GK",
+  "topic": "Chhattisgarhi vyanjan",
+  "difficulty": "easy",
+  "language": "hindi",
+  "config": {
+    "subject": "Chhattisgarh GK",
+    "customSubject": "",
+    "topic": "Chhattisgarhi vyanjan",
+    "subtopic": "",
+    "language": "hindi",
+    "questionCount": 50,
+    "difficulty": "easy",
+    "format": "single_select",
+    "timerMinutes": 17,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) को किस अनाज (Grain) के उत्पादन के कारण 'धान का कटोरा' कहा जाता है?",
+      "explanation": "छत्तीसगढ़ (Chhattisgarh) में धान और चावल (Rice) की खेती प्रमुख रूप से होती है, इसलिए इसे 'धान का कटोरा' कहा जाता है। यहाँ के अधिकांश पारंपरिक व्यंजन चावल पर आधारित हैं।",
+      "hint": "यह वही अनाज है जिससे चीला (Chila) और फरा (Phara) बनाया जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "चावल (Rice)",
+        "गेहूं (Wheat)",
+        "बाजरा (Pearl Millet)",
+        "जौ (Barley)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) का प्रसिद्ध व्यंजन 'चीला (Chila)' किस भारतीय व्यंजन जैसा दिखता है?",
+      "explanation": "चावल (Rice) के घोल से तवे (Tawa / Griddle) पर फैलाकर बनाया जाने वाला चीला (Chila) रूप और बनावट में डोसा (Dosa) के समान होता है। इसे प्रायः चटनी (Chutney) के साथ खाया जाता है।",
+      "hint": "यह दक्षिण भारत के एक लोकप्रिय तवा व्यंजन से मिलता-जुलता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "समोसा (Samosa)",
+        "डोसा (Dosa)",
+        "जलेबी (Jalebi)",
+        "नान (Naan)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "पके हुए चावल (Rice) या चावल के आटे से बने बेलनाकार व्यंजन 'फरा (Phara)' को पकाने की पारंपरिक विधि क्या है?",
+      "explanation": "नमकीन फरा (Phara) को आमतौर पर भाप (Steam) में पकाया जाता है और फिर छौंक लगाया जाता है। इससे यह हल्का और स्वादिष्ट बनता है।",
+      "hint": "इसमें तेल (Oil) में गहरा तलने के बजाय गर्म पानी की भाप का उपयोग होता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "गहरा तलना (Deep Frying)",
+        "भाप में पकाना (Steaming)",
+        "धूप में सुखाना (Sun Drying)",
+        "बर्फ में जमाना (Freezing)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "गर्मियों में ठंडक और ताजगी देने वाला छत्तीसगढ़ी भोजन 'बोरे बासी (Bore Basi)' मुख्य रूप से किससे बनता है?",
+      "explanation": "बोरे बासी (Bore Basi) बचे हुए पके चावल (Rice) को पानी या दही (Curd) में भिगोकर तैयार किया जाता है। यह ग्रामीण छत्तीसगढ़ में अत्यंत लोकप्रिय है।",
+      "hint": "इसमें बचे हुए चावल को पानी या दही में डुबोकर रखा जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "सूजी (Semolina)",
+        "पके चावल (Cooked Rice)",
+        "मैदा (Refined Flour)",
+        "पोहा (Flattened Rice)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "चाशनी (Syrup) में डूबी छत्तीसगढ़ी मिठाई 'देहरौरी (Dehrori)' को किस प्रसिद्ध मिठाई का देशी रूप कहा जाता है?",
+      "explanation": "दरदरे चावल (Rice) और दही (Curd) से तलकर गुड़ (Jaggery) या शक्कर की चाशनी (Syrup) में भिगोई गई देहरौरी (Dehrori) को रसगुल्ले (Rasgulla) का देशी रूप माना जाता है। यह रसीली और मीठी होती है।",
+      "hint": "यह चाशनी में डूबी हुई एक नरम और रसीली मिठाई है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "रसगुल्ला (Rasgulla)",
+        "बर्फी (Barfi)",
+        "सोनपापड़ी (Soan Papdi)",
+        "रबड़ी (Rabri)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "'ठेठरी (Thethri)' छत्तीसगढ़ का एक लोकप्रिय नमकीन व्यंजन है, जिसे मुख्य रूप से किससे बनाया जाता है?",
+      "explanation": "ठेठरी (Thethri) आमतौर पर बेसन (Gram Flour) में मसाले मिलाकर गूंधकर और तेल (Oil) में तलकर बनाई जाती है। यह कुरकुरा और नमकीन पकवान है।",
+      "hint": "यह चने या तिंवरा दाल के आटे से बनने वाला कुरकुरा नाश्ता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "बेसन (Gram Flour)",
+        "साबूदाना (Sago)",
+        "मक्का (Maize)",
+        "सिंघाड़ा (Water Chestnut)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में 'ठेठरी (Thethri)' के साथ मीठे व्यंजन के रूप में किसकी जोड़ी प्रसिद्ध है?",
+      "explanation": "छत्तीसगढ़ी संस्कृति में 'ठेठरी-खुरमी (Thethri-Khurmi)' नमकीन और मीठे की प्रसिद्ध जोड़ी मानी जाती है। खुरमी (Khurmi) मीठा और स्वादिष्ट पकवान होता है।",
+      "hint": "यह एक मीठा व्यंजन है जो त्योहारों पर ठेठरी के साथ परोसा जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "खुरमी (Khurmi)",
+        "इडली (Idli)",
+        "ढोकला (Dhokla)",
+        "पावभाजी (Pav Bhaji)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "चावल (Rice) के आटे को गूंधकर सीधे अंगार (Embers) में सेंककर बनाई जाने वाली मोटी रोटी को क्या कहते हैं?",
+      "explanation": "चावल (Rice) के आटे से बनी मोटी रोटी को जब अंगार (Embers) में सेंका जाता है, तो उसे अंगाकर रोटी (Angakar Roti) कहते हैं। इसकी सोंधी खुशबू इसे खास बनाती है।",
+      "hint": "इसके नाम में ही जलते कोयले या राख की 'अंगार' का संदर्भ है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "अंगाकर रोटी (Angakar Roti)",
+        "रुमाली रोटी (Rumali Roti)",
+        "भटूरा (Bhature)",
+        "मिस्सी रोटी (Missi Roti)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ी व्यंजन 'मुठिया (Muthiya)' का नाम किस आधार पर पड़ा है?",
+      "explanation": "चावल (Rice) या दाल के मिश्रण को मुट्ठी (Fist) से दबाकर गोल या लंबा आकार देने के कारण इसे मुठिया (Muthiya) कहा जाता है। इसे आमतौर पर भाप (Steam) में पकाया जाता है।",
+      "hint": "इसे आकार देते समय हाथ की एक खास मुद्रा का उपयोग किया जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "मुट्ठी से आकार देने के कारण",
+        "इसे मिर्च से भरने के कारण",
+        "इसे दूध में उबालने के कारण",
+        "इसे मक्खन में भूनने के कारण"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ी 'तसमई (Tasmai)' पारंपरिक भारतीय भोजन के किस व्यंजन का स्थानीय रूप है?",
+      "explanation": "दूध, चावल (Rice) और शक्कर या गुड़ (Jaggery) से पकाई जाने वाली तसमई (Tasmai) खीर (Kheer) का ही छत्तीसगढ़ी लोकनाम है। यह मांगलिक और उत्सव के अवसरों पर बनती है।",
+      "hint": "यह दूध और चावल को धीमी आंच पर पकाकर बनाई जाने वाली मीठी डिश है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "खीर (Kheer)",
+        "हलवा (Halwa)",
+        "उपमा (Upma)",
+        "पोहा (Poha)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "हरेली (Hareli), तीजा (Teeja), पोला (Pola) और छेरछेरा (Chherchhera) जैसे त्योहारों में चावल (Rice) के आटे से तलकर कौन-सा व्यंजन बनाया जाता है?",
+      "explanation": "चौसेला (Chausela) चावल (Rice) के आटे को गूंधकर, बेलकर और तेल (Oil) में तलकर बनाया जाता है। छत्तीसगढ़ के प्रमुख त्योहारों में इसे गुड़ (Jaggery) या अचार (Pickle) के साथ खाया जाता है।",
+      "hint": "यह गोल पूड़ी (Puri) जैसा तलकर बनाया जाने वाला पारंपरिक पकवान है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "चौसेला (Chausela)",
+        "पापड़ (Papad)",
+        "कचौड़ी (Kachori)",
+        "लिट्टी (Litti)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में शादी-ब्याह और भोज के अवसरों पर बनाई जाने वाली पतली व बड़ी पूड़ी को क्या कहते हैं?",
+      "explanation": "छत्तीसगढ़ी भोज और विवाह समारोहों में आटे से बनी पतली व बड़ी पूड़ी को सोहारी (Sohari) कहा जाता है। यह पारंपरिक दावत का प्रमुख हिस्सा होती है।",
+      "hint": "यह भोज और शादी-ब्याह में परोसी जाने वाली तलकर बनी रोटी/पूरी है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "सोहारी (Sohari)",
+        "पराठा (Paratha)",
+        "ब्रेड (Bread)",
+        "कुलचा (Kulcha)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "उड़द दाल (Black Gram / Urad Dal) को पीसकर व फेंटकर तेल (Oil) में तलकर बनाया जाने वाला छत्तीसगढ़ी व्यंजन कौन-सा है?",
+      "explanation": "भीगी हुई उड़द दाल (Black Gram / Urad Dal) को पीसकर और मसाले मिलाकर तेल में तलने से बरा (Bara) बनता है। यह दक्षिण भारतीय वड़ा (Vada) से मिलता-जुलता है।",
+      "hint": "यह कुरकुरा तला हुआ व्यंजन वड़ा (Vada) जैसा होता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "बरा (Bara)",
+        "सीरा (Sheera)",
+        "चाट (Chaat)",
+        "मालपुआ (Malpua)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "जब पके हुए फरा (Phara) को गुड़ (Jaggery) या शक्कर मिले दूध में पकाया जाता है, तो उसे क्या कहते हैं?",
+      "explanation": "फरा (Phara) को मीठे दूध में पकाने पर वह दूधफरा (Doodh Phara) कहलाता है। यह एक स्वादिष्ट मीठा पकवान है।",
+      "hint": "इसके नाम में दूध और फरा दोनों शब्द जुड़े हैं।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "दूधफरा (Doodh Phara)",
+        "दही बड़ा (Dahi Bara)",
+        "गुलाब जामुन (Gulab Jamun)",
+        "खीर कदम (Kheer Kadam)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "चीला (Chila) के घोल में गुड़ (Jaggery) मिला देने पर बनने वाले मीठे चीले को छत्तीसगढ़ी में क्या कहते हैं?",
+      "explanation": "चावल (Rice) के घोल में नमक डालने से नुनहा चीला और गुड़ (Jaggery) डालने से गुरहा चीला बनता है। यह मीठा और मुलायम नाश्ता है।",
+      "hint": "गुड़ को छत्तीसगढ़ी में 'गुर' कहा जाता है, जिससे यह नाम जुड़ा है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "गुरहा चीला (Gurha Chila)",
+        "मसाला चीला (Masala Chila)",
+        "रवा चीला (Rava Chila)",
+        "दही चीला (Dahi Chila)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "चावल (Rice) के घोल में नमक (Salt) मिलाकर तवे (Tawa / Griddle) पर सेंके जाने वाले नमकीन चीले को क्या कहा जाता है?",
+      "explanation": "नमक (Salt) मिलाकर बनाए जाने वाले साधारण नमकीन चीले को नुनहा चीला (Nunha Chila) कहते हैं। इसे चटनी (Chutney) के साथ खाना पसंद किया जाता है।",
+      "hint": "नमक से बने होने के कारण इसका नाम 'नुनहा' पड़ा है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "नुनहा चीला (Nunha Chila)",
+        "मीठा चीला (Meetha Chila)",
+        "आलू चीला (Aloo Chila)",
+        "घी चीला (Ghee Chila)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "चावल (Rice) के घोल को बिना तेल (Oil) डाले मिट्टी के तवे (Clay Tawa) पर सेंककर बनाए जाने वाले चीले को क्या कहते हैं?",
+      "explanation": "बिना तेल (Oil) डाले मिट्टी के तवे पर बनाए जाने वाले चीले को हथफोड़वा (Hathphodwa) कहा जाता है। यह पारंपरिक और हल्का व्यंजन है।",
+      "hint": "यह बिना तेल के मिट्टी के तवे पर सेंका जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "हथफोड़वा (Hathphodwa)",
+        "बबरा (Babra)",
+        "पपची (Papchi)",
+        "बिड़िया (Bidiya)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "चावल (Rice) के आटे को गूंधकर तेल (Oil) में धीमी आंच पर तली जाने वाली मोटी नमकीन रोटी कौन-सी है?",
+      "explanation": "चावल (Rice) के आटे को गूंधकर तेल में धीमी आंच पर सेंकी गई मोटी नमकीन रोटी को धुसका (Dhuska) कहते हैं। इसमें सब्जियां मिलाकर भी बनाया जा सकता है।",
+      "hint": "यह तेल में तली जाने वाली मोटी और नमकीन रोटी है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "धुसका (Dhuska)",
+        "तसमई (Tasmai)",
+        "खुरमी (Khurmi)",
+        "अइरसा (Airsaa)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "भीगे चावल (Rice) को सुखाकर, पीसकर और गुड़ (Jaggery) मिलाकर तेल (Oil) में तलकर बनाई जाने वाली पारंपरिक मिठाई कौन-सी है?",
+      "explanation": "अइरसा (Airsaa) चावल (Rice) के आटे और गुड़ (Jaggery) से तैयार की जाने वाली एक पारंपरिक मिठाई है। इसे विशेष अवसरों पर बनाया जाता है।",
+      "hint": "यह चावल के आटे और गुड़ से बनने वाली तली हुई मिठाई है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "अइरसा (Airsaa)",
+        "ठेठरी (Thethri)",
+        "बफौरी (Bafauri)",
+        "बिजौरी (Bijauri)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "बेसन (Gram Flour) के मोटे सेव (Sev) को गुड़ (Jaggery) की चाशनी (Syrup) में मिलाकर बनाए जाने वाले लड्डू (Laddu) को क्या कहते हैं?",
+      "explanation": "बेसन (Gram Flour) की मोटी करी (सेव) को गुड़ (Jaggery) के साथ मिलाकर करी लाडू (Kari Laddu) बनाया जाता है। यह छत्तीसगढ़ का एक जाना-माना मिष्ठान है।",
+      "hint": "इसे बेसन की मोटी सेव और गुड़ से गोल आकार में बांधा जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "करी लाडू (Kari Laddu)",
+        "मोतीचूर लड्डू (Motichoor Laddu)",
+        "बेसन बर्फी (Besan Barfi)",
+        "नारियल बर्फी (Coconut Barfi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "मुरमुरे (Puffed Rice) को गुड़ (Jaggery) की चाशनी (Syrup) में मिलाकर बनाए जाने वाले लड्डू (Laddu) को क्या कहा जाता है?",
+      "explanation": "मुरमुरे (Puffed Rice) को गुड़ (Jaggery) के साथ मिलाकर मूर्रा लाडू (Murra Laddu) तैयार किया जाता है। यह सरल और लोकप्रिय मिठाई है।",
+      "hint": "यह हल्के मुरमुरे और गुड़ से बनता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "मूर्रा लाडू (Murra Laddu)",
+        "देहरौरी (Dehrori)",
+        "सोहारी (Sohari)",
+        "अंगाकर (Angakar)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "लाई (Puffed Paddy / Lai) और गुड़ (Jaggery) को मिलाकर बनाया जाने वाला पारंपरिक लड्डू (Laddu) कौन-सा है?",
+      "explanation": "लाई (Puffed Paddy / Lai) को गुड़ (Jaggery) की चाशनी (Syrup) में मिलाकर लाई लाडू (Lai Laddu) बनाया जाता है। यह त्योहारों और घरों में खूब पसंद किया जाता है।",
+      "hint": "यह लाई और गुड़ से बनने वाला गोल लड्डू है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "लाई लाडू (Lai Laddu)",
+        "धुसका (Dhuska)",
+        "फरा (Phara)",
+        "मुठिया (Muthiya)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "मकर संक्रांति (Makar Sankranti) के अवसर पर तिल (Sesame) और गुड़ (Jaggery) से कौन-सा व्यंजन विशेष रूप से बनता है?",
+      "explanation": "मकर संक्रांति (Makar Sankranti) पर भुने तिल (Sesame) और गुड़ (Jaggery) से तिलगुर या तिल के लड्डू (Laddu) बनाए जाते हैं। यह सर्दियों में ऊर्जा देने वाला पारंपरिक व्यंजन है।",
+      "hint": "इसमें छोटे सफेद या काले तिल के दाने और गुड़ मिलाया जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "तिलगुर / तिल लड्डू (Tilgur / Sesame Laddu)",
+        "बोरे बासी (Bore Basi)",
+        "हथफोड़वा (Hathphodwa)",
+        "नुनहा चीला (Nunha Chila)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "बस्तर (Bastar) क्षेत्र में बांस (Bamboo) के अंकुर या मिश्रित सब्जियों से बनने वाला प्रसिद्ध व्यंजन कौन-सा है?",
+      "explanation": "अमात (Aamat) बस्तर (Bastar) का एक प्रसिद्ध पारंपरिक व्यंजन है, जिसे अक्सर बांस (Bamboo) या स्थानीय सामग्री के साथ पकाया जाता है। इसे बस्तर का सांभर (Sambar) भी कहा जाता है।",
+      "hint": "इसे बस्तर क्षेत्र का सांभर (Sambar) भी माना जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "अमात (Aamat)",
+        "खुरमी (Khurmi)",
+        "अइरसा (Airsaa)",
+        "तसमई (Tasmai)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "दही (Curd) की खट्टी कढ़ी (Kadhi) में बेसन (Gram Flour) के पकौड़े डालकर बनाया जाने वाला लोकप्रिय व्यंजन कौन-सा है?",
+      "explanation": "दही (Curd) और बेसन (Gram Flour) से बनी कढ़ी (Kadhi) में पकौड़े डालकर डुबकी कढ़ी (Dubki Kadi) तैयार की जाती है। इसे चावल (Rice) के साथ खाया जाता है।",
+      "hint": "इसके नाम में 'कढ़ी' शब्द शामिल है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "डुबकी कढ़ी (Dubki Kadi)",
+        "दूधफरा (Doodh Phara)",
+        "लाई लाडू (Lai Laddu)",
+        "चौसेला (Chausela)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "दाल (Lentils) को भिगोकर, दरदरा पीसकर और भाप (Steam) में पकाकर बनाया जाने वाला छत्तीसगढ़ी नाश्ता कौन-सा है?",
+      "explanation": "दाल (Lentils) को दरदरा पीसकर आकार देने और भाप (Steam) में पकाने के बाद छौंक लगाकर बफौरी (Bafauri) बनाई जाती है। यह हल्का और पौष्टिक नाश्ता है।",
+      "hint": "इसे भाप में पकाने के कारण इसका नाम 'बफौरी' पड़ा है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "बफौरी (Bafauri)",
+        "सोहारी (Sohari)",
+        "अइरसा (Airsaa)",
+        "मूर्रा लाडू (Murra Laddu)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "उड़द दाल (Black Gram / Urad Dal) की पीठी में सफेद कुम्हड़े (रखिया) के बीज, तिल (Sesame) व मसाले मिलाकर सुखाकर तलने वाला व्यंजन कौन-सा है?",
+      "explanation": "बिजौरी (Bijauri) उड़द दाल (Black Gram / Urad Dal) और रखिया के बीज व मसालों से सुखाकर तैयार की जाती है। तलने के बाद यह भोजन का स्वाद बढ़ाती है।",
+      "hint": "बीज के उपयोग के कारण इसे 'बिजौरी' कहा जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "बिजौरी (Bijauri)",
+        "तसमई (Tasmai)",
+        "गुरहा चीला (Gurha Chila)",
+        "बोरे बासी (Bore Basi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "चावल (Rice) के आटे की गाढ़ी पीठी में गुड़ (Jaggery) मिलाकर तेल (Oil) में तलकर बनाई जाने वाली मीठी पकवान कौन-सी है?",
+      "explanation": "चावल (Rice) की पीठी और गुड़ (Jaggery) के घोल से तेल (Oil) में तलकर बबरा (Babra) तैयार किया जाता है। यह मीठा और स्वादिष्ट व्यंजन है।",
+      "hint": "यह चावल की पीठी और गुड़ के घोल से तला जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "बबरा (Babra)",
+        "ठेठरी (Thethri)",
+        "डुबकी कढ़ी (Dubki Kadi)",
+        "अमात (Aamat)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "गेहूं (Wheat) या चावल (Rice) के आटे से चौकोर या कटावदार आकार में तलकर गुड़ (Jaggery) या शक्कर की चाशनी (Syrup) में डुबोई जाने वाली मिठाई कौन-सी है?",
+      "explanation": "पपची (Papchi) गेहूं (Wheat) और चावल (Rice) के आटे से तलकर चाशनी (Syrup) में डुबोई जाती है। धीमी आंच में सेंकने से यह कुरकुरी बनती है।",
+      "hint": "यह चाशनी में डूबी हुई कुरकुरी मिठाई है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "पपची (Papchi)",
+        "बरा (Bara)",
+        "मुठिया (Muthiya)",
+        "नुनहा चीला (Nunha Chila)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "गेहूं (Wheat) के आटे में गुड़ (Jaggery) मिलाकर बनाया जाने वाला सरल और लोकप्रिय मीठा पकवान कौन-सा है?",
+      "explanation": "गुलगुला भजिया (Gulgula Bhajiya) गेहूं (Wheat) के आटे और गुड़ (Jaggery) से तैयार किया जाता है। यह हाट-बाजारों और घरों में खूब पसंद किया जाता है।",
+      "hint": "यह गेहूं के आटे और गुड़ से बनने वाला गोल मीठा पकवान है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "गुलगुला भजिया (Gulgula Bhajiya)",
+        "बिजौरी (Bijauri)",
+        "अमात (Aamat)",
+        "करी लाडू (Kari Laddu)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में चीला (Chila) और फरा (Phara) के साथ स्वाद बढ़ाने के लिए आमतौर पर क्या परोसा जाता है?",
+      "explanation": "छत्तीसगढ़ (Chhattisgarh) में चीला (Chila) और फरा (Phara) के साथ टमाटर, धनिया, लहसुन या मिर्च की चटनी (Chutney) परोसी जाती है। इससे व्यंजन का स्वाद और बढ़ जाता है।",
+      "hint": "यह तीखी या खट्टी चटपटी संगत होती है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "चटनी (Chutney)",
+        "आइसक्रीम (Ice Cream)",
+        "सूप (Soup)",
+        "पास्ता (Pasta)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के ग्रामीण और आदिवासी क्षेत्रों में किस पेड़ के फूलों का पारंपरिक उपयोग किया जाता है?",
+      "explanation": "महुआ (Mahua) के सफेद-क्रीमी फूल छत्तीसगढ़ (Chhattisgarh) के वनों और ग्रामीण जीवन में महत्वपूर्ण हैं। इनसे पारंपरिक व्यंजन और पेय तैयार किए जाते हैं।",
+      "hint": "यह मध्य भारत के जंगलों में पाया जाने वाला प्रसिद्ध वृक्ष है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "महुआ (Mahua)",
+        "सेब (Apple)",
+        "अखरोट (Walnut)",
+        "केसर (Saffron)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "पोला (Pola) के त्योहार पर नंदी (बैल) को चढ़ाया जाने वाला पारंपरिक नमकीन व्यंजन कौन-सा है?",
+      "explanation": "पोला (Pola) के अवसर पर बेसन (Gram Flour) से बनी ठेठरी (Thethri) विशेष रूप से तैयार की जाती है। इसे पर्व की परंपरा में चढ़ाया जाता है।",
+      "hint": "यह वही कुरकुरा नमकीन है जो खुरमी के साथ प्रसिद्ध है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "ठेठरी (Thethri)",
+        "तसमई (Tasmai)",
+        "बोरे बासी (Bore Basi)",
+        "मूर्रा लाडू (Murra Laddu)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में पारंपरिक व्यंजनों के स्वाद को मीठा बनाने के लिए शक्कर के साथ किसका बहुतायत से उपयोग होता है?",
+      "explanation": "छत्तीसगढ़ी मिठाइयों और व्यंजनों जैसे खुरमी (Khurmi), चौसेला (Chausela) और लाडू में गुड़ (Jaggery) का व्यापक उपयोग किया जाता है। गुड़ से पारंपरिक स्वाद और रंग मिलता है।",
+      "hint": "गन्ने के रस से बनने वाला यह प्राकृतिक मीठा पदार्थ छत्तीसगढ़ी पकवानों की पहचान है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "गुड़ (Jaggery)",
+        "सिरका (Vinegar)",
+        "मेयोनेज़ (Mayonnaise)",
+        "सोया सॉस (Soy Sauce)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "गेहूं (Wheat) या चावल (Rice) के आटे में गुड़ (Jaggery), तिल (Sesame) या नारियल (खोपरा) मिलाकर बनाई जाने वाली मीठी पकवान कौन-सी है?",
+      "explanation": "खुरमी (Khurmi) आटे, गुड़ (Jaggery) और स्वादानुसार तिल (Sesame) या खोपरा (Coconut) के साथ बनाई जाती है। यह तीजा (Teeja) और पोला (Pola) जैसे त्योहारों में बनती है।",
+      "hint": "यह मीठा व्यंजन ठेठरी के साथ जोड़ी में जाना जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "खुरमी (Khurmi)",
+        "बिजौरी (Bijauri)",
+        "बफौरी (Bafauri)",
+        "हथफोड़वा (Hathphodwa)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "चीला (Chila) का घोल तैयार करने के लिए मुख्य रूप से किसका आटा या घोल इस्तेमाल किया जाता है?",
+      "explanation": "चीला (Chila) मुख्य रूप से चावल (Rice) के आटे या भीगे चावल के घोल से बनाया जाता है। इससे यह पतला और जालीदार बनता है।",
+      "hint": "यह छत्तीसगढ़ के मुख्य अनाज से बनता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "चावल (Rice)",
+        "मक्का (Maize)",
+        "रागी (Finger Millet)",
+        "कुट्टू (Buckwheat)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में नाश्ते या शाम के समय चाय (Tea) के साथ खाए जाने वाले तलकर बने पकवानों को क्या कहते हैं?",
+      "explanation": "बेसन (Gram Flour) या दाल की पीठी से तेल (Oil) में तलकर बनाए जाने वाले पकवानों को भजिया (Bhajiya) कहा जाता है। इन्हें चाय और चटनी (Chutney) के साथ खाया जाता है।",
+      "hint": "यह आलू, प्याज, मिर्च या बेसन से तलकर बनता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "भजिया (Bhajiya)",
+        "देहरौरी (Dehrori)",
+        "तसमई (Tasmai)",
+        "पपची (Papchi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में 'कलेवा (Kaleva)' शब्द का क्या अर्थ होता है?",
+      "explanation": "छत्तीसगढ़ी संस्कृति में 'कलेवा (Kaleva)' पारंपरिक नाश्ते, जलपान या भोजन को कहा जाता है। इसमें विभिन्न व्यंजन शामिल होते हैं।",
+      "hint": "यह खान-पान और जलपान से जुड़ा लोकशब्द है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "नाश्ता या जलपान (Breakfast / Snack)",
+        "खेती का हल (Plough)",
+        "नृत्य का प्रकार (Dance Form)",
+        "मिट्टी का बर्तन (Earthen Pot)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "चावल (Rice) के आटे को पतला बेलकर तवे (Tawa / Griddle) पर सेंकी जाने वाली पतली रोटी को क्या कहते हैं?",
+      "explanation": "चावल (Rice) के आटे से बनी पतली रोटी को पातर रोटी (Patar Roti) कहा जाता है। छत्तीसगढ़ी में 'पातर' का अर्थ पतला होता है।",
+      "hint": "इसके नाम में 'पातर' शब्द आया है, जिसका अर्थ पतला है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "पातर रोटी (Patar Roti)",
+        "धुसका (Dhuska)",
+        "खुरमी (Khurmi)",
+        "बबरा (Babra)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ी व्यंजनों में 'पिट्ठी' या 'पीठी' का क्या अर्थ होता है?",
+      "explanation": "दाल या चावल (Rice) को पानी में भिगोकर पीसने से तैयार गाढ़े घोल या पेस्ट को पीठी (Pithi) कहा जाता है। इससे बरा (Bara), भजिया या बिजौरी जैसे व्यंजन बनते हैं।",
+      "hint": "यह भीगे अनाज या दाल को पीसकर बनाया गया गाढ़ा मिश्रण है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "पीसी हुई दाल या चावल का गाढ़ा घोल",
+        "उबला हुआ पानी",
+        "सूखा नारियल",
+        "भुना हुआ नमक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 41,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में पारंपरिक व्यंजनों के साथ साग-भाजी (Leafy Vegetables) का क्या महत्व है?",
+      "explanation": "छत्तीसगढ़ (Chhattisgarh) में मौसमी साग-भाजी (Leafy Vegetables) पारंपरिक भोजन का अहम हिस्सा हैं। ये भोजन को पोषण और विविधता प्रदान करती हैं।",
+      "hint": "यहाँ अनेक प्रकार की स्थानीय पत्तियों और सागों से व्यंजन बनते हैं।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "वे पारंपरिक भोजन का महत्वपूर्ण हिस्सा हैं",
+        "उनका उपयोग केवल रंग बनाने में होता है",
+        "वे केवल विदेशों से आयात किए जाते हैं",
+        "उन्हें केवल कच्चा फेंक दिया जाता है"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में गेहूं (Wheat) के आटे या मैदा (Refined Flour) से मोड़कर तला जाने वाला और चाशनी (Syrup) में बनाया जाने वाला व्यंजन कौन-सा है?",
+      "explanation": "बिड़िया (Bidiya) आटे या मैदा (Refined Flour) को विशेष तरह से मोड़कर तलने और शक्कर की चाशनी (Syrup) में तैयार करने से बनता है। यह एक पारंपरिक मिठाई है।",
+      "hint": "इसे मोड़कर आकार देने की विधि से यह नाम जुड़ा है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "बिड़िया (Bidiya)",
+        "अमात (Aamat)",
+        "बोरे बासी (Bore Basi)",
+        "मुठिया (Muthiya)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ी व्यंजनों में 'छौंक' या 'बघार' लगाने के लिए आमतौर पर किसका प्रयोग किया जाता है?",
+      "explanation": "फरा (Phara), मुठिया (Muthiya) या साग में तेल (Oil) या घी (Ghee) गरम करके राई/सरसों (Mustard), जीरा (Cumin) या मिर्च से छौंक लगाया जाता है। इससे सुगंध और स्वाद बढ़ता है।",
+      "hint": "यह गरम तेल में मसाले चटकाकर व्यंजन में डालने की विधि है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "गरम तेल या घी में मसाले",
+        "ठंडा बर्फ का पानी",
+        "कच्चा आटा",
+        "सूखी रेत"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में जन्माष्टमी (Janmashtami) या व्रत के समय गुड़ (Jaggery) की चाशनी (Syrup) में पकाकर खाया जाने वाला जंगली कंद (Tuber) कौन-सा है?",
+      "explanation": "बैंचादी (Bainchadi) एक जंगली कंद (Tuber) है जिसे तेल में फोड़कर गुड़ (Jaggery) की चाशनी (Syrup) में पकाया जाता है। इसे व्रत-उपवास और जन्माष्टमी (Janmashtami) पर खाया जाता है।",
+      "hint": "यह एक जंगली कंद (Tuber) है जिसे गुड़ की चाशनी में पकाया जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "बैंचादी (Bainchadi)",
+        "धुसका (Dhuska)",
+        "सोहारी (Sohari)",
+        "करी लाडू (Kari Laddu)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "देहरौरी (Dehrori) बनाने के लिए चावल (Rice) को किस प्रकार पीसा जाता है?",
+      "explanation": "देहरौरी (Dehrori) के लिए भीगे हुए चावल (Rice) को दरदरा पीसा जाता है और दही (Curd) के साथ फेंटकर तला जाता है। फिर इसे चाशनी (Syrup) में डुबोया जाता है।",
+      "hint": "इसे एकदम महीन पाउडर के बजाय हल्का दानेदार पीसा जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "दरदरा (Coarsely)",
+        "बर्फ की तरह जमाकर",
+        "बिना भिगोए साबुत",
+        "उबालकर पेस्ट बनाए बिना"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में तसमई (Tasmai) की सुगंध और स्वाद बढ़ाने के लिए अक्सर क्या डाला जाता है?",
+      "explanation": "तसमई (Tasmai) को स्वादिष्ट और सुगंधित बनाने के लिए इलायची (Cardamom), लौंग या सूखे मेवे डाले जाते हैं। यह दूध और चावल (Rice) से बनती है।",
+      "hint": "यह भारतीय मिठाइयों में खुशबू के लिए इस्तेमाल होने वाला मसाला है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "इलायची (Cardamom)",
+        "काला नमक (Black Salt)",
+        "अमचूर (Dry Mango Powder)",
+        "हींग (Asafoetida)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ी व्यंजनों की क्या विशेषता उन्हें अन्य व्यंजनों से अलग पहचान देती है?",
+      "explanation": "छत्तीसगढ़ी व्यंजन भाप (Steam), तलने, भूनने और स्थानीय अनाज व साग के संतुलित प्रयोग के लिए जाने जाते हैं। ये सादगी और स्वाद के लिए प्रसिद्ध हैं।",
+      "hint": "इसमें स्थानीय सामग्री और पकाने की विविध पारंपरिक विधियों का मेल है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "स्थानीय सामग्री और भाप व तलने की विविध विधियाँ",
+        "केवल फास्ट फूड और बर्गर",
+        "केवल विदेशी मसालों का भारी प्रयोग",
+        "बिना किसी अनाज का उपयोग"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "बोरे बासी (Bore Basi) को अधिक स्वादिष्ट बनाने के लिए साथ में अक्सर क्या खाया जाता है?",
+      "explanation": "बोरे बासी (Bore Basi) के साथ चटनी (Chutney), अचार (Pickle), प्याज या भाजी खाई जाती है। इससे इसका स्वाद और बढ़ जाता है।",
+      "hint": "यह खट्टी-तीखी या नमकीन संगत के साथ खाया जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "चटनी या अचार (Chutney or Pickle)",
+        "शहद और केक",
+        "आइसक्रीम और चॉकलेट",
+        "कॉफी और बिस्किट"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 49,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में 'करी (Kari)' क्या होती है?",
+      "explanation": "छत्तीसगढ़ी में करी (Kari) बेसन (Gram Flour) से बना मोटा सेव (Sev) होता है। इससे नमकीन करी या गुड़ (Jaggery) मिलाकर मीठा लड्डू (Laddu) बनाया जाता है।",
+      "hint": "यह बेसन से तैयार एक मोटी सेव जैसी संरचना है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "बेसन का मोटा सेव (Thick Sev of Gram Flour)",
+        "चावल की खीर (Rice Kheer)",
+        "उबला आलू (Boiled Potato)",
+        "गन्ने का रस (Sugarcane Juice)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के पारंपरिक व्यंजन मुख्य रूप से किस क्षेत्र की संस्कृति और खान-पान को दर्शाते हैं?",
+      "explanation": "छत्तीसगढ़ी व्यंजन छत्तीसगढ़ (Chhattisgarh) राज्य की कृषि परंपरा, त्योहारों और लोक संस्कृति को दर्शाते हैं। यहाँ के व्यंजन सरल और स्वादिष्ट होते हैं।",
+      "hint": "यह वही राज्य है जिसे 'धान का कटोरा' कहा जाता है।",
+      "difficulty": "easy",
+      "topic": "Chhattisgarhi vyanjan",
+      "reference": "",
+      "options": [
+        "छत्तीसगढ़ (Chhattisgarh)",
+        "राजस्थान (Rajasthan)",
+        "पंजाब (Punjab)",
+        "हिमाचल प्रदेश (Himachal Pradesh)"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-16T03:26:00Z"
+}
