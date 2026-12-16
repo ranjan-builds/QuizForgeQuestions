@@ -1,0 +1,372 @@
+{
+  "id": "quiz_cg8m4p2q_k7r9x",
+  "title": "छत्तीसगढ़ के अभयारण्य",
+  "subject": "Chhattishgarh",
+  "topic": "Chhattisgarh Abhyaran",
+  "difficulty": "Medium",
+  "language": "Hindi",
+  "config": {
+    "subject": "Chhattishgarh",
+    "customSubject": "",
+    "topic": "Chhattisgarh Abhyaran",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 20,
+    "difficulty": "Medium",
+    "format": "single_select",
+    "timerMinutes": 7,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में कुल कितने वन्यजीव अभयारण्य हैं?",
+      "explanation": "लोकसभा में दिसंबर 2024 में दिए गए सरकारी उत्तर के अनुसार छत्तीसगढ़ में 11 वन्यजीव अभयारण्य हैं।",
+      "hint": "इनकी संख्या 10 से अधिक है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का सबसे पुराना वन्यजीव अभयारण्य कौन-सा माना जाता है?",
+      "explanation": "सीतानदी अभयारण्य की स्थापना 1974 में हुई थी और इसे राज्य का सबसे पुराना अभयारण्य माना जाता है।",
+      "hint": "यह धमतरी जिले में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "उदंती",
+        "सीतानदी",
+        "पामेड़",
+        "बारनवापारा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "सीतानदी वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "सीतानदी वन्यजीव अभयारण्य छत्तीसगढ़ के धमतरी जिले में स्थित है।",
+      "hint": "यह जिला महानदी क्षेत्र के लिए भी जाना जाता है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "गरियाबंद",
+        "कांकेर",
+        "बस्तर",
+        "धमतरी"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "अचानकमार वन्यजीव अभयारण्य किस क्षेत्र में स्थित है?",
+      "explanation": "अचानकमार अभयारण्य वर्तमान में मुख्य रूप से मुंगेली जिले के क्षेत्र में स्थित है।",
+      "hint": "इसका संबंध मैकल पर्वतीय क्षेत्र से है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "मुंगेली",
+        "जशपुर",
+        "बीजापुर",
+        "धमतरी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "बादलखोल वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "बादलखोल वन्यजीव अभयारण्य जशपुर जिले में स्थित है।",
+      "hint": "यह छत्तीसगढ़ के उत्तरी भाग में है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "कबीरधाम",
+        "जशपुर",
+        "सूरजपुर",
+        "महासमुंद"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "बारनवापारा वन्यजीव अभयारण्य किन जिलों के क्षेत्र में फैला है?",
+      "explanation": "बारनवापारा अभयारण्य महासमुंद तथा बलौदाबाजार-भाटापारा क्षेत्र में स्थित है।",
+      "hint": "इसका नाम दो स्थानीय स्थानों के नामों से मिलकर बना है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "बस्तर और कोंडागांव",
+        "धमतरी और गरियाबंद",
+        "महासमुंद और बलौदाबाजार",
+        "जशपुर और रायगढ़"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "गोमर्डा वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "गोमर्डा अभयारण्य वर्तमान में सारंगढ़-बिलाईगढ़ जिले के क्षेत्र में स्थित है।",
+      "hint": "यह पहले रायगढ़ जिले के क्षेत्र में आता था।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "सारंगढ़-बिलाईगढ़",
+        "कोरबा",
+        "धमतरी",
+        "बीजापुर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "भैरमगढ़ वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "भैरमगढ़ वन्यजीव अभयारण्य बीजापुर जिले में स्थित है।",
+      "hint": "यह बस्तर संभाग के दक्षिणी क्षेत्र में है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "कांकेर",
+        "नारायणपुर",
+        "कोंडागांव",
+        "बीजापुर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "भोरमदेव वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "भोरमदेव वन्यजीव अभयारण्य कबीरधाम जिले में स्थित है।",
+      "hint": "इस जिले का पुराना नाम कवर्धा है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "कबीरधाम",
+        "मुंगेली",
+        "बेमेतरा",
+        "राजनांदगांव"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "उदंती वन्यजीव अभयारण्य किस वन्यजीव के संरक्षण के लिए विशेष रूप से प्रसिद्ध है?",
+      "explanation": "उदंती अभयारण्य वन भैंसा संरक्षण के लिए विशेष रूप से प्रसिद्ध है।",
+      "hint": "यह छत्तीसगढ़ का राजकीय पशु भी है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "हाथी",
+        "वन भैंसा",
+        "कस्तूरी मृग",
+        "गैंडा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "उदंती वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "उदंती वन्यजीव अभयारण्य गरियाबंद जिले में स्थित है।",
+      "hint": "यह जिला रायपुर संभाग में आता है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "धमतरी",
+        "महासमुंद",
+        "गरियाबंद",
+        "बलौदाबाजार"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "पामेड़ वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "पामेड़ वन्यजीव अभयारण्य बीजापुर जिले में स्थित है।",
+      "hint": "यह दक्षिण छत्तीसगढ़ के वन क्षेत्र में है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "सुकमा",
+        "दंतेवाड़ा",
+        "नारायणपुर",
+        "बीजापुर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "सेमरसोत वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "सेमरसोत अभयारण्य बलरामपुर-रामानुजगंज जिले में स्थित है।",
+      "hint": "यह सरगुजा संभाग के उत्तरी क्षेत्र में है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "बलरामपुर-रामानुजगंज",
+        "जशपुर",
+        "कोरिया",
+        "सूरजपुर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "तमोर पिंगला वन्यजीव अभयारण्य किस जिले में स्थित है?",
+      "explanation": "तमोर पिंगला वन्यजीव अभयारण्य सूरजपुर जिले में स्थित है।",
+      "hint": "यह गुरु घासीदास-तमोर पिंगला टाइगर रिजर्व का हिस्सा है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "कोरिया",
+        "सूरजपुर",
+        "जशपुर",
+        "बलरामपुर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का कौन-सा अभयारण्य सोनकुत्ता (जंगली कुत्ता) के लिए प्रसिद्ध है?",
+      "explanation": "गोमर्डा अभयारण्य जंगली कुत्ते यानी सोनकुत्ता के लिए जाना जाता है।",
+      "hint": "यह सारंगढ़-बिलाईगढ़ जिले में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "पामेड़",
+        "सीतानदी",
+        "गोमर्डा",
+        "बादलखोल"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "अचानकमार वन्यजीव अभयारण्य को टाइगर रिजर्व का दर्जा किस वर्ष मिला?",
+      "explanation": "अचानकमार को वर्ष 2009 में टाइगर रिजर्व घोषित किया गया था।",
+      "hint": "यह वर्ष 2000 के बाद का दशक है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "2005",
+        "2007",
+        "2011",
+        "2009"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "कौन-सा अभयारण्य उदंती-सीतानदी टाइगर रिजर्व का हिस्सा है?",
+      "explanation": "उदंती और सीतानदी दोनों वन्यजीव अभयारण्य मिलकर उदंती-सीतानदी टाइगर रिजर्व का आधार बनाते हैं।",
+      "hint": "इस टाइगर रिजर्व के नाम में दोनों अभयारण्यों के नाम हैं।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "सीतानदी",
+        "बादलखोल",
+        "गोमर्डा",
+        "भोरमदेव"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का कौन-सा अभयारण्य हाथियों के आवास वाले बादलखोल-तमोर पिंगला क्षेत्र से संबंधित है?",
+      "explanation": "बादलखोल और तमोर पिंगला क्षेत्र बादलखोल-तमोर पिंगला हाथी रिजर्व से संबंधित हैं।",
+      "hint": "इस क्षेत्र के नाम में दो अभयारण्यों के नाम शामिल हैं।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "पामेड़",
+        "बादलखोल",
+        "भैरमगढ़",
+        "सीतानदी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "कौन-सा अभयारण्य वन भैंसा के संरक्षण के लिए जाना जाता है और बीजापुर जिले में स्थित है?",
+      "explanation": "भैरमगढ़ अभयारण्य बीजापुर जिले में है और वन भैंसा के आवास के लिए जाना जाता है।",
+      "hint": "इसका नाम भैरम से शुरू होता है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "उदंती",
+        "सीतानदी",
+        "भैरमगढ़",
+        "बारनवापारा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का कौन-सा अभयारण्य राज्य गठन के बाद स्थापित किया गया था?",
+      "explanation": "भोरमदेव अभयारण्य वर्ष 2001 में स्थापित हुआ, इसलिए यह छत्तीसगढ़ राज्य गठन के बाद का अभयारण्य है।",
+      "hint": "यह कबीरधाम जिले में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "Chhattisgarh Abhyaran",
+      "reference": "",
+      "options": [
+        "सीतानदी",
+        "बादलखोल",
+        "अचानकमार",
+        "भोरमदेव"
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-16T01:52:00Z"
+}
