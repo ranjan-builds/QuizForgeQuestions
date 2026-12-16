@@ -1,0 +1,1392 @@
+{
+  "id": "quiz_cg8m2k4p_a7x9q",
+  "title": "छत्तीसगढ़ी आभूषण",
+  "subject": "Chhattishgarh",
+  "topic": "Chhattisgarhi Aabhushan",
+  "difficulty": "Easy",
+  "language": "Hindi",
+  "config": {
+    "subject": "Chhattishgarh",
+    "customSubject": "",
+    "topic": "Chhattisgarhi Aabhushan",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 80,
+    "difficulty": "Easy",
+    "format": "single_select",
+    "timerMinutes": 27,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "सुतिया सामान्यतः कहाँ पहना जाता है?",
+      "explanation": "सुतिया सामान्यतः कहाँ पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "गले में",
+        "कमर में",
+        "पैर में",
+        "हाथ में"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "पायल किस अंग में पहनी जाती है?",
+      "explanation": "पायल किस अंग में पहनी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कलाई",
+        "गर्दन",
+        "टखने",
+        "माथे"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "बिछिया सामान्यतः कहाँ पहनी जाती है?",
+      "explanation": "बिछिया सामान्यतः कहाँ पहनी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "हाथ की उंगली",
+        "पैर की उंगली",
+        "कान",
+        "नाक"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "झुमका किस अंग का आभूषण है?",
+      "explanation": "झुमका किस अंग का आभूषण है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "नाक",
+        "गर्दन",
+        "कमर",
+        "कान"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "नथ कहाँ पहनी जाती है?",
+      "explanation": "नथ कहाँ पहनी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "नाक",
+        "कान",
+        "माथा",
+        "कलाई"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "चूड़ी कहाँ पहनी जाती है?",
+      "explanation": "चूड़ी कहाँ पहनी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "टखने",
+        "कलाई",
+        "कमर",
+        "गर्दन"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "मांगटीका कहाँ सजाया जाता है?",
+      "explanation": "मांगटीका कहाँ सजाया जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कान",
+        "नाक",
+        "माथा",
+        "ठोड़ी"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "कमरबंद किस अंग पर पहना जाता है?",
+      "explanation": "कमरबंद किस अंग पर पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "गर्दन",
+        "कलाई",
+        "टखना",
+        "कमर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "अंगूठी कहाँ पहनी जाती है?",
+      "explanation": "अंगूठी कहाँ पहनी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "अंगुली",
+        "कान",
+        "नाक",
+        "टखना"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "बाजूबंद कहाँ पहना जाता है?",
+      "explanation": "बाजूबंद कहाँ पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पैर",
+        "बांह",
+        "माथा",
+        "कमर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "कर्णफूल किस अंग को सजाता है?",
+      "explanation": "कर्णफूल किस अंग को सजाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "नाक",
+        "गर्दन",
+        "कान",
+        "हाथ"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "मंगलसूत्र सामान्यतः कहाँ पहना जाता है?",
+      "explanation": "मंगलसूत्र सामान्यतः कहाँ पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पैर",
+        "कलाई",
+        "माथा",
+        "गला"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "कड़ा किस प्रकार का आभूषण है?",
+      "explanation": "कड़ा किस प्रकार का आभूषण है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "गोलाकार हाथ का आभूषण",
+        "नाक का आभूषण",
+        "माथे का आभूषण",
+        "बालों का आभूषण"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "पारंपरिक पायल प्रायः किस धातु की होती है?",
+      "explanation": "पारंपरिक पायल प्रायः किस धातु की होती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "तांबा",
+        "चांदी",
+        "लोहा",
+        "सीसा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "स्वर्ण आभूषण किस धातु से बनते हैं?",
+      "explanation": "स्वर्ण आभूषण किस धातु से बनते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "लोहा",
+        "जस्ता",
+        "सोना",
+        "टिन"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "नाक की छोटी कीलनुमा सजावट को क्या कहते हैं?",
+      "explanation": "नाक की छोटी कीलनुमा सजावट को क्या कहते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पायल",
+        "बाजूबंद",
+        "हंसली",
+        "लौंग"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "हंसली किस अंग के आसपास पहनी जाती है?",
+      "explanation": "हंसली किस अंग के आसपास पहनी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "गर्दन",
+        "पैर",
+        "कलाई",
+        "कमर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "बिछिया किस परंपरा से जुड़ी मानी जाती है?",
+      "explanation": "बिछिया किस परंपरा से जुड़ी मानी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "खेती",
+        "वैवाहिक परंपरा",
+        "खेल",
+        "शिक्षा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "बाली किस अंग का आभूषण है?",
+      "explanation": "बाली किस अंग का आभूषण है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "करधन",
+        "पायल",
+        "कान",
+        "बिछिया"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "करधन कहाँ पहना जाता है?",
+      "explanation": "करधन कहाँ पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कान",
+        "नाक",
+        "गर्दन",
+        "कमर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "बिंदी सामान्यतः कहाँ लगाई जाती है?",
+      "explanation": "बिंदी सामान्यतः कहाँ लगाई जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "माथे पर",
+        "पैर में",
+        "कलाई में",
+        "कमर में"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "पैर की अंगुलियों में पहने जाने वाले छल्ले को क्या कहते हैं?",
+      "explanation": "पैर की अंगुलियों में पहने जाने वाले छल्ले को क्या कहते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "मांगटीका",
+        "बिछिया",
+        "बाजूबंद",
+        "हंसली"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "हार कहाँ पहना जाता है?",
+      "explanation": "हार कहाँ पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कलाई",
+        "टखना",
+        "गला",
+        "माथा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "पहुंची किस अंग में पहनी जाती है?",
+      "explanation": "पहुंची किस अंग में पहनी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "नाक",
+        "बिछिया",
+        "पायल",
+        "कलाई"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "सोना-चांदी के आभूषण बनाने वाले कारीगर को क्या कहते हैं?",
+      "explanation": "सोना-चांदी के आभूषण बनाने वाले कारीगर को क्या कहते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "सुनार",
+        "कुम्हार",
+        "लोहार",
+        "बढ़ई"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "चांदी का सामान्य रंग कैसा होता है?",
+      "explanation": "चांदी का सामान्य रंग कैसा होता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "लाल",
+        "सफेद चमकीला",
+        "हरा",
+        "नीला"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "जूड़ा सजाने के लिए किसका उपयोग होता है?",
+      "explanation": "जूड़ा सजाने के लिए किसका उपयोग होता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पायल",
+        "बिछिया",
+        "जूड़ा-पिन",
+        "करधन"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "घुंघरूदार पैर के आभूषण का सामान्य नाम क्या है?",
+      "explanation": "घुंघरूदार पैर के आभूषण का सामान्य नाम क्या है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "मांगटीका",
+        "हंसली",
+        "नथ",
+        "घुंघरू पायल"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "मोती का उपयोग आभूषणों में किस रूप में होता है?",
+      "explanation": "मोती का उपयोग आभूषणों में किस रूप में होता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "सजावटी मनके",
+        "ईंधन",
+        "औजार",
+        "कपड़ा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "लाल रंग का प्रसिद्ध रत्न कौन-सा है?",
+      "explanation": "लाल रंग का प्रसिद्ध रत्न कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पन्ना",
+        "माणिक",
+        "नीलम",
+        "मोती"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "पन्ना रत्न का सामान्य रंग क्या है?",
+      "explanation": "पन्ना रत्न का सामान्य रंग क्या है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पीला",
+        "लाल",
+        "हरा",
+        "काला"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "नीलम रत्न का प्रमुख रंग क्या है?",
+      "explanation": "नीलम रत्न का प्रमुख रंग क्या है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "हरा",
+        "सफेद",
+        "लाल",
+        "नीला"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "आभूषण सुरक्षित रखने के लिए क्या उपयोग किया जाता है?",
+      "explanation": "आभूषण सुरक्षित रखने के लिए क्या उपयोग किया जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "आभूषण डिब्बी",
+        "हल",
+        "कुदाल",
+        "टोकरी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "मोतियों या मनकों को क्रम में पिरोकर क्या बनाया जा सकता है?",
+      "explanation": "मोतियों या मनकों को क्रम में पिरोकर क्या बनाया जा सकता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कंघी",
+        "माला",
+        "जूता",
+        "कमर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "'कर्ण' शब्द का संबंध किस अंग से है?",
+      "explanation": "'कर्ण' शब्द का संबंध किस अंग से है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "करधन",
+        "पायल",
+        "कान",
+        "बिछिया"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "घुंघरू का मुख्य गुण क्या है?",
+      "explanation": "घुंघरू का मुख्य गुण क्या है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "रंग बदलना",
+        "पानी सोखना",
+        "चमकना बंद करना",
+        "झंकार पैदा करना"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "हाथ की कलाई में पहना जाने वाला गोल आभूषण कौन-सा है?",
+      "explanation": "हाथ की कलाई में पहना जाने वाला गोल आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "चूड़ी",
+        "नथ",
+        "बिछिया",
+        "मांगटीका"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "मोतियों की लड़ी किस आभूषण में उपयोग हो सकती है?",
+      "explanation": "मोतियों की लड़ी किस आभूषण में उपयोग हो सकती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "जूते",
+        "हार",
+        "कंघी",
+        "कमर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "नाक में पहने जाने वाले बड़े गोल आभूषण को क्या कहते हैं?",
+      "explanation": "नाक में पहने जाने वाले बड़े गोल आभूषण को क्या कहते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "बाजूबंद",
+        "हंसली",
+        "नथ",
+        "करधन"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "माथे पर पहना जाने वाला आभूषण कौन-सा है?",
+      "explanation": "माथे पर पहना जाने वाला आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पायल",
+        "बिछिया",
+        "कड़ा",
+        "मांगटीका"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 41,
+      "type": "single_select",
+      "question": "मेखला या कमर-पट्टी किस अंग से संबंधित है?",
+      "explanation": "मेखला या कमर-पट्टी किस अंग से संबंधित है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कमर",
+        "कान",
+        "माथा",
+        "पैर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "टखने के आसपास कौन-सा आभूषण पहना जाता है?",
+      "explanation": "टखने के आसपास कौन-सा आभूषण पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "हंसली",
+        "पायल",
+        "मांगटीका",
+        "नथ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "आभूषण में नीचे लटकने वाले सजावटी हिस्से को क्या कहते हैं?",
+      "explanation": "आभूषण में नीचे लटकने वाले सजावटी हिस्से को क्या कहते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "धागा काटना",
+        "धातु गलाना",
+        "लटकन",
+        "आभूषण साफ करना"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "कान की लौ में छेद करके कौन-सा आभूषण पहना जाता है?",
+      "explanation": "कान की लौ में छेद करके कौन-सा आभूषण पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "करधन",
+        "पायल",
+        "बाजूबंद",
+        "बाली"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "'मणि' शब्द का सामान्य अर्थ क्या है?",
+      "explanation": "'मणि' शब्द का सामान्य अर्थ क्या है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "रत्न",
+        "लकड़ी",
+        "कपड़ा",
+        "मिट्टी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "आभूषण की चमक लौटाने की प्रक्रिया क्या कहलाती है?",
+      "explanation": "आभूषण की चमक लौटाने की प्रक्रिया क्या कहलाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "बुनाई",
+        "पॉलिश",
+        "सिलाई",
+        "रंगाई"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "बांह के ऊपरी हिस्से में कौन-सा आभूषण पहना जाता है?",
+      "explanation": "बांह के ऊपरी हिस्से में कौन-सा आभूषण पहना जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "बिछिया",
+        "नथ",
+        "बाजूबंद",
+        "पायल"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "कई लड़ियों वाला गले का आभूषण कौन-सा है?",
+      "explanation": "कई लड़ियों वाला गले का आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पायल",
+        "बिछिया",
+        "कड़ा",
+        "बहुलड़ी हार"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 49,
+      "type": "single_select",
+      "question": "धातु को गर्म करके तरल बनाने की प्रक्रिया क्या कहलाती है?",
+      "explanation": "धातु को गर्म करके तरल बनाने की प्रक्रिया क्या कहलाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "गलाना",
+        "बुनना",
+        "सुखाना",
+        "छानना"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "नकली रत्नों का उपयोग मुख्यतः किसलिए होता है?",
+      "explanation": "नकली रत्नों का उपयोग मुख्यतः किसलिए होता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "खाना पकाना",
+        "सजावट",
+        "खेती",
+        "लेखन"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 51,
+      "type": "single_select",
+      "question": "पैर के अंगूठे में कौन-सा आभूषण पहना जा सकता है?",
+      "explanation": "पैर के अंगूठे में कौन-सा आभूषण पहना जा सकता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कर्णफूल",
+        "मांगटीका",
+        "बिछिया",
+        "हंसली"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 52,
+      "type": "single_select",
+      "question": "छोटे मोतियों को पिरोकर बना गले का आभूषण क्या कहलाता है?",
+      "explanation": "छोटे मोतियों को पिरोकर बना गले का आभूषण क्या कहलाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कड़ा",
+        "मोतीमाला",
+        "नथ",
+        "पायल"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 53,
+      "type": "single_select",
+      "question": "कलाई में पहना जाने वाला पारंपरिक आभूषण कौन-सा है?",
+      "explanation": "कलाई में पहना जाने वाला पारंपरिक आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "नथ",
+        "पायल",
+        "पहुंची",
+        "करधन"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 54,
+      "type": "single_select",
+      "question": "'जड़ाऊ' बनावट किससे संबंधित है?",
+      "explanation": "'जड़ाऊ' बनावट किससे संबंधित है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "रत्न जड़ने की शैली",
+        "कपड़ा बुनने की शैली",
+        "लकड़ी काटने की शैली",
+        "मिट्टी पकाने की शैली"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 55,
+      "type": "single_select",
+      "question": "पैर में पहना जाने वाला प्रमुख पारंपरिक आभूषण कौन-सा है?",
+      "explanation": "पैर में पहना जाने वाला प्रमुख पारंपरिक आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "हंसली",
+        "पायल",
+        "कर्णफूल",
+        "मांगटीका"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 56,
+      "type": "single_select",
+      "question": "फूल के आकार का कान का आभूषण क्या कहलाता है?",
+      "explanation": "फूल के आकार का कान का आभूषण क्या कहलाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "करधन",
+        "बिछिया",
+        "कर्णफूल",
+        "पायल"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 57,
+      "type": "single_select",
+      "question": "गले के पास पहनी जाने वाली छोटी माला को क्या कहते हैं?",
+      "explanation": "गले के पास पहनी जाने वाली छोटी माला को क्या कहते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पायल",
+        "कंठी",
+        "बाजूबंद",
+        "बिछिया"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 58,
+      "type": "single_select",
+      "question": "आभूषण बनाने में धातु के तार का उपयोग किसलिए होता है?",
+      "explanation": "आभूषण बनाने में धातु के तार का उपयोग किसलिए होता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "केवल रंगने",
+        "केवल धोने",
+        "आकार और जोड़ बनाने",
+        "केवल पैकिंग"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 59,
+      "type": "single_select",
+      "question": "पारंपरिक आभूषण लोकजीवन के किस पहलू का हिस्सा हैं?",
+      "explanation": "पारंपरिक आभूषण लोकजीवन के किस पहलू का हिस्सा हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "लोकसंस्कृति",
+        "मौसम विज्ञान",
+        "गणितीय सूत्र",
+        "खगोल विज्ञान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 60,
+      "type": "single_select",
+      "question": "आभूषणों के डिजाइन पर किसका प्रभाव पड़ता है?",
+      "explanation": "आभूषणों के डिजाइन पर किसका प्रभाव पड़ता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "केवल गणित",
+        "स्थानीय संस्कृति",
+        "केवल मौसम",
+        "केवल खेल"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 61,
+      "type": "single_select",
+      "question": "मनके किन सामग्रियों से बनाए जा सकते हैं?",
+      "explanation": "मनके किन सामग्रियों से बनाए जा सकते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "केवल पानी",
+        "केवल धुआँ",
+        "कांच और अन्य सामग्री",
+        "केवल हवा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 62,
+      "type": "single_select",
+      "question": "गर्दन के चारों ओर पहना जाने वाला आभूषण कौन-सा है?",
+      "explanation": "गर्दन के चारों ओर पहना जाने वाला आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "बिछिया",
+        "पायल",
+        "बाजूबंद",
+        "हार"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 63,
+      "type": "single_select",
+      "question": "नाक के एक ओर पहना जाने वाला छोटा आभूषण कौन-सा है?",
+      "explanation": "नाक के एक ओर पहना जाने वाला छोटा आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "लौंग",
+        "पायल",
+        "करधन",
+        "हंसली"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 64,
+      "type": "single_select",
+      "question": "कुंदन किससे संबंधित है?",
+      "explanation": "कुंदन किससे संबंधित है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कपड़ा रंगना",
+        "रत्न जड़ाई की कला",
+        "मिट्टी पकाना",
+        "लकड़ी तराशना"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 65,
+      "type": "single_select",
+      "question": "बांह में पहना जाने वाला आभूषण कौन-सा है?",
+      "explanation": "बांह में पहना जाने वाला आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "बिछिया",
+        "नथ",
+        "बाजूबंद",
+        "पायल"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 66,
+      "type": "single_select",
+      "question": "फूल और पत्ती की आकृतियां किस प्रकार के डिजाइन हैं?",
+      "explanation": "फूल और पत्ती की आकृतियां किस प्रकार के डिजाइन हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "औद्योगिक नक्शा",
+        "गणितीय चिह्न",
+        "यांत्रिक पुर्जा",
+        "प्राकृतिक डिजाइन"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 67,
+      "type": "single_select",
+      "question": "पैर की अंगुलियों में पहना जाने वाला आभूषण कौन-सा है?",
+      "explanation": "पैर की अंगुलियों में पहना जाने वाला आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "बिछिया",
+        "कर्णफूल",
+        "मांगटीका",
+        "हंसली"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 68,
+      "type": "single_select",
+      "question": "जंजीर आभूषण सामान्यतः किससे बनती है?",
+      "explanation": "जंजीर आभूषण सामान्यतः किससे बनती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "जूते",
+        "जुड़ी हुई कड़ियों",
+        "टोपी",
+        "कंघी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 69,
+      "type": "single_select",
+      "question": "माथापट्टी कहाँ पहनी जाती है?",
+      "explanation": "माथापट्टी कहाँ पहनी जाती है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "पैर",
+        "कलाई",
+        "माथा",
+        "कमर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 70,
+      "type": "single_select",
+      "question": "धातु की कड़ियों को जोड़कर क्या बनाया जाता है?",
+      "explanation": "धातु की कड़ियों को जोड़कर क्या बनाया जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "कागज की पट्टियां",
+        "सूखी पत्तियां",
+        "मिट्टी के ढेले",
+        "चेन"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 71,
+      "type": "single_select",
+      "question": "'कंठ' शब्द का संबंध किस अंग से है?",
+      "explanation": "'कंठ' शब्द का संबंध किस अंग से है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "गला",
+        "पैर",
+        "कलाई",
+        "नाक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 72,
+      "type": "single_select",
+      "question": "कलाई में पहना जाने वाला आभूषण कौन-सा है?",
+      "explanation": "कलाई में पहना जाने वाला आभूषण कौन-सा है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "नथ",
+        "कंगन",
+        "पायल",
+        "मांगटीका"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 73,
+      "type": "single_select",
+      "question": "छोटे घुंघरू किस आभूषण में लगे हो सकते हैं?",
+      "explanation": "छोटे घुंघरू किस आभूषण में लगे हो सकते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "हंसली",
+        "नथ",
+        "पायल",
+        "मांगटीका"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 74,
+      "type": "single_select",
+      "question": "बालों की मांग पर कौन-सा आभूषण सजाया जाता है?",
+      "explanation": "बालों की मांग पर कौन-सा आभूषण सजाया जाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "करधन",
+        "बाजूबंद",
+        "पायल",
+        "मांगटीका"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 75,
+      "type": "single_select",
+      "question": "रजत आभूषण किस धातु से बने होते हैं?",
+      "explanation": "रजत आभूषण किस धातु से बने होते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "चांदी",
+        "सोना",
+        "तांबा",
+        "लोहा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 76,
+      "type": "single_select",
+      "question": "स्वर्ण आभूषण किस धातु से बने होते हैं?",
+      "explanation": "स्वर्ण आभूषण किस धातु से बने होते हैं के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "चांदी",
+        "सोना",
+        "लोहा",
+        "पीतल"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 77,
+      "type": "single_select",
+      "question": "मीनाकारी किससे संबंधित है?",
+      "explanation": "मीनाकारी किससे संबंधित है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "धातु गलाना",
+        "रत्न काटना",
+        "रंगीन इनेमल की सजावट",
+        "धागा बुनना"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 78,
+      "type": "single_select",
+      "question": "आभूषण को खोलने-बंद करने वाला छोटा हिस्सा क्या कहलाता है?",
+      "explanation": "आभूषण को खोलने-बंद करने वाला छोटा हिस्सा क्या कहलाता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "मनका",
+        "रत्न",
+        "लटकन",
+        "हुक"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 79,
+      "type": "single_select",
+      "question": "नक्काशी का क्या अर्थ है?",
+      "explanation": "नक्काशी का क्या अर्थ है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "उकेरकर डिजाइन बनाना",
+        "कपड़ा धोना",
+        "धातु रंगना",
+        "रत्न तौलना"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 80,
+      "type": "single_select",
+      "question": "पारंपरिक आभूषणों का अध्ययन किसे समझने में मदद करता है?",
+      "explanation": "पारंपरिक आभूषणों का अध्ययन किसे समझने में मदद करता है के बारे में सही जानकारी यही है।",
+      "hint": "आभूषण के नाम और उसके पारंपरिक उपयोग पर ध्यान दें।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarhi Aabhushan",
+      "reference": "",
+      "options": [
+        "अंतरिक्ष विज्ञान",
+        "लोकसंस्कृति",
+        "रसायन प्रयोग",
+        "समुद्री जीव विज्ञान"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-16T00:00:00Z"
+}
