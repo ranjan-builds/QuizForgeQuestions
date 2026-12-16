@@ -1,0 +1,5132 @@
+{
+  "id": "quiz_indriv30_k8m9p",
+  "title": "भारत की संपूर्ण नदियाँ क्विज़",
+  "subject": "भारत का भूगोल",
+  "topic": "भारत की नदियाँ",
+  "difficulty": "Easy",
+  "language": "Hindi",
+  "config": {
+    "subject": "भारत का भूगोल",
+    "customSubject": "",
+    "topic": "भारत की नदियाँ",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 300,
+    "difficulty": "Easy",
+    "format": "single_select",
+    "timerMinutes": 100,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "गंगा नदी की कुल लंबाई कितनी है?",
+      "explanation": "गंगा नदी भारत की सबसे लंबी नदी है जिसकी कुल लंबाई 2525 कि.मी. है।",
+      "hint": "यह 2500 से थोड़ी अधिक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "2525 कि.मी. (km)",
+        "2880 कि.मी. (km)",
+        "1465 कि.मी. (km)",
+        "1312 कि.मी. (km)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "भारत की सबसे लंबी नदी कौन सी है?",
+      "explanation": "भारत के भीतर प्रवाह और कुल लंबाई के दृष्टिकोण से गंगा भारत की सबसे लंबी नदी है।",
+      "hint": "यह भारत की राष्ट्रीय नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी (Godavari)",
+        "गंगा (Ganges)",
+        "यमुना (Yamuna)",
+        "नर्मदा (Narmada)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "गंगा नदी का उद्गम स्थल कहाँ स्थित है?",
+      "explanation": "गंगा नदी की मुख्य धारा भागीरथी उत्तराखंड के उत्तरकाशी जिले में गंगोत्री हिमनद (गोमुख) से निकलती है।",
+      "hint": "यह उत्तरकाशी जिले के हिमनद से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "यमुनोत्री (Yamunotri)",
+        "मानसरोवर (Mansarovar)",
+        "गंगोत्री हिमनद (Gangotri Glacier)",
+        "अमरकंटक (Amarkantak)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "भागीरथी और अलकनंदा नदियाँ कहाँ मिलकर गंगा कहलाती हैं?",
+      "explanation": "उत्तराखंड के देवप्रयाग में भागीरथी और अलकनंदा नदियों का संगम होता है जिसके बाद इसे गंगा कहा जाता है।",
+      "hint": "यह पंच प्रयागों में से अंतिम प्रयाग है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "रूद्रप्रयाग (Rudraprayag)",
+        "कर्णप्रयाग (Karnaprayag)",
+        "विष्णुप्रयाग (Vishnuprayag)",
+        "देवप्रयाग (Devprayag)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "यमुना नदी का उद्गम स्थल कौन सा है?",
+      "explanation": "यमुना नदी का उद्गम उत्तराखंड के बंदरपूंछ चोटी पर स्थित यमुनोत्री ग्लेशियर से होता है।",
+      "hint": "यह बंदरपूंछ चोटी के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "यमुनोत्री ग्लेशियर (Yamunotri Glacier)",
+        "गंगोत्री ग्लेशियर (Gangotri Glacier)",
+        "मानसरोवर झील (Mansarovar Lake)",
+        "रोहतांग दर्रा (Rohtang Pass)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "यमुना नदी की कुल लंबाई कितनी है?",
+      "explanation": "यमुना भारत की सबसे लंबी सहायक नदी है जिसकी कुल लंबाई 1376 कि.मी. है।",
+      "hint": "यह 1300 कि.मी. से अधिक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "1200 कि.मी. (km)",
+        "1376 कि.मी. (km)",
+        "1465 कि.मी. (km)",
+        "2525 कि.मी. (km)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "सिंधु नदी का उद्गम स्थल कहाँ स्थित है?",
+      "explanation": "सिंधु नदी का उद्गम तिब्बत में मानसरोवर झील के निकट सिनकाबाब (सिंह खंबाब) हिमनद से होता है।",
+      "hint": "यह तिब्बत स्थित पवित्र झील के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अमरकंटक (Amarkantak)",
+        "महाबलेश्वर (Mahabaleshwar)",
+        "मानसरोवर झील (Mansarovar Lake)",
+        "नाग पहाड़ी (Nag Hills)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "सिंधु नदी की कुल लंबाई कितनी है?",
+      "explanation": "सिंधु नदी की कुल लंबाई 2880 कि.मी. है, जिसमें से 1114 कि.मी. भारत में प्रवाहित होती है।",
+      "hint": "यह लगभग 2900 कि.मी. के करीब है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "1114 कि.मी. (km)",
+        "1400 कि.मी. (km)",
+        "2900 कि.मी. (km)",
+        "2880 कि.मी. (km)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "भारत के भीतर सिंधु नदी की प्रवाह लंबाई कितनी है?",
+      "explanation": "सिंधु नदी भारत के लद्दाख क्षेत्र में लगभग 1114 कि.मी. लंबाई में बहती है।",
+      "hint": "यह 1100 कि.मी. के निकट है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "1114 कि.मी. (km)",
+        "2880 कि.मी. (km)",
+        "900 कि.मी. (km)",
+        "1376 कि.मी. (km)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी का उद्गम किस ग्लेशियर से होता है?",
+      "explanation": "ब्रह्मपुत्र नदी तिब्बत में मानसरोवर झील के पास चेमायुंगडुंग ग्लेशियर से निकलती है।",
+      "hint": "इसका नाम 'चेमा' से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगोत्री (Gangotri)",
+        "चेमायुंगडुंग ग्लेशियर (Chemayungdung Glacier)",
+        "यमुनोत्री (Yamunotri)",
+        "सिंकाबाब (Sinkabab)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी की कुल लंबाई कितनी है?",
+      "explanation": "ब्रह्मपुत्र नदी की कुल लंबाई 2900 कि.मी. है जो तिब्बत, भारत और बांग्लादेश में प्रवाहित होती है।",
+      "hint": "यह 2900 कि.मी. है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "2525 कि.मी. (km)",
+        "1376 कि.मी. (km)",
+        "2900 कि.मी. (km)",
+        "1465 कि.मी. (km)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी भारत में लगभग कितने कि.मी. लंबाई में बहती है?",
+      "explanation": "ब्रह्मपुत्र नदी भारत के अरुणाचल प्रदेश और असम राज्यों में लगभग 900 कि.मी. प्रवाहित होती है।",
+      "hint": "यह 1000 कि.मी. से कम है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "2900 कि.मी. (km)",
+        "1400 कि.मी. (km)",
+        "1114 कि.मी. (km)",
+        "900 कि.मी. (km)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "दक्षिण भारत की सबसे लंबी नदी गोदावरी की कुल लंबाई कितनी है?",
+      "explanation": "गोदावरी नदी प्रायद्वीपीय भारत की सबसे लंबी नदी है जिसकी कुल लंबाई 1465 कि.मी. है।",
+      "hint": "यह 1450 कि.मी. से अधिक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "1465 कि.मी. (km)",
+        "1312 कि.मी. (km)",
+        "1400 कि.मी. (km)",
+        "800 कि.मी. (km)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "गोदावरी नदी का उद्गम स्थल कहाँ स्थित है?",
+      "explanation": "गोदावरी नदी महाराष्ट्र के नासिक जिले में स्थित त्र्यंबकेश्वर पहाड़ी से निकलती है।",
+      "hint": "यह नासिक जिले में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "महाबलेश्वर (Mahabaleshwar)",
+        "त्र्यंबकेश्वर नासिक (Trimbakeshwar Nashik)",
+        "सिहावा (Sihawa)",
+        "मुलताई (Multai)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "कृष्णा नदी की कुल लंबाई कितनी है?",
+      "explanation": "प्रायद्वीपीय भारत की दूसरी सबसे लंबी नदी कृष्णा की कुल लंबाई 1400 कि.मी. है।",
+      "hint": "यह ठीक 1400 कि.मी. है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "1465 कि.मी. (km)",
+        "1312 कि.मी. (km)",
+        "1400 कि.मी. (km)",
+        "851 कि.मी. (km)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "कृष्णा नदी का उद्गम किस पहाड़ी से होता है?",
+      "explanation": "कृष्णा नदी का उद्गम महाराष्ट्र के सतारा जिले में स्थित महाबलेश्वर पहाड़ी से होता है।",
+      "hint": "यह महाराष्ट्र के प्रसिद्ध पर्वतीय स्थल पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "ब्रह्मगिरी (Brahmagiri)",
+        "जनापाव (Janapav)",
+        "त्र्यंबकेश्वर (Trimbakeshwar)",
+        "महाबलेश्वर (Mahabaleshwar)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "नर्मदा नदी का उद्गम स्थल कौन सा है?",
+      "explanation": "नर्मदा नदी मध्य प्रदेश के अनूपपुर जिले में स्थित अमरकंटक पहाड़ी से निकलती है।",
+      "hint": "यह मैकल पर्वतमाला का हिस्सा है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अमरकंटक की पहाड़ियां (Amarkantak Hills)",
+        "सिहावा पर्वत (Sihawa Mountain)",
+        "मुलताई (Multai)",
+        "नाग पहाड़ी (Nag Hills)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "नर्मदा नदी की कुल लंबाई कितनी है?",
+      "explanation": "नर्मदा नदी पश्चिम की ओर बहने वाली सबसे लंबी नदी है जिसकी लंबाई 1312 कि.मी. है।",
+      "hint": "यह 1300 कि.मी. से अधिक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "1465 कि.मी. (km)",
+        "1312 कि.मी. (km)",
+        "851 कि.मी. (km)",
+        "724 कि.मी. (km)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "महानदी का उद्गम छत्तीसगढ़ के किस पर्वत से होता है?",
+      "explanation": "महानदी का उद्गम छत्तीसगढ़ के धमतरी जिले में स्थित सिहावा पर्वत से होता है।",
+      "hint": "यह धमतरी जिले में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अमरकंटक (Amarkantak)",
+        "मैनपाट (Mainpat)",
+        "सिहावा पर्वत (Sihawa Mountain)",
+        "देवगढ़ (Devgarh)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "महानदी की कुल लंबाई लगभग कितनी है?",
+      "explanation": "महानदी की कुल लंबाई लगभग 851 कि.मी. (850 कि.मी.) है जो ओडिशा में डेल्टा बनाती है।",
+      "hint": "यह 850 कि.मी. के आसपास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "1312 कि.मी. (km)",
+        "1400 कि.मी. (km)",
+        "724 कि.मी. (km)",
+        "851 कि.मी. (km)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "किस नदी को 'वृद्ध गंगा' या 'दक्षिण गंगा' के नाम से जाना जाता है?",
+      "explanation": "आकार और प्राचीनता के कारण गोदावरी नदी को वृद्ध गंगा या दक्षिण गंगा कहा जाता है।",
+      "hint": "यह दक्षिण भारत की सबसे लंबी नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी (Godavari)",
+        "कावेरी (Cauvery)",
+        "कृष्णा (Krishna)",
+        "नर्मदा (Narmada)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "पवित्रता के आधार पर किस नदी को 'दक्षिण भारत की गंगा' कहा जाता है?",
+      "explanation": "धार्मिक पवित्रता के आधार पर कावेरी नदी को दक्षिण भारत की गंगा कहा जाता है।",
+      "hint": "यह कर्नाटक और तमिलनाडु में बहती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी (Godavari)",
+        "कावेरी (Cauvery)",
+        "कृष्णा (Krishna)",
+        "पेरियार (Periyar)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "किस नदी को 'बंगाल का शोक' कहा जाता था?",
+      "explanation": "दामोदर नदी पूर्व में विनाशकारी बाढ़ लाने के कारण बंगाल का शोक कहलाती थी।",
+      "hint": "इस पर डीवीसी परियोजना बनाई गई है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कोसी (Kosi)",
+        "महानदी (Mahanadi)",
+        "दामोदर (Damodar)",
+        "हुगली (Hooghly)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "किस नदी को 'बिहार का शोक' कहा जाता है?",
+      "explanation": "कोसी नदी अपने भयंकर बाढ़ और मार्ग परिवर्तन के लिए प्रसिद्ध है, इसलिए इसे बिहार का शोक कहते हैं।",
+      "hint": "इसे विनाशक नदी भी कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "दामोदर (Damodar)",
+        "गंगा (Ganges)",
+        "गंडक (Gandak)",
+        "कोसी (Kosi)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "किस नदी को 'ओडिशा का शोक' कहा जाता है?",
+      "explanation": "महानदी में अत्यधिक वर्षा के दौरान बाढ़ आने के कारण इसे ओडिशा का शोक कहा जाता है।",
+      "hint": "इस पर हीराकुंड बांध स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "महानदी (Mahanadi)",
+        "ब्राह्मणी (Brahmani)",
+        "वैतरणी (Vaitarani)",
+        "सुवर्णरेखा (Subarnarekha)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "गंगा नदी को बांग्लादेश में किस नाम से जाना जाता है?",
+      "explanation": "गंगा नदी बांग्लादेश में प्रवेश करने के बाद पद्मा के नाम से जानी जाती है।",
+      "hint": "यह 'प' अक्षर से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "जमुना (Jamuna)",
+        "पद्मा (Padma)",
+        "मेघना (Meghna)",
+        "सांगपो (Tsangpo)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी को बांग्लादेश में किस नाम से जाना जाता है?",
+      "explanation": "ब्रह्मपुत्र नदी बांग्लादेश में प्रवेश करने पर जमुना नाम से प्रवाहित होती है।",
+      "hint": "यह 'ज' अक्षर से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पद्मा (Padma)",
+        "सांगपो (Tsangpo)",
+        "जमुना (Jamuna)",
+        "दिहांग (Dihang)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "गंगा और ब्रह्मपुत्र की संयुक्त धारा बांग्लादेश में किस नाम से जानी जाती है?",
+      "explanation": "गंगा (पद्मा) और ब्रह्मपुत्र (जमुना) के मिलने के बाद इनकी संयुक्त धारा मेघना कहलाती है।",
+      "hint": "यह बंगाल की खाड़ी में गिरती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पद्मा (Padma)",
+        "जमुना (Jamuna)",
+        "हुगली (Hooghly)",
+        "मेघना (Meghna)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी को तिब्बत में किस नाम से जाना जाता है?",
+      "explanation": "तिब्बत में ब्रह्मपुत्र नदी को यरलुंग सांगपो या सांगपो (पवित्र करने वाली) कहा जाता है।",
+      "hint": "इसका अर्थ शोधक या पवित्र नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "यरलुंग सांगपो (Yarlung Tsangpo)",
+        "दिहांग (Dihang)",
+        "जमुना (Jamuna)",
+        "मेघना (Meghna)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी जब अरुणाचल प्रदेश में प्रवेश करती है तब इसे किस नाम से जाना जाता है?",
+      "explanation": "अरुणाचल प्रदेश में यांग्याप दर्रे के पास प्रवेश करने पर इसे दिहांग या सियांग कहते हैं।",
+      "hint": "यह 'द' अक्षर से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सांगपो (Tsangpo)",
+        "दिहांग या सियांग (Dihang or Siang)",
+        "जमुना (Jamuna)",
+        "लोहित (Lohit)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "झेलम नदी का प्राचीन वैदिक नाम क्या है?",
+      "explanation": "ऋग्वेद में झेलम नदी को वितस्ता के नाम से जाना जाता था।",
+      "hint": "सिकंदर का युद्ध इसी नदी तट पर हुआ था।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "परुष्णी (Parushni)",
+        "असिकनी (Asikni)",
+        "वितस्ता (Vitasta)",
+        "विपाशा (Vipasha)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "चिनाब नदी का प्राचीन वैदिक नाम क्या है?",
+      "explanation": "ऋग्वेद में चिनाब नदी को असिकनी कहा गया है।",
+      "hint": "यह 'अ' अक्षर से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "परुष्णी (Parushni)",
+        "विपाशा (Vipasha)",
+        "वितस्ता (Vitasta)",
+        "असिकनी (Asikni)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "रावी नदी का प्राचीन वैदिक नाम क्या था?",
+      "explanation": "रावी नदी को वैदिक काल में परुष्णी या इरावती कहा जाता था।",
+      "hint": "दशराज्ञ युद्ध इसी नदी तट पर हुआ था।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "परुष्णी (Parushni)",
+        "असिकनी (Asikni)",
+        "शुतुद्री (Shutudri)",
+        "विपाशा (Vipasha)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "व्यास नदी का प्राचीन वैदिक नाम क्या है?",
+      "explanation": "व्यास नदी का पौराणिक एवं प्राचीन नाम विपाशा था।",
+      "hint": "यह 'व' अक्षर से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "परुष्णी (Parushni)",
+        "विपाशा (Vipasha)",
+        "शुतुद्री (Shutudri)",
+        "असिकनी (Asikni)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "सतलज नदी का प्राचीन वैदिक नाम क्या था?",
+      "explanation": "सतलज नदी का प्राचीन वैदिक नाम शुतुद्री था।",
+      "hint": "यह 'श' से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "परुष्णी (Parushni)",
+        "विपाशा (Vipasha)",
+        "शुतुद्री (Shutudri)",
+        "असिकनी (Asikni)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "घाघरा नदी को नेपाल में किस नाम से जाना जाता है?",
+      "explanation": "घाघरा नदी नेपाल की सबसे लंबी नदी है जहाँ इसे करनाली के नाम से जाना जाता है।",
+      "hint": "यह नेपाल की प्रमुख नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "त्रिशूली (Trishuli)",
+        "अरुण (Arun)",
+        "तामूर (Tamur)",
+        "करनाली (Karnali)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "गोवा की जीवन रेखा किस नदी को कहा जाता है?",
+      "explanation": "मांडवी नदी को गोवा राज्य की जीवन रेखा (Lifeline of Goa) कहा जाता है।",
+      "hint": "पंजिम शहर इसी नदी तट पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "मांडवी (Mandovi)",
+        "पेरियार (Periyar)",
+        "जुआरी (Zuari)",
+        "ताम्रपर्णी (Tamraparni)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "केरल की जीवन रेखा किस नदी को कहा जाता है?",
+      "explanation": "पेरियार नदी जल संसाधनों की दृष्टि से केरल की मुख्य नदी और जीवन रेखा कहलाती है।",
+      "hint": "इलेक्ट्रीसिटी और जल आपूर्ति का मुख्य स्रोत है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "मांडवी (Mandovi)",
+        "पेरियार (Periyar)",
+        "भरतपूजा (Bharathapuzha)",
+        "पाम्बा (Pamba)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "मध्य प्रदेश की जीवन रेखा किस नदी को कहा जाता है?",
+      "explanation": "नर्मदा नदी को मध्य प्रदेश और गुजरात दोनों की जीवन रेखा माना जाता है।",
+      "hint": "अमरकंटक से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चंबल (Chambal)",
+        "ताप्ती (Tapti)",
+        "नर्मदा (Narmada)",
+        "सोन (Son)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "सिक्किम की जीवन रेखा किस नदी को कहा जाता है?",
+      "explanation": "तीस्ता नदी सिक्किम राज्य की मुख्य नदी और जीवन रेखा कहलाती है।",
+      "hint": "यह सिक्किम से होकर बहती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "लोहित (Lohit)",
+        "मानस (Manas)",
+        "सुभनसिरी (Subansiri)",
+        "तीस्ता (Teesta)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 41,
+      "type": "single_select",
+      "question": "यमुना नदी की सबसे बड़ी सहायक नदी कौन सी है?",
+      "explanation": "चंबल नदी यमुना की सबसे बड़ी सहायक नदी है जो जनापाव पहाड़ी से निकलती है।",
+      "hint": "यह इंदौर के पास से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चंबल (Chambal)",
+        "बेतवा (Betwa)",
+        "केन (Ken)",
+        "सिंध (Sindh)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "गंगा नदी की सबसे बड़ी सहायक नदी कौन सी है?",
+      "explanation": "यमुना नदी 1376 कि.मी. लंबाई के साथ गंगा की सबसे बड़ी सहायक नदी है जो प्रयागराज में मिलती है।",
+      "hint": "यह प्रयागराज में संगम बनाती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "घगरा (Ghaghara)",
+        "यमुना (Yamuna)",
+        "कोसी (Kosi)",
+        "गंडक (Gandak)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "सोन नदी गंगा में किस स्थान के निकट आकर मिलती है?",
+      "explanation": "सोन नदी अमरकंटक से निकलकर पटना के पास दानापुर में गंगा नदी में मिलती है।",
+      "hint": "यह बिहार की राजधानी के निकट है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कुरुशैला (Kursela)",
+        "सोनपुर (Sonpur)",
+        "दानापुर / पटना (Danapur / Patna)",
+        "फतुहा (Fatuha)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "कोसी नदी गंगा में किस स्थान पर आकर मिलती है?",
+      "explanation": "कोसी नदी बिहार के कटिहार जिले में कुरुशैला के पास गंगा नदी में मिलती है।",
+      "hint": "यह कटिहार जिले में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कन्नौज (Kannauj)",
+        "सोनपुर (Sonpur)",
+        "दानापुर (Danapur)",
+        "कुरुशैला / कटिहार (Kursela / Katihar)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "गंडक नदी गंगा में किस स्थान पर आकर मिलती है?",
+      "explanation": "गंडक नदी बिहार के वैशाली/सोनपुर (हाजीपुर) के पास गंगा नदी में मिलती है।",
+      "hint": "यहाँ प्रसिद्ध पशु मेला लगता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सोनपुर / हाजीपुर (Sonpur / Hajipur)",
+        "दानापुर (Danapur)",
+        "कुरुशैला (Kursela)",
+        "कन्नौज (Kannauj)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "रामगंगा नदी गंगा में किस स्थान के पास आकर मिलती है?",
+      "explanation": "रामगंगा नदी उत्तराखंड से निकलकर उत्तर प्रदेश के कन्नौज के पास गंगा में मिलती है।",
+      "hint": "यह इत्र नगरी के नाम से प्रसिद्ध शहर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सोनपुर (Sonpur)",
+        "कन्नौज (Kannauj)",
+        "हाजीपुर (Hajipur)",
+        "पटना (Patna)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "भूटान की सबसे लंबी नदी मानस किस नदी की सहायक नदी है?",
+      "explanation": "मानस नदी भूटान की सबसे लंबी नदी है जो असम में ब्रह्मपुत्र नदी में आकर मिलती है।",
+      "hint": "असम में इसके नाम पर राष्ट्रीय उद्यान है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "यमुना (Yamuna)",
+        "ब्रह्मपुत्र (Brahmaputra)",
+        "मेघना (Meghna)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "तीस्ता नदी किस मुख्य नदी की प्रमुख सहायक नदी है?",
+      "explanation": "तीस्ता नदी सिक्किम से निकलकर बांग्लादेश में ब्रह्मपुत्र (जमुना) नदी में मिलती है।",
+      "hint": "इसके जल को लेकर भारत-बांग्लादेश विवाद है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "हुगली (Hooghly)",
+        "मेघना (Meghna)",
+        "ब्रह्मपुत्र (Brahmaputra)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 49,
+      "type": "single_select",
+      "question": "केन नदी किस स्थान पर जाकर यमुना नदी में मिलती है?",
+      "explanation": "केन नदी मध्य प्रदेश से निकलकर उत्तर प्रदेश के बांदा जिले में यमुना में मिलती है।",
+      "hint": "यह उत्तर प्रदेश का एक जिला है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बांदा (Banda)",
+        "इटावा (Etawah)",
+        "प्रयागराज (Prayagraj)",
+        "हमीरपुर (Hamirpur)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "बेतवा नदी किस स्थान पर जाकर यमुना नदी में मिलती है?",
+      "explanation": "बेतवा नदी विंध्य श्रेणी से निकलकर उत्तर प्रदेश के हमीरपुर के पास यमुना में मिलती है।",
+      "hint": "यह 'ह' से शुरू होने वाला स्थान है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बांदा (Banda)",
+        "हमीरपुर (Hamirpur)",
+        "इटावा (Etawah)",
+        "कन्नौज (Kannauj)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 51,
+      "type": "single_select",
+      "question": "चंबल नदी यमुना में किस स्थान के निकट मिलती है?",
+      "explanation": "चंबल नदी उत्तर प्रदेश के इटावा जिले के पास यमुना नदी में मिलती है।",
+      "hint": "यह इटावा जिला है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बांदा (Banda)",
+        "हमीरपुर (Hamirpur)",
+        "इटावा (Etawah)",
+        "प्रयागराज (Prayagraj)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 52,
+      "type": "single_select",
+      "question": "उज्जैन का प्रसिद्ध महाकालेश्वर मंदिर किस नदी के तट पर स्थित है जो चंबल की सहायक है?",
+      "explanation": "उज्जैन शहर शिप्रा नदी के तट पर स्थित है, जो चंबल की प्रमुख सहायक नदी है।",
+      "hint": "यहाँ कुंभ मेला लगता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "साबरमती (Sabarmati)",
+        "नर्मदा (Narmada)",
+        "ताप्ती (Tapti)",
+        "शिप्रा (Shipra)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 53,
+      "type": "single_select",
+      "question": "अरावली श्रेणी को पार करके आने वाली बनास नदी किसकी सहायक नदी है?",
+      "explanation": "बनास नदी राजस्थान की एक मुख्य नदी है जो चंबल नदी की सहायक नदी है।",
+      "hint": "यह चंबल में मिलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चंबल (Chambal)",
+        "यमुना (Yamuna)",
+        "लूनी (Luni)",
+        "नर्मदा (Narmada)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 54,
+      "type": "single_select",
+      "question": "कुनो नदी, जिसके पास कुनो राष्ट्रीय उद्यान स्थित है, किसकी सहायक नदी है?",
+      "explanation": "कुनो नदी चंबल की सहायक नदी है जिसके बेसिन में कुनो राष्ट्रीय उद्यान स्थित है।",
+      "hint": "यहाँ चीते लाए गए हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा (Narmada)",
+        "चंबल (Chambal)",
+        "ताप्ती (Tapti)",
+        "सोन (Son)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 55,
+      "type": "single_select",
+      "question": "लोहित नदी, जिसे 'रक्त नदी' (Blood River) भी कहा जाता है, किसकी सहायक नदी है?",
+      "explanation": "लोहित नदी ब्रह्मपुत्र की सहायक नदी है जिसका जल लाल मृदा के कारण रक्ताभ दिखता है।",
+      "hint": "यह अरुणाचल प्रदेश और असम में बहती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "सिंधु (Indus)",
+        "ब्रह्मपुत्र (Brahmaputra)",
+        "मेघना (Meghna)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 56,
+      "type": "single_select",
+      "question": "सुभनसिरी और धनसिरी नदियाँ किस मुख्य नदी की सहायक नदियाँ हैं?",
+      "explanation": "सुभनसिरी और धनसिरी उत्तर-पूर्व भारत में ब्रह्मपुत्र की महत्वपूर्ण सहायक नदियाँ हैं।",
+      "hint": "यह उत्तर-पूर्व की प्रमुख नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "यमुना (Yamuna)",
+        "इंद्रावती (Indravati)",
+        "ब्रह्मपुत्र (Brahmaputra)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 57,
+      "type": "single_select",
+      "question": "पुनपुन नदी गंगा में किस स्थान के निकट आकर मिलती है?",
+      "explanation": "पुनपुन नदी छोटानागपुर पठार से निकलकर बिहार के फतुहा (पटना के पास) में गंगा में मिलती है।",
+      "hint": "यह पटना के पास स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "फतुहा / पटना (Fatuha / Patna)",
+        "सोनपुर (Sonpur)",
+        "कटिहार (Katihar)",
+        "कन्नौज (Kannauj)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 58,
+      "type": "single_select",
+      "question": "राप्ती नदी किस मुख्य नदी की सहायक नदी है जिसके तट पर गोरखपुर बसा है?",
+      "explanation": "राप्ती नदी घाघरा (सरयू) की सहायक नदी है जिसके किनारे गोरखपुर शहर बसा हुआ है।",
+      "hint": "गोरखपुर इसी के किनारे है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "घाघरा (Ghaghara)",
+        "कोसी (Kosi)",
+        "गंडक (Gandak)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 59,
+      "type": "single_select",
+      "question": "महानंदा नदी गंगा में किस सीमांत क्षेत्र में जाकर मिलती है?",
+      "explanation": "महानंदा नदी दार्जिलिंग पहाड़ियों से निकलकर पश्चिम बंगाल-बांग्लादेश सीमा पर गोदागारी के पास गंगा में मिलती है।",
+      "hint": "यह गंगा के बाएं तट की अंतिम सहायक नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कन्नौज (Kannauj)",
+        "सोनपुर (Sonpur)",
+        "गोदागारी / बांग्लादेश सीमा (Godagari)",
+        "दानापुर (Danapur)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 60,
+      "type": "single_select",
+      "question": "हिंडन नदी किस मुख्य नदी की सहायक नदी है जिसके तट पर गाजियाबाद स्थित है?",
+      "explanation": "हिंडन नदी यमुना की सहायक नदी है जो पश्चिमी उत्तर प्रदेश में बहती है।",
+      "hint": "यह राष्ट्रीय राजधानी क्षेत्र के पास बहती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "सतलज (Satluj)",
+        "रावी (Ravi)",
+        "यमुना (Yamuna)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 61,
+      "type": "single_select",
+      "question": "गोदावरी नदी की सबसे बड़ी सहायक नदी कौन सी है?",
+      "explanation": "पेनगंगा, वेनगंगा और वर्धा के संयुक्त प्रवाह को प्राणहिता कहते हैं जो गोदावरी की सबसे बड़ी सहायक नदी है।",
+      "hint": "यह तीन नदियों के संगम से बनती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "प्राणहिता (Pranhita)",
+        "इंद्रावती (Indravati)",
+        "मंजीरा (Manjira)",
+        "वर्धा (Wardha)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 62,
+      "type": "single_select",
+      "question": "कृष्णा नदी की सबसे बड़ी सहायक नदी कौन सी है?",
+      "explanation": "तुंग और भद्रा नदियों के संगम से बनी तुंगभद्रा नदी कृष्णा की सबसे बड़ी सहायक नदी है।",
+      "hint": "हमारा प्राचीन हम्पी इसी के तट पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "भीमा (Bhima)",
+        "तुंगभद्रा (Tungabhadra)",
+        "कोयना (Koyna)",
+        "मूंसी (Musi)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 63,
+      "type": "single_select",
+      "question": "कावेरी नदी की सबसे लंबी सहायक नदी कौन सी है?",
+      "explanation": "अमरावती नदी कावेरी की सबसे लंबी सहायक नदी है जो तमिलनाडु में मिलती है।",
+      "hint": "यह 'अ' अक्षर से शुरू होती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "हेमावती (Hemavati)",
+        "काबिनी (Kabini)",
+        "अमरावती (Amaravathi)",
+        "भवानी (Bhavani)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 64,
+      "type": "single_select",
+      "question": "महानदी की सबसे लंबी सहायक नदी कौन सी है जो 290 किमी बहती है?",
+      "explanation": "शिवनाथ नदी छत्तीसगढ़ में 290 कि.मी. बहती है और महानदी की सबसे बड़ी सहायक नदी है।",
+      "hint": "यह छत्तीसगढ़ की प्रमुख नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "हसदेव (Hasdeo)",
+        "मांड (Mand)",
+        "ईब (Ib)",
+        "शिवनाथ (Shivnath)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 65,
+      "type": "single_select",
+      "question": "नर्मदा नदी की सबसे लंबी सहायक नदी कौन सी है?",
+      "explanation": "तवा नदी नर्मदा की सबसे लंबी सहायक नदी है जो पचमढ़ी क्षेत्र से निकलती है।",
+      "hint": "इस पर तवा जलाशय स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "तवा नदी (Tawa River)",
+        "हिरण नदी (Hiran River)",
+        "शक्कर नदी (Shakkar River)",
+        "दूधी नदी (Dudhi River)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 66,
+      "type": "single_select",
+      "question": "प्रवरा, वर्धा, वैनगंगा, पेनगंगा और मंजीरा किसकी सहायक नदियाँ हैं?",
+      "explanation": "प्रवरा, वर्धा, वैनगंगा, पेनगंगा, मंजीरा और इंद्रावती सभी गोदावरी की सहायक नदियाँ हैं।",
+      "hint": "यह प्रायद्वीपीय भारत की सबसे लंबी नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कृष्णा (Krishna)",
+        "गोदावरी (Godavari)",
+        "कावेरी (Cauvery)",
+        "महानदी (Mahanadi)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 67,
+      "type": "single_select",
+      "question": "घाटप्रभा, मालप्रभा, पंचगंगा, दूधगंगा, भीमा और मूंसी किसकी सहायक नदियाँ हैं?",
+      "explanation": "घाटप्रभा, मालप्रभा, भीमा, कोयना, मूंसी, पंचगंगा और दूधगंगा कृष्णा नदी की सहायक नदियाँ हैं।",
+      "hint": "महाबलेश्वर से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी (Godavari)",
+        "कावेरी (Cauvery)",
+        "कृष्णा (Krishna)",
+        "नर्मदा (Narmada)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 68,
+      "type": "single_select",
+      "question": "हरंगी, हेमावती, काबिनी और भवानी किस नदी की सहायक नदियाँ हैं?",
+      "explanation": "हरंगी, हेमावती, काबिनी, भवानी और अमरावती कावेरी नदी की प्रमुख सहायक नदियाँ हैं।",
+      "hint": "यह 'दक्षिण भारत की गंगा' कहलाती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी (Godavari)",
+        "कृष्णा (Krishna)",
+        "पेरियार (Periyar)",
+        "कावेरी (Cauvery)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 69,
+      "type": "single_select",
+      "question": "हसदेव, मांड, ईब, जोंक और तेल नदियाँ किसकी सहायक नदियाँ हैं?",
+      "explanation": "शिवनाथ, हसदेव, मांड, ईब, जोंक और तेल सभी महानदी की सहायक नदियाँ हैं।",
+      "hint": "सिहावा पर्वत से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "महानदी (Mahanadi)",
+        "गोदावरी (Godavari)",
+        "कृष्णा (Krishna)",
+        "कावेरी (Cauvery)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 70,
+      "type": "single_select",
+      "question": "सिंधु नदी की पंचनद में से कौन सी नदी पूर्णतः भारत के भीतर प्रवाहित होती है?",
+      "explanation": "व्यास नदी व्यास कुंड से निकलकर पंजाब में हरिके के पास सतलज में मिल जाती है, यह पूरी तरह भारत में बहती है।",
+      "hint": "यह हरिके बैराज में सतलज से मिलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चिनाब (Chenab)",
+        "व्यास (Beas)",
+        "झेलम (Jhelum)",
+        "रावी (Ravi)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 71,
+      "type": "single_select",
+      "question": "श्याोक, गिलगित, हुंजा, काबुल और कुर्रम नदियाँ किस मुख्य नदी की सहायक नदियाँ हैं?",
+      "explanation": "श्याोक, गिलगित, हुंजा, स्वात, काबुल, कुर्रम और गोमल सिंधु नदी की सहायक नदियाँ हैं।",
+      "hint": "यह मानसरोवर से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "ब्रह्मपुत्र (Brahmaputra)",
+        "सिंधु (Indus)",
+        "यमुना (Yamuna)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 72,
+      "type": "single_select",
+      "question": "किशनगंगा (नीलम) नदी किस नदी की प्रमुख सहायक नदी है?",
+      "explanation": "किशनगंगा (पाकिस्तान में नीलम) जम्मू-कश्मीर में झेलम नदी की प्रमुख सहायक नदी है।",
+      "hint": "इस पर किशनगंगा परियोजना है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चिनाब (Chenab)",
+        "रावी (Ravi)",
+        "सतलज (Satluj)",
+        "झेलम (Jhelum)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 73,
+      "type": "single_select",
+      "question": "ब्राह्मणी नदी किन दो प्रमुख नदियों के संगम से मिलकर बनती है?",
+      "explanation": "ओडिशा में दक्षिण कोयल और शंख नदियों के संगम से ब्राह्मणी नदी का निर्माण होता है।",
+      "hint": "यह ओडिशा की प्रमुख नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कोयल और शंख (Koel & Shankh)",
+        "गंगा और यमुना (Ganga & Yamuna)",
+        "ईब और मैनी (Ib & Maini)",
+        "तुंग और भद्रा (Tunga & Bhadra)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 74,
+      "type": "single_select",
+      "question": "वैतरणी नदी का उद्गम ओडिशा की किस पहाड़ी से होता है?",
+      "explanation": "वैतरणी नदी का उद्गम ओडिशा के क्योंझर जिले की गोनासिका पहाड़ियों से होता है।",
+      "hint": "यह क्योंझर जिले में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सिहावा (Sihawa)",
+        "गोनासिका पहाड़ियां (Gonasika Hills)",
+        "देवगढ़ (Devgarh)",
+        "नियमगिरी (Niyamgiri)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 75,
+      "type": "single_select",
+      "question": "पेन्नार नदी का उद्गम स्थल कर्नाटक के किस पहाड़ी क्षेत्र में है?",
+      "explanation": "पेन्नार नदी का उद्गम कर्नाटक के चिक्काबल्लापुर जिले की नंदीदुर्ग (नंदी) पहाड़ियों से होता है।",
+      "hint": "यह कोलार स्वर्ण क्षेत्र के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "ब्रह्मगिरी (Brahmagiri)",
+        "महाबलेश्वर (Mahabaleshwar)",
+        "नंदीदुर्ग पहाड़ी (Nandi Hills)",
+        "शिवगिरी (Shivagiri)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 76,
+      "type": "single_select",
+      "question": "केरल की पाम्बा नदी किस प्रसिद्ध झील में अपना जल गिराती है?",
+      "explanation": "पाम्बा नदी केरल की प्रसिद्ध वेम्बनाड झील (पुन्नमदा कयाल) में अपना जल विसर्जित करती है।",
+      "hint": "यहाँ नौका दौड़ होती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अष्टमुडी झील (Ashtamudi Lake)",
+        "लोकतक झील (Loktak Lake)",
+        "चिलका झील (Chilika Lake)",
+        "वेम्बनाड झील (Vembanad Lake)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 77,
+      "type": "single_select",
+      "question": "सुवर्णरेखा नदी की प्रमुख सहायक नदी कौन सी है जिसके तट पर जमशेदपुर स्थित है?",
+      "explanation": "खरकई नदी सुवर्णरेखा की सहायक नदी है और इन दोनों के संगम पर जमशेदपुर बसा हुआ है।",
+      "hint": "यह टाटा का औद्योगिक शहर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "खरकई (Kharkai)",
+        "कोयल (Koel)",
+        "शंख (Shankh)",
+        "तावा (Tawa)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 78,
+      "type": "single_select",
+      "question": "ताप्ती नदी की सबसे प्रमुख सहायक नदी कौन सी है?",
+      "explanation": "पूर्णा नदी ताप्ती की सबसे मुख्य सहायक नदी है जो मध्य प्रदेश और महाराष्ट्र में बहती है।",
+      "hint": "यह 'प' से शुरू होती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पूर्णा (Purna)",
+        "तवा (Tawa)",
+        "गिरना (Girna)",
+        "बोरी (Bori)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 79,
+      "type": "single_select",
+      "question": "अमरावती और भवानी किस नदी के दाएं तट पर आकर मिलने वाली नदियाँ हैं?",
+      "explanation": "अमरावती, भवानी और नोय्यल कावेरी नदी की दक्षिण/दाएं तट की प्रमुख सहायक नदियाँ हैं।",
+      "hint": "यह तमिलनाडु में बहती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कृष्णा (Krishna)",
+        "गोदावरी (Godavari)",
+        "कावेरी (Cauvery)",
+        "पेरियार (Periyar)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 80,
+      "type": "single_select",
+      "question": "मूंसी नदी, जिसके तट पर हैदराबाद शहर स्थित है, किसकी सहायक नदी है?",
+      "explanation": "मूंसी नदी कृष्णा की सहायक नदी है और तेलंगाना की राजधानी हैदराबाद इसी के किनारे स्थित है।",
+      "hint": "हाइलाइटेड आईटी हब इसके तट पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी (Godavari)",
+        "कावेरी (Cauvery)",
+        "पेन्नार (Pennar)",
+        "कृष्णा (Krishna)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 81,
+      "type": "single_select",
+      "question": "वराही नदी पर स्थित भारत का सबसे ऊंचा जलप्रपात कौन सा है?",
+      "explanation": "कर्नाटक में वराही नदी पर स्थित कुंचिकल जलप्रपात (455 मीटर) भारत का सबसे ऊंचा जलप्रपात माना जाता है।",
+      "hint": "इसकी ऊंचाई 455 मीटर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कुंचिकल जलप्रपात (Kunchikal Falls)",
+        "जोग जलप्रपात (Jog Falls)",
+        "चित्रकूट जलप्रपात (Chitrakote Falls)",
+        "शिवसमुद्रम जलप्रपात (Shivanasamudra Falls)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 82,
+      "type": "single_select",
+      "question": "शरावती नदी पर स्थित प्रसिद्ध 'जोग या गरसोप्पा जलप्रपात' किस राज्य में है?",
+      "explanation": "जोग जलप्रपात (महात्मा गांधी प्रपात) कर्नाटक के शिवमोग्गा जिले में शरावती नदी पर स्थित है।",
+      "hint": "यह शरावती नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "तमिलनाडु (Tamil Nadu)",
+        "कर्नाटक (Karnataka)",
+        "केरल (Kerala)",
+        "महाराष्ट्र (Maharashtra)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 83,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में इंद्रावती नदी पर स्थित 'चित्रकूट जलप्रपात' को किस उपनाम से जाना जाता है?",
+      "explanation": "चौड़ाई एवं विशाल जलराशि के कारण बस्तर के चित्रकूट जलप्रपात को 'भारत का नियाग्रा' कहा जाता है।",
+      "hint": "नियाग्रा अमेरिका-कनाडा सीमा पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "भारत का विक्टोरिया (Victoria of India)",
+        "भारत का एंजेल (Angel of India)",
+        "भारत का नियाग्रा (Niagara of India)",
+        "भारत का बोयोमा (Boyoma of India)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 84,
+      "type": "single_select",
+      "question": "कावेरी नदी पर स्थित 'शिवसमुद्रम जलप्रपात' किस राज्य में स्थित है?",
+      "explanation": "शिवसमुद्रम जलप्रपात कावेरी नदी पर कर्नाटक राज्य में स्थित एक सुंदर प्रपात है।",
+      "hint": "यहाँ भारत का पहला जलविद्युत गृह बना था।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "तमिलनाडु (Tamil Nadu)",
+        "केरल (Kerala)",
+        "आंध्र प्रदेश (Andhra Pradesh)",
+        "कर्नाटक (Karnataka)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 85,
+      "type": "single_select",
+      "question": "मध्य प्रदेश के जबलपुर (भेड़ाघाट) में नर्मदा नदी पर कौन सा जलप्रपात बनता है?",
+      "explanation": "नर्मदा नदी जबलपुर के भेड़ाघाट में संगमरमर की चट्टानों के बीच धुआंधार जलप्रपात बनाती है।",
+      "hint": "संगमरमर की चट्टानों में बनता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "धुआंधार जलप्रपात (Dhuandhar Falls)",
+        "हुंडरू जलप्रपात (Hundru Falls)",
+        "चुलिया जलप्रपात (Chulia Falls)",
+        "गोकक जलप्रपात (Gokak Falls)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 86,
+      "type": "single_select",
+      "question": "झारखंड में सुवर्णरेखा नदी पर कौन सा प्रसिद्ध जलप्रपात स्थित है?",
+      "explanation": "रांची के निकट सुवर्णरेखा नदी पर हुंडरू जलप्रपात (74 मीटर) स्थित है।",
+      "hint": "यह रांची के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चुलिया जलप्रपात (Chulia Falls)",
+        "हुंडरू जलप्रपात (Hundru Falls)",
+        "धुआंधार जलप्रपात (Dhuandhar Falls)",
+        "गोकक जलप्रपात (Gokak Falls)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 87,
+      "type": "single_select",
+      "question": "राजस्थान के रावतभाटा में चंबल नदी पर कौन सा जलप्रपात स्थित है?",
+      "explanation": "राजस्थान के चित्तौड़गढ़/रावतभाटा में चंबल नदी पर चुलिया जलप्रपात बनता है।",
+      "hint": "इसका नाम 'च' से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "धुआंधार जलप्रपात (Dhuandhar Falls)",
+        "हुंडरू जलप्रपात (Hundru Falls)",
+        "चुलिया जलप्रपात (Chulia Falls)",
+        "कपिलधारा जलप्रपात (Kapildhara Falls)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 88,
+      "type": "single_select",
+      "question": "कर्नाटक में बेलगावी जिले में गोकक नदी पर कौन सा जलप्रपात स्थित है?",
+      "explanation": "गोकक नदी पर कर्नाटक के बेलगावी में गोकक जलप्रपात स्थित है जो अपनी सुंदर आकृति हेतु प्रसिद्ध है।",
+      "hint": "नदी और प्रपात का नाम समान है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "जोग जलप्रपात (Jog Falls)",
+        "शिवसमुद्रम जलप्रपात (Shivanasamudra Falls)",
+        "कुंचिकल जलप्रपात (Kunchikal Falls)",
+        "गोकक जलप्रपात (Gokak Falls)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 89,
+      "type": "single_select",
+      "question": "गोवा और कर्नाटक की सीमा पर मांडवी नदी पर कौन सा प्रसिद्ध जलप्रपात स्थित है?",
+      "explanation": "मांडवी नदी पर गोवा-कर्नाटक सीमा पर दूधसागर जलप्रपात (Dudhsagar) स्थित है।",
+      "hint": "यह रेल पटरी के पास से दिखता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "दूधसागर जलप्रपात (Dudhsagar Falls)",
+        "कपिलधारा जलप्रपात (Kapildhara Falls)",
+        "तीरथगढ़ जलप्रपात (Teerathgarh Falls)",
+        "होगेनक्कल जलप्रपात (Hogenakkal Falls)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 90,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के कांगेर घाटी राष्ट्रीय उद्यान में मुनगा बहार नदी पर कौन सा जलप्रपात है?",
+      "explanation": "मुनगा बहार नदी पर स्थित तीरथगढ़ जलप्रपात (300 फीट) छत्तीसगढ़ का सबसे ऊंचा जलप्रपात है।",
+      "hint": "यह सीढ़ीनुमा प्रपात है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चित्रकूट (Chitrakote)",
+        "तीरथगढ़ जलप्रपात (Teerathgarh Falls)",
+        "दूधसागर (Dudhsagar)",
+        "चुलिया (Chulia)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 91,
+      "type": "single_select",
+      "question": "तमिलनाडु और कर्नाटक सीमा पर कावेरी नदी पर कौन सा जलप्रपात स्थित है?",
+      "explanation": "कावेरी नदी पर तमिलनाडु के धर्मपुरी जिले की सीमा पर होगेनक्कल जलप्रपात स्थित है।",
+      "hint": "इसे 'धुएं की चट्टान' कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोकक (Gokak)",
+        "दूधसागर (Dudhsagar)",
+        "होगेनक्कल जलप्रपात (Hogenakkal Falls)",
+        "कुंचिकल (Kunchikal)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 92,
+      "type": "single_select",
+      "question": "नर्मदा नदी के उद्गम स्थल अमरकंटक के पास कौन से दो जलप्रपात बनते हैं?",
+      "explanation": "अमरकंटक में नर्मदा नदी के उद्गम के निकट कपिलधारा और दुग्धधारा जलप्रपात स्थित हैं।",
+      "hint": "कपिल मुनि के नाम पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चुलिया और पुनासा (Chulia & Punasa)",
+        "धुआंधार और हुंडरू (Dhuandhar & Hundru)",
+        "गोकक और तीरथगढ़ (Gokak & Teerathgarh)",
+        "कपिलधारा और दुग्धधारा (Kapildhara & Dugdhdhara)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 93,
+      "type": "single_select",
+      "question": "ओडिशा के सिमलीपाल राष्ट्रीय उद्यान में बुधबलंगा नदी पर कौन सा जलप्रपात है?",
+      "explanation": "ओडिशा के मयूरभंज जिले में बुधबलंगा नदी पर बरेहीपानी जलप्रपात (399 मीटर) स्थित है।",
+      "hint": "यह मयूरभंज में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बरेहीपानी जलप्रपात (Barehipani Falls)",
+        "नोहकालिकाई (Nohkalikai)",
+        "काकोलात (Kakolat)",
+        "दशम (Dassam)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 94,
+      "type": "single_select",
+      "question": "मेघालय के चेरापूंजी में स्थित भारत का सबसे ऊंचा सीधा गिरने वाला (Plunge) जलप्रपात कौन सा है?",
+      "explanation": "मेघालय के पूर्वी खासी हिल्स में नोहकालिकाई जलप्रपात (340 मीटर) सीधा प्रपात है।",
+      "hint": "यह खासी पहाड़ियों में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बरेहीपानी (Barehipani)",
+        "नोहकालिकाई जलप्रपात (Nohkalikai Falls)",
+        "काकोलात (Kakolat)",
+        "जोनहा (Jonha)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 95,
+      "type": "single_select",
+      "question": "बिहार के नवादा जिले में स्थित प्रसिद्ध ठंडा जलप्रपात कौन सा है?",
+      "explanation": "बिहार के नवादा जिले में काकोलात जलप्रपात पर्यटकों के आकर्षण का केंद्र है।",
+      "hint": "यह नवादा जिले में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बरेहीपानी (Barehipani)",
+        "नोहकालिकाई (Nohkalikai)",
+        "काकोलात जलप्रपात (Kakolat Falls)",
+        "दशम (Dassam)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 96,
+      "type": "single_select",
+      "question": "झारखंड के रांची जिले में कांची नदी पर कौन सा जलप्रपात स्थित है?",
+      "explanation": "कांची नदी पर रांची के पास दशम जलप्रपात (दशम घाघ) स्थित है।",
+      "hint": "यह 10 धाराओं में गिरता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "हुंडरू (Hundru)",
+        "जोनहा (Jonha)",
+        "काकोलात (Kakolat)",
+        "दशम जलप्रपात (Dassam Falls)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 97,
+      "type": "single_select",
+      "question": "झारखंड में रारू नदी पर स्थित 'गौतमधारा जलप्रपात' का दूसरा नाम क्या है?",
+      "explanation": "रारू नदी पर स्थित जोनहा जलप्रपात को भगवान बुद्ध के आगमन की मान्यता से गौतमधारा कहते हैं।",
+      "hint": "यह 'ज' से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "जोनहा जलप्रपात (Jonha Falls)",
+        "दशम जलप्रपात (Dassam Falls)",
+        "हुंडरू (Hundru)",
+        "बरेहीपानी (Barehipani)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 98,
+      "type": "single_select",
+      "question": "कर्नाटक में कनवा नदी पर कौन सा सुंदर जलप्रपात स्थित है?",
+      "explanation": "कर्नाटक में बेंगलुरु के पास कनवा नदी पर मुत्यालामदू (Pearl Valley) जलप्रपात स्थित है।",
+      "hint": "इसे पर्ल वैली भी कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "मुत्यालामदू जलप्रपात (Mutyala Maduvu)",
+        "बरेहीपानी (Barehipani)",
+        "काकोलात (Kakolat)",
+        "दशम (Dassam)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 99,
+      "type": "single_select",
+      "question": "चंबल नदी पर मध्य प्रदेश में कौन सा जलप्रपात बनता है?",
+      "explanation": "मध्य प्रदेश में चंबल नदी पर पुनासा जलप्रपात बनता है।",
+      "hint": "यह मध्य प्रदेश में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चुलिया (Chulia)",
+        "पुनासा जलप्रपात (Punasa Falls)",
+        "धुआंधार (Dhuandhar)",
+        "कपिलधारा (Kapildhara)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 100,
+      "type": "single_select",
+      "question": "कर्नाटक में कावेरी नदी पर कौन सा प्रसिद्ध नदी द्वीप स्थित है जिस पर शिव मंदिर है?",
+      "explanation": "कावेरी नदी कर्नाटक में दो धाराओं में बंटकर शिवसमुद्रम द्वीप का निर्माण करती है।",
+      "hint": "यहाँ जलप्रपात भी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "शिवसमुद्रम द्वीप (Shivanasamudra Island)",
+        "माजुली (Majuli)",
+        "उमानंदा (Umananda)",
+        "श्रीरंगम (Srirangam)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 101,
+      "type": "single_select",
+      "question": "सतलज नदी पर हिमाचल प्रदेश और पंजाब में कौन सा प्रसिद्ध बांध बना है?",
+      "explanation": "सतलज नदी पर हिमाचल प्रदेश में भाखड़ा बांध और पंजाब में नांगल बांध निर्मित हैं।",
+      "hint": "इसके पीछे गोबिंद सागर झील है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "भाखड़ा-नांगल बांध (Bhakra Nangal Dam)",
+        "टिहरी बांध (Tehri Dam)",
+        "हीराकुंड बांध (Hirakud Dam)",
+        "सरदार सरोवर (Sardar Sarovar)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 102,
+      "type": "single_select",
+      "question": "भारत का सबसे ऊंचा बांध 'टिहरी बांध' किन नदियों के संगम पर स्थित है?",
+      "explanation": "उत्तराखंड में भागीरथी और भीलांगना नदियों के संगम पर 260 मीटर ऊंचा टिहरी बांध बना है।",
+      "hint": "इसकी ऊंचाई 260 मीटर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा और यमुना (Ganga & Yamuna)",
+        "भागीरथी और भीलांगना (Bhagirathi & Bhilangna)",
+        "अलकनंदा और मंदाकिनी (Alaknanda & Mandakini)",
+        "सतलज और व्यास (Satluj & Beas)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 103,
+      "type": "single_select",
+      "question": "विश्व का सबसे लंबा मिट्टी का बांध 'हीराकुंड बांध' किस नदी पर स्थित है?",
+      "explanation": "ओडिशा के संबलपुर में महानदी पर 25.8 कि.मी. लंबा हीराकुंड बांध निर्मित है।",
+      "hint": "यह ओडिशा में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "गोदावरी (Godavari)",
+        "महानदी (Mahanadi)",
+        "नर्मदा (Narmada)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 104,
+      "type": "single_select",
+      "question": "गुजरात में नर्मदा नदी पर निर्मित विशाल बहुउद्देशीय बांध कौन सा है?",
+      "explanation": "गुजरात के केवड़िया में नर्मदा नदी पर सरदार सरोवर बांध बनाया गया है।",
+      "hint": "स्टैच्यू ऑफ यूनिटी इसके पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गांधी सागर (Gandhi Sagar)",
+        "उकाई (Ukai)",
+        "नागार्जुन सागर (Nagarjuna Sagar)",
+        "सरदार सरोवर बांध (Sardar Sarovar Dam)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 105,
+      "type": "single_select",
+      "question": "कृष्णा नदी पर तेलंगाना और आंध्र प्रदेश की सीमा पर कौन सा प्रसिद्ध बांध है?",
+      "explanation": "कृष्णा नदी पर नागार्जुन सागर और श्रीशैलम बांध निर्मित हैं।",
+      "hint": "नागार्जुन बौद्ध दार्शनिक के नाम पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नागार्जुन सागर बांध (Nagarjuna Sagar Dam)",
+        "हीराकुंड (Hirakud)",
+        "भाखड़ा (Bhakra)",
+        "इन्द्रावती (Indravati)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 106,
+      "type": "single_select",
+      "question": "केरल में पेरियार नदी पर स्थित भारत का सबसे बड़ा चाप/आर्क बांध (Arch Dam) कौन सा है?",
+      "explanation": "केरल के इडुक्की जिले में पेरियार नदी पर दो पहाड़ियों के बीच विशाल इडुक्की आर्क बांध बना है।",
+      "hint": "यह दो पहाड़ियों के बीच है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "इनामदारी (Inamdari)",
+        "इडुक्की बांध (Idukki Dam)",
+        "मुल्लापेरियार (Mullaperiyar)",
+        "मेट्टूर (Mettur)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 107,
+      "type": "single_select",
+      "question": "मध्य प्रदेश में चंबल नदी पर कौन सा प्रमुख बांध बनाया गया है?",
+      "explanation": "चंबल नदी पर मध्य प्रदेश के मंदसौर जिले में गांधी सागर बांध निर्मित किया गया है।",
+      "hint": "यह मध्य प्रदेश में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "जवाहर सागर (Jawahar Sagar)",
+        "राणा प्रताप सागर (Rana Pratap Sagar)",
+        "गांधी सागर बांध (Gandhi Sagar Dam)",
+        "कोटा बैराज (Kota Barrage)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 108,
+      "type": "single_select",
+      "question": "राजस्थान में चंबल नदी पर निर्मित दो प्रमुख बांध कौन से हैं?",
+      "explanation": "चंबल नदी पर राजस्थान में रावतभाटा में राणा प्रताप सागर और कोटा में जवाहर सागर बांध हैं।",
+      "hint": "यह राजस्थान के स्वतंत्रता सेनानी व राजा पर हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गांधी सागर और उकाई (Gandhi Sagar & Ukai)",
+        "टिहरी और भाखड़ा (Tehri & Bhakra)",
+        "हीराकुंड और नागार्जुन (Hirakud & Nagarjuna)",
+        "राणा प्रताप सागर और जवाहर सागर (Rana Pratap & Jawahar Sagar)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 109,
+      "type": "single_select",
+      "question": "गुजरात में ताप्ती नदी पर कौन सी दो प्रमुख जलविद्युत परियोजनाएँ स्थित हैं?",
+      "explanation": "ताप्ती नदी पर गुजरात में उकाई परियोजना और काकरापार परमाणु/जलविद्युत परियोजना स्थित हैं।",
+      "hint": "सूरत के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "उकाई और काकरापार (Ukai & Kakrapar)",
+        "सरदार सरोवर और उकाई (Sardar Sarovar & Ukai)",
+        "गांधी सागर और राणा प्रताप (Gandhi Sagar & Rana Pratap)",
+        "नागार्जुन और श्रीशैलम (Nagarjuna & Srisailam)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 110,
+      "type": "single_select",
+      "question": "कर्नाटक में कृष्णा नदी पर स्थित 'लाल बहादुर शास्त्री बांध' को किस नाम से जाना जाता है?",
+      "explanation": "कर्नाटक में कृष्णा नदी पर अलमट्टी बांध निर्मित है जिसे लाल बहादुर शास्त्री बांध भी कहते हैं।",
+      "hint": "यह 'अ' से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "मेट्टूर बांध (Mettur Dam)",
+        "अलमट्टी बांध (Almatti Dam)",
+        "कृष्णराज सागर (KRS)",
+        "तुंगभद्रा बांध (Tungabhadra Dam)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 111,
+      "type": "single_select",
+      "question": "तमिलनाडु में कावेरी नदी पर स्थित सबसे पुराना और प्रमुख बांध कौन सा है?",
+      "explanation": "तमिलनाडु के सेलम जिले में कावेरी नदी पर मेट्टूर बांध (स्टैनले जलाशय) स्थित है।",
+      "hint": "यह सेलम में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अलमट्टी (Almatti)",
+        "कृष्णराज सागर (KRS)",
+        "मेट्टूर बांध (Mettur Dam)",
+        "इरावीकुलम (Eravikulam)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 112,
+      "type": "single_select",
+      "question": "उत्तर प्रदेश के सोनभद्र जिले में रिहंद नदी पर स्थित बांध के पीछे बनी झील का नाम क्या है?",
+      "explanation": "रिहंद बांध के जलाशय को भारत की सबसे बड़ी कृत्रिम झील गोविंद वल्लभ पंत सागर कहते हैं।",
+      "hint": "यह यूपी के पहले सीएम के नाम पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोविंद सागर (Govind Sagar)",
+        "राणा प्रताप सागर (Rana Pratap Sagar)",
+        "गांधी सागर (Gandhi Sagar)",
+        "गोविंद वल्लभ पंत सागर (Govind Ballabh Pant Sagar)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 113,
+      "type": "single_select",
+      "question": "जम्मू-कश्मीर में चिनाब नदी पर कौन सी प्रमुख जलविद्युत परियोजनाएँ निर्मित हैं?",
+      "explanation": "चिनाब नदी पर बगलीहार, दुलहस्ती और सलाल जलविद्युत परियोजनाएँ स्थित हैं।",
+      "hint": "यह चिनाब नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बगलीहार, दुलहस्ती और सलाल (Baglihar, Dulhasti & Salal)",
+        "उरी और तुलबुल (Uri & Tulbul)",
+        "भाखड़ा और नांगल (Bhakra & Nangal)",
+        "किशनगंगा और पोलावरम (Kishanganga & Polavaram)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 114,
+      "type": "single_select",
+      "question": "जम्मू-कश्मीर में झेलम नदी पर कौन सी दो प्रमुख परियोजनाएँ स्थित हैं?",
+      "explanation": "झेलम नदी पर बारामूला में उरी परियोजना और वूलर झील के मुहाने पर तुलबुल नौवहन परियोजना है।",
+      "hint": "यह झेलम नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बगलीहार और सलाल (Baglihar & Salal)",
+        "उरी और तुलबुल परियोजना (Uri & Tulbul Projects)",
+        "नागार्जुन और श्रीशैलम (Nagarjuna & Srisailam)",
+        "पोंग और थीन (Pong & Thein)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 115,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश में व्यास नदी पर 'महाराणा प्रताप सागर जलाशय' बनाने वाला कौन सा बांध है?",
+      "explanation": "व्यास नदी पर हिमाचल प्रदेश में पोंग बांध बनाया गया है जिसके जलाशय को महाराणा प्रताप सागर कहते हैं।",
+      "hint": "यह व्यास नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "भाखड़ा बांध (Bhakra Dam)",
+        "थीन बांध (Thein Dam)",
+        "पोंग बांध (Pong Dam)",
+        "अलमट्टी बांध (Almatti Dam)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 116,
+      "type": "single_select",
+      "question": "पंजाब और जम्मू सीमा पर रावी नदी पर कौन सा बांध निर्मित है जिसे रणजीत सागर बांध कहते हैं?",
+      "explanation": "रावी नदी पर पंजाब के पठानकोट में थीन बांध बना है जिसे रणजीत सागर बांध भी कहते हैं।",
+      "hint": "यह महाराजा रणजीत सिंह के नाम पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पोंग बांध (Pong Dam)",
+        "भाखड़ा बांध (Bhakra Dam)",
+        "सलाला बांध (Salal Dam)",
+        "थीन बांध (Thein Dam)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 117,
+      "type": "single_select",
+      "question": "झारखंड में दामोदर की सहायक बराकर नदी पर कौन सा प्रसिद्ध बांध निर्मित है?",
+      "explanation": "दामोदर घाटी निगम (DVC) के तहत बराकर नदी पर तिलैया और मैथन बांध बनाए गए हैं।",
+      "hint": "यह डीवीसी का हिस्सा है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "तिलैया और मैथन बांध (Tilaiya & Maithon)",
+        "हीराकुंड (Hirakud)",
+        "सरदार सरोवर (Sardar Sarovar)",
+        "नागार्जुन (Nagarjuna)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 118,
+      "type": "single_select",
+      "question": "कर्नाटक में कावेरी नदी पर स्थित 'कृष्णराज सागर (KRS) बांध' किस शहर के पास है?",
+      "explanation": "कावेरी नदी पर प्रसिद्ध इंजीनियर सर एम. विश्वेश्वरैया द्वारा निर्मित KRS बांध मैसूर के पास है।",
+      "hint": "यह मैसूर के निकट है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बेंगलुरु (Bengaluru)",
+        "मैसूर (Mysuru)",
+        "मंगलुरु (Mangaluru)",
+        "बेलगाम (Belagavi)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 119,
+      "type": "single_select",
+      "question": "तेलंगाना में गोदावरी नदी पर स्थित 'कालेश्वरम लिफ्ट सिंचाई परियोजना' की क्या विशेषता है?",
+      "explanation": "कालेश्वरम परियोजना गोदावरी नदी पर निर्मित दुनिया की सबसे बड़ी बहु-स्तरीय लिफ्ट सिंचाई परियोजना है।",
+      "hint": "यह लिफ्ट सिंचाई की विशाल योजना है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "विश्व की सबसे बड़ी लिफ्ट सिंचाई परियोजना (World's Largest Lift Irrigation)",
+        "भारत का सबसे ऊंचा बांध",
+        "विश्व का सबसे लंबा बांध",
+        "केरल का एकमात्र बांध"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 120,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश में गोदावरी नदी पर कौन सी महत्वाकांक्षी बहुउद्देशीय परियोजना निर्माणाधीन है?",
+      "explanation": "पोलावरम (इंदिरा सागर) परियोजना आंध्र प्रदेश में गोदावरी नदी पर निर्माणाधीन राष्ट्रीय परियोजना है।",
+      "hint": "यह गोदावरी नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कालेश्वरम (Kaleshwaram)",
+        "कावेरी लिंक (Cauvery Link)",
+        "केन-बेतवा (Ken-Betwa)",
+        "पोलावरम परियोजना (Polavaram Project)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 121,
+      "type": "single_select",
+      "question": "वाराणसी, कानपुर, हरिद्वार और पटना किस नदी के तट पर बसे प्रमुख नगर हैं?",
+      "explanation": "वाराणसी, कानपुर, हरिद्वार, प्रयागराज, गाजीपुर और पटना सभी गंगा नदी के किनारे बसे हैं।",
+      "hint": "यह भारत की राष्ट्रीय नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा नदी (Ganga River)",
+        "यमुना नदी (Yamuna River)",
+        "गोदावरी नदी (Godavari River)",
+        "नर्मदा नदी (Narmada River)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 122,
+      "type": "single_select",
+      "question": "भारत की राजधानी दिल्ली, आगरा और मथुरा किस नदी के तट पर स्थित हैं?",
+      "explanation": "दिल्ली, नोएडा, मथुरा, आगरा और इटावा यमुना नदी के तट पर स्थित प्रमुख शहर हैं।",
+      "hint": "ताजमहल इसके तट पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganga)",
+        "यमुना नदी (Yamuna River)",
+        "सतलज (Satluj)",
+        "साबरमती (Sabarmati)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 123,
+      "type": "single_select",
+      "question": "उत्तर प्रदेश की राजधानी लखनऊ और जौनपुर किस नदी के तट पर स्थित हैं?",
+      "explanation": "लखनऊ, सुल्तानपुर और जौनपुर नदियाँ गोमती नदी के तट पर स्थित नगर हैं।",
+      "hint": "यह पीलीभीत से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganga)",
+        "यमुना (Yamuna)",
+        "गोमती नदी (Gomti River)",
+        "सरयू (Saryu)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 124,
+      "type": "single_select",
+      "question": "भगवान श्रीराम की नगरी अयोध्या किस नदी के तट पर स्थित है?",
+      "explanation": "अयोध्या नगरी पवित्र सरयू (घाघरा) नदी के तट पर स्थित है।",
+      "hint": "यह अयोध्या में बहती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganga)",
+        "गोमती (Gomti)",
+        "राप्ती (Rapti)",
+        "सरयू / घाघरा नदी (Saryu / Ghaghara River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 125,
+      "type": "single_select",
+      "question": "गुजरात का प्रमुख औद्योगिक शहर अहमदाबाद और राजधानी गांधीनगर किस नदी के तट पर हैं?",
+      "explanation": "अहमदाबाद और गांधीनगर साबरमती नदी के तट पर बसे प्रमुख नगर हैं।",
+      "hint": "गांधीजी ने यहाँ आश्रम बनाया था।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "साबरमती नदी (Sabarmati River)",
+        "ताप्ती (Tapti)",
+        "नर्मदा (Narmada)",
+        "माही (Mahi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 126,
+      "type": "single_select",
+      "question": "गुजरात का प्रसिद्ध कपड़ा उद्योग केंद्र 'सूरत' किस नदी के मुहाने पर स्थित है?",
+      "explanation": "सूरत शहर खंभात की खाड़ी के पास ताप्ती (तापी) नदी के तट पर स्थित है।",
+      "hint": "यह डायमंड व सिल्क सिटी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा (Narmada)",
+        "ताप्ती नदी (Tapti River)",
+        "साबरमती (Sabarmati)",
+        "माही (Mahi)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 127,
+      "type": "single_select",
+      "question": "मध्य प्रदेश का संभाग मुख्यालय जबलपुर किस नदी के तट पर स्थित है?",
+      "explanation": "जबलपुर शहर नर्मदा नदी के किनारे बसा है जहाँ भेड़ाघाट और धुआंधार जलप्रपात स्थित हैं।",
+      "hint": "भेदघाट इसके पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चंबल (Chambal)",
+        "ताप्ती (Tapti)",
+        "नर्मदा नदी (Narmada River)",
+        "सोन (Son)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 128,
+      "type": "single_select",
+      "question": "राजस्थान का शिक्षा और कोचिंग हब 'कोटा' शहर किस नदी के तट पर बसा है?",
+      "explanation": "कोटा शहर चंबल नदी के तट पर स्थित है जहाँ चंबल गार्डन और जवाहर सागर बांध हैं।",
+      "hint": "यहाँ चंबल रिवर फ्रंट बना है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "साबरमती (Sabarmati)",
+        "बनास (Banas)",
+        "लूनी (Luni)",
+        "चंबल नदी (Chambal River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 129,
+      "type": "single_select",
+      "question": "महाराष्ट्र का धार्मिक नगर नासिक और नांदेड़ किस नदी के तट पर स्थित हैं?",
+      "explanation": "नासिक (त्र्यंबकेश्वर) और नांदेड़ (सिख गुरुद्वारा) गोदावरी नदी के तट पर स्थित हैं।",
+      "hint": "यहाँ कुंभ मेला लगता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी नदी (Godavari River)",
+        "कृष्णा (Krishna)",
+        "भीमा (Bhima)",
+        "नर्मदा (Narmada)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 130,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश का व्यावसायिक केंद्र 'विजयवाड़ा' किस नदी के तट पर बसा है?",
+      "explanation": "विजयवाड़ा शहर कृष्णा नदी के तट पर स्थित है जहाँ प्रकाशम बैराज बना है।",
+      "hint": "यह कृष्णा नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी (Godavari)",
+        "कृष्णा नदी (Krishna River)",
+        "कावेरी (Cauvery)",
+        "पेन्नार (Pennar)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 131,
+      "type": "single_select",
+      "question": "ओडिशा का प्राचीन ऐतिहासिक नगर 'कटक' और संबलपुर किस नदी के तट पर हैं?",
+      "explanation": "कटक (महानदी के डेल्टा पर) और संबलपुर (हीराकुंड बांध के पास) महानदी के तट पर हैं।",
+      "hint": "नेताजी सुभाष चंद्र बोस का जन्मस्थान है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "ब्राह्मणी (Brahmani)",
+        "वैतरणी (Vaitarani)",
+        "महानदी (Mahanadi River)",
+        "सुवर्णरेखा (Subarnarekha)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 132,
+      "type": "single_select",
+      "question": "असम के प्रमुख शहर गुवाहाटी और डिब्रूगढ़ किस विशाल नदी के तट पर बसे हैं?",
+      "explanation": "गुवाहाटी (कामाख्या मंदिर) और डिब्रूगढ़ असम में ब्रह्मपुत्र नदी के तट पर स्थित हैं।",
+      "hint": "उत्तर-पूर्व की सबसे बड़ी नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganga)",
+        "मेघना (Meghna)",
+        "सुभनसिरी (Subansiri)",
+        "ब्रह्मपुत्र नदी (Brahmaputra River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 133,
+      "type": "single_select",
+      "question": "पश्चिम बंगाल की राजधानी कोलकाता किस नदी के तट पर स्थित है?",
+      "explanation": "कोलकाता बंदरगाह और शहर गंगा की वितरिका हुगली नदी के तट पर स्थित है।",
+      "hint": "हावड़ा ब्रिज इसी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "हुगली नदी (Hooghly River)",
+        "गंगा (Ganga)",
+        "दामोदर (Damodar)",
+        "सुवर्णरेखा (Subarnarekha)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 134,
+      "type": "single_select",
+      "question": "तमिलनाडु का प्रसिद्ध मंदिर नगर 'मदुरै' किस नदी के तट पर स्थित है?",
+      "explanation": "मदुरै (त्योहारों का शहर, मीनाक्षी मंदिर) वैगई नदी के तट पर बसा हुआ है।",
+      "hint": "मीनाक्षी मंदिर यहाँ है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कावेरी (Cauvery)",
+        "वैगई नदी (Vaigai River)",
+        "ताम्रपर्णी (Tamraparni)",
+        "पेन्नार (Pennar)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 135,
+      "type": "single_select",
+      "question": "तमिलनाडु का ऐतिहासिक शहर तिरुचिरापल्ली (त्रिची) किस नदी के तट पर है?",
+      "explanation": "तिरुचिरापल्ली और तंजावुर कावेरी नदी के उपजाऊ डेल्टा क्षेत्र में स्थित हैं।",
+      "hint": "श्रीरंगम मंदिर यहाँ है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "वैगई (Vaigai)",
+        "ताम्रपर्णी (Tamraparni)",
+        "कावेरी नदी (Cauvery River)",
+        "पेरियार (Periyar)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 136,
+      "type": "single_select",
+      "question": "जम्मू और कश्मीर की ग्रीष्मकालीन राजधानी 'श्रीनगर' किस नदी के तट पर बसी है?",
+      "explanation": "श्रीनगर शहर झेलम नदी के दोनों तटों पर बसा है जहाँ डल झील और शिकारे प्रसिद्ध हैं।",
+      "hint": "यह डल झील के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चिनाब (Chenab)",
+        "रावी (Ravi)",
+        "सिंधु (Indus)",
+        "झेलम नदी (Jhelum River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 137,
+      "type": "single_select",
+      "question": "झारखंड का स्टील शहर जमशेदपुर किन दो नदियों के संगम पर स्थित है?",
+      "explanation": "जमशेदपुर (टाटानगर) सुवर्णरेखा और खरकई नदियों के संगम पर बसा भारत का पहला नियोजित औद्योगिक शहर है।",
+      "hint": "यह टाटा का शहर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सुवर्णरेखा और खरकई (Subarnarekha & Kharkai)",
+        "गंगा और यमुनोत्री (Ganga & Yamunotri)",
+        "दामोदर और बराकर (Damodar & Barakar)",
+        "कोयल और शंख (Koel & Shankh)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 138,
+      "type": "single_select",
+      "question": "सिखों का पवित्र स्थल 'नांदेड़ साहिब' किस नदी के तट पर स्थित है?",
+      "explanation": "नांदेड़ में गुरु गोविंद सिंह जी का हुजूर साहिब गुरुद्वारा गोदावरी नदी के तट पर स्थित है।",
+      "hint": "यह महाराष्ट्र में गोदावरी तट पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "ताप्ती (Tapti)",
+        "गोदावरी नदी (Godavari River)",
+        "कृष्णा (Krishna)",
+        "नर्मदा (Narmada)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 139,
+      "type": "single_select",
+      "question": "तेलंगाना की राजधानी हैदराबाद किस नदी के तट पर स्थित है?",
+      "explanation": "हैदराबाद शहर कृष्णा की सहायक नदी मूसी नदी के तट पर बसा हुआ है।",
+      "hint": "चारमीनार इसके पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी (Godavari)",
+        "कृष्णा (Krishna)",
+        "मूसी नदी (Musi River)",
+        "तुंगभद्रा (Tungabhadra)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 140,
+      "type": "single_select",
+      "question": "कर्नाटक का तटीय शहर 'कारवार' किस नदी के मुहाने पर स्थित है?",
+      "explanation": "कारवार शहर कर्नाटक की उत्तरी काली नदी (Kali river) के मुहाने पर स्थित है।",
+      "hint": "यह कर्नाटक का तटीय शहर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "मांडवी (Mandovi)",
+        "पेरियार (Periyar)",
+        "शरावती (Sharavathi)",
+        "काली नदी (Kali River of Karnataka)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 141,
+      "type": "single_select",
+      "question": "1960 में भारत और पाकिस्तान के मध्य 'सिंधु जल समझौता' किसकी मध्यस्थता से हुआ था?",
+      "explanation": "1960 का सिंधु जल समझौता (Indus Waters Treaty) विश्व बैंक की मध्यस्थता में कराची में हस्ताक्षरित हुआ था।",
+      "hint": "यह अंतरराष्ट्रीय वित्तीय संस्थान है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "विश्व बैंक (World Bank)",
+        "संयुक्त राष्ट्र (UN)",
+        "अंतरराष्ट्रीय न्यायालय (ICJ)",
+        "एशियाई विकास बैंक (ADB)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 142,
+      "type": "single_select",
+      "question": "सिंधु जल समझौते के तहत किन 3 पश्चिमी नदियों का 80% जल पाकिस्तान को आवंटित हुआ?",
+      "explanation": "सिंधु, झेलम और चिनाब (पश्चिमी नदियां) का 80% पानी पाकिस्तान को उपयोग करने का अधिकार मिला।",
+      "hint": "यह उत्तर-पश्चिमी नदियां हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "रावी, व्यास, सतलज (Ravi, Beas, Satluj)",
+        "सिंधु, झेलम, चिनाब (Indus, Jhelum, Chenab)",
+        "गंगा, यमुना, ब्रह्मपुत्र (Ganga, Yamuna, Brahmaputra)",
+        "नर्मदा, ताप्ती, माही (Narmada, Tapti, Mahi)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 143,
+      "type": "single_select",
+      "question": "सिंधु जल समझौते के तहत किन 3 पूर्वी नदियों के जल का 80% अधिकार भारत को मिला?",
+      "explanation": "रावी, व्यास और सतलज (पूर्वी नदियां) के जल पर 80% से अधिक अनन्य अधिकार भारत को प्राप्त हुआ।",
+      "hint": "यह पंजाब की नदियाँ हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सिंधु, झेलम, चिनाब (Indus, Jhelum, Chenab)",
+        "गंगा, यमुना, घाघरा (Ganga, Yamuna, Ghaghara)",
+        "रावी, व्यास, सतलज (Ravi, Beas, Satluj)",
+        "गोदावरी, कृष्णा, कावेरी (Godavari, Krishna, Cauvery)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 144,
+      "type": "single_select",
+      "question": "कावेरी जल विवाद किन राज्यों और केंद्रशासित प्रदेशों के मध्य स्थित है?",
+      "explanation": "कावेरी जल विवाद कर्नाटक, तमिलनाडु, केरल राज्यों और पुडुचेरी केंद्रशासित प्रदेश के बीच है।",
+      "hint": "दक्षिण भारत के 4 क्षेत्र शामिल हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "केवल कर्नाटक और तमिलनाडु",
+        "महाराष्ट्र, आंध्र प्रदेश और कर्नाटक",
+        "गुजरात और मध्य प्रदेश",
+        "कर्नाटक, तमिलनाडु, केरल और पुडुचेरी (Karnataka, TN, Kerala, Puducherry)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 145,
+      "type": "single_select",
+      "question": "कृष्णा नदी जल विवाद किन तीन प्रमुख राज्यों के मध्य स्थित है?",
+      "explanation": "कृष्णा जल विवाद आंध्र प्रदेश (एवं तेलंगाना), कर्नाटक और महाराष्ट्र के बीच जल बंटवारे को लेकर है।",
+      "hint": "प्रायद्वीपीय भारत के 3 राज्य हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "आंध्र प्रदेश, कर्नाटक और महाराष्ट्र (AP, Karnataka & Maharashtra)",
+        "तमिलनाडु, केरल और कर्नाटक",
+        "मध्य प्रदेश, गुजरात और राजस्थान",
+        "ओडिशा, छत्तीसगढ़ और आंध्र प्रदेश"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 146,
+      "type": "single_select",
+      "question": "तमिलनाडु और केरल के मध्य 'मुल्लापेरियार बांध' को लेकर विवाद किस नदी पर स्थित बांध पर है?",
+      "explanation": "केरल में स्थित 126 साल पुराने मुल्लापेरियार बांध के जलस्तर और सुरक्षा को लेकर तमिलनाडु और केरल में विवाद है।",
+      "hint": "यह पेरियार नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "इंद्रावती (Indravati)",
+        "पेरियार नदी (Periyar River)",
+        "कावेरी (Cauvery)",
+        "वैगई (Vaigai)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 147,
+      "type": "single_select",
+      "question": "पंजाब और हरियाणा के मध्य विवादित 'SYL नहर' का पूर्ण रूप क्या है?",
+      "explanation": "SYL का अर्थ Satluj-Yamuna Link canal (सतलज-यमुना लिंक नहर) है जो दोनों राज्यों में विवादित है।",
+      "hint": "यह सतलज और यमुना को जोड़ती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सतलज-यमुना लिंक नहर (Satluj-Yamuna Link Canal)",
+        "सिंधु-यमुना लिंक नहर",
+        "सोन-यमुना लिंक नहर",
+        "सतलज-यमुना लिफ्ट नहर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 148,
+      "type": "single_select",
+      "question": "भारत की प्रथम 'नदी जोड़ो परियोजना' (River Interlinking Project) कौन सी है?",
+      "explanation": "मध्य प्रदेश और उत्तर प्रदेश के बुंदेलखंड क्षेत्र हेतु केन-बेतवा लिंक भारत की पहली स्वीकृत नदी जोड़ो परियोजना है।",
+      "hint": "यह बुंदेलखंड हेतु है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कोसी-मेची लिंक (Kosi-Mechi Link)",
+        "गोदावरी-कृष्णा लिंक (Godavari-Krishna Link)",
+        "नर्मदा-क्षिप्रा लिंक (Narmada-Kshipra Link)",
+        "केन-बेतवा लिंक परियोजना (Ken-Betwa Link Project)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 149,
+      "type": "single_select",
+      "question": "केन-बेतवा लिंक परियोजना के कारण कौन सा प्रसिद्ध टाइगर रिजर्व आंशिक रूप से जलमग्न हो रहा है?",
+      "explanation": "केन-बेतवा नदी जोड़ो परियोजना के कारण मध्य प्रदेश का पन्ना टाइगर रिजर्व का कोर क्षेत्र प्रभावित हो रहा है।",
+      "hint": "यह मध्य प्रदेश के पन्ना में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पन्ना टाइगर रिजर्व (Panna Tiger Reserve)",
+        "बांधवगढ़ (Bandhavgarh)",
+        "कान्हा (Kanha)",
+        "पेंच (Pench)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 150,
+      "type": "single_select",
+      "question": "बिहार का प्रसिद्ध 'गयाजी डैम' जो भारत का सबसे बड़ा रबर डैम है, किस नदी पर बना है?",
+      "explanation": "बिहार के गया में पितृपक्ष हेतु फल्गू नदी पर भारत का सबसे लंबा रबर डैम (गयाजी डैम) बनाया गया है।",
+      "hint": "यह गया में फल्गू नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganga)",
+        "फल्गू नदी (Falgu River)",
+        "कोसी (Kosi)",
+        "सोन (Son)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 151,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश में गिरी नदी पर कौन सी बहुउद्देशीय राष्ट्रीय बांध परियोजना स्थित है?",
+      "explanation": "हिमाचल प्रदेश के सिरमौर जिले में यमुना की सहायक गिरी नदी पर रेणुकाजी बांध परियोजना स्थित है।",
+      "hint": "यह गिरी नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पोलावरम (Polavaram)",
+        "लखवाड़ (Lakhwar)",
+        "रेणुकाजी बांध परियोजना (Renukaji Dam Project)",
+        "किशनगंगा (Kishanganga)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 152,
+      "type": "single_select",
+      "question": "भारत और नेपाल के मध्य महाकाली नदी पर कौन सी विशाल जलविद्युत परियोजना प्रस्तावित है?",
+      "explanation": "भारत और नेपाल के सीमांत पर महाकाली (शारदा) नदी पर पंचेश्वर बहुउद्देशीय परियोजना प्रस्तावित है।",
+      "hint": "यह दोनों देशों की संयुक्त योजना है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "किशनगंगा (Kishanganga)",
+        "पोलावरम (Polavaram)",
+        "तिलैया (Tilaiya)",
+        "पंचेश्वर बांध परियोजना (Pancheswar Dam Project)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 153,
+      "type": "single_select",
+      "question": "बिहार में बाढ़ नियंत्रण और सिंचाई हेतु कौन सी नदी जोड़ो परियोजना क्रियान्वित की जा रही है?",
+      "explanation": "बिहार में कोसी नदी और मेची नदी को जोड़ने की योजना स्वीकृत की गई है।",
+      "hint": "यह बिहार राज्य में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कोसी-मेची लिंक परियोजना (Kosi-Mechi Link Project)",
+        "केन-बेतवा लिंक",
+        "गोदावरी-कावेरी लिंक",
+        "नर्मदा-मालवा लिंक"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 154,
+      "type": "single_select",
+      "question": "भारत सरकार द्वारा शुरू की गई 'अटल भूजल योजना' का मुख्य उद्देश्य क्या है?",
+      "explanation": "अटल भूजल योजना का मुख्य लक्ष्य सामुदायिक भागीदारी से गिरते भूजल स्तर में सुधार एवं प्रबंधन करना है।",
+      "hint": "यह भूजल से संबंधित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सतही जल भंडारण",
+        "भूजल प्रबंधन और जलस्तर सुधार (Groundwater Management)",
+        "नदियों की सफाई",
+        "बाढ़ नियंत्रण"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 155,
+      "type": "single_select",
+      "question": "उत्तराखंड में यमुना नदी पर 204 मीटर ऊंचा कौन सा बांध निर्माणाधीन है?",
+      "explanation": "उत्तराखंड के देहरादून जिले में यमुना नदी पर लखवाड़-व्यासी बहुउद्देशीय परियोजना स्थित है।",
+      "hint": "यह देहरादून जिले में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "रेणुकाजी (Renukaji)",
+        "कलेशवरम (Kaleshwaram)",
+        "लखवाड़-व्यासी परियोजना (Lakhwar-Vyasi Project)",
+        "किशनगंगा (Kishanganga)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 156,
+      "type": "single_select",
+      "question": "उत्तराखंड और नेपाल के बीच प्राकृतिक अंतरराष्ट्रीय सीमा निर्धारण किस संधि द्वारा हुआ था?",
+      "explanation": "1816 की सुगौली संधि के तहत काली (महाकाली) नदी को भारत और नेपाल की प्राकृतिक सीमा माना गया।",
+      "hint": "यह 1816 में हुई थी।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सुगौली की संधि 1816 (Treaty of Sugauli 1816)",
+        "लाहौर की संधि",
+        "इलाहाबाद की संधि",
+        "गांडमक की संधि"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 157,
+      "type": "single_select",
+      "question": "कालेश्वरम लिफ्ट सिंचाई परियोजना तेलंगाना में किस नदी के जल का उपयोग करती है?",
+      "explanation": "कालेश्वरम परियोजना गोदावरी नदी पर निर्मित विश्व की सबसे बड़ी लिफ्ट सिंचाई प्रणाली है।",
+      "hint": "यह तेलंगाना में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गोदावरी नदी (Godavari River)",
+        "कृष्णा (Krishna)",
+        "तुंगभद्रा (Tungabhadra)",
+        "कावेरी (Cauvery)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 158,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश की पोलावरम सिंचाई परियोजना किस नदी के जल को कृष्णा नदी बेसिन में मोड़ेगी?",
+      "explanation": "पोलावरम परियोजना गोदावरी नदी का अधिशेष जल कृष्णा नदी बेसिन में स्थानांतरित करेगी।",
+      "hint": "यह आंध्र प्रदेश में गोदावरी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कावेरी (Cauvery)",
+        "गोदावरी नदी (Godavari River)",
+        "पेन्नार (Pennar)",
+        "वैगई (Vaigai)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 159,
+      "type": "single_select",
+      "question": "तिस्ता नदी जल विवाद भारत और किस पड़ोसी देश के मध्य स्थित है?",
+      "explanation": "सिक्किम व पश्चिम बंगाल से बहकर बांग्लादेश जाने वाली तीस्ता नदी के जल बंटवारे पर भारत-बांग्लादेश विवाद है।",
+      "hint": "यह हमारा पूर्वी पड़ोसी देश है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नेपाल (Nepal)",
+        "पाकिस्तान (Pakistan)",
+        "बांग्लादेश (Bangladesh)",
+        "चीन (China)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 160,
+      "type": "single_select",
+      "question": "कृष्णा नदी जल विवाद अधिकरण (KWDT) का गठन सर्वप्रथम किस वर्ष किया गया था?",
+      "explanation": "कृष्णा नदी जल विवाद के निपटारे हेतु 1969 में न्यायाधीश बी.एस. निज्जर की अध्यक्षता में अधिकरण बना।",
+      "hint": "यह 1960 के दशक के अंत में बना।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "1950",
+        "1960",
+        "1975",
+        "1969"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 161,
+      "type": "single_select",
+      "question": "गंगा नदी अपवाह तंत्र किस प्रकार के अपवाह प्रारूप (Drainage Pattern) का सर्वोत्तम उदाहरण है?",
+      "explanation": "मुख्य नदी और उसकी शाखाओं की वृक्ष जैसी आकृति के कारण गंगा बेसिन वृक्षाकार अपवाह तंत्र का उदाहरण है।",
+      "hint": "यह पेड़ की शाखाओं जैसा दिखता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "वृक्षाकार अपवाह (Dendritic Drainage)",
+        "अरीय अपवाह (Radial Drainage)",
+        "जालीनुमा अपवाह (Trellis Drainage)",
+        "वलयाकार अपवाह (Annular Drainage)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 162,
+      "type": "single_select",
+      "question": "अमरकंटक पठार से निकलकर भिन्न दिशाओं में बहने वाली नर्मदा और सोन नदियाँ किस अपवाह का उदाहरण हैं?",
+      "explanation": "अमरकंटक चोटी (केद्रीय गुंबद) से अलग-अलग दिशाओं में नदियों का निकलना अरीय (रेडियल) अपवाह कहलाता है।",
+      "hint": "यह केंद्र से बाहर की ओर बहती हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "वृक्षाकार (Dendritic)",
+        "अरीय अपवाह (Radial Drainage)",
+        "जालीनुमा (Trellis)",
+        "समांतर (Parallel)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 163,
+      "type": "single_select",
+      "question": "भारत की कौन सी नदी कर्क रेखा (Tropic of Cancer) को दो बार काटती है?",
+      "explanation": "माही नदी मध्य प्रदेश से निकलकर राजस्थान और गुजरात में बहते हुए कर्क रेखा को दो बार पार करती है।",
+      "hint": "यह 'म' से शुरू होती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा (Narmada)",
+        "ताप्ती (Tapti)",
+        "माही नदी (Mahi River)",
+        "साबरमती (Sabarmati)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 164,
+      "type": "single_select",
+      "question": "हिमालय के निर्माण से भी प्राचीन नदियाँ जो हिमालय की तीनों श्रेणियों को काटती हैं क्या कहलाती हैं?",
+      "explanation": "सिंधु, सतलज और ब्रह्मपुत्र जैसी नदियाँ जो हिमालय के उत्थान से पूर्व विद्यमान थीं, पूर्ववर्ती (Antecedent) कहलाती हैं।",
+      "hint": "यह 'पूर्व' से निर्मित हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अनुवर्ती नदियाँ (Consequent Rivers)",
+        "नवानुवर्ती नदियाँ (Resequent Rivers)",
+        "प्रत्यानुवर्ती नदियाँ (Obsequent Rivers)",
+        "पूर्ववर्ती नदियाँ (Antecedent Rivers)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 165,
+      "type": "single_select",
+      "question": "सतलज नदी भारत में किस पर्वतीय दर्रे के माध्यम से प्रवेश करती है?",
+      "explanation": "सतलज नदी तिब्बत के राक्षसताल से निकलकर हिमाचल प्रदेश में शिपकी ला दर्रे से प्रवेश करती है।",
+      "hint": "यह हिमाचल प्रदेश का दर्रा है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "शिपकी ला दर्रा (Shipki La Pass)",
+        "नाथूला (Nathu La)",
+        "बोमडिला (Bomdi La)",
+        "जलेप ला (Jelep La)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 166,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी भारत के अरुणाचल प्रदेश में किस दर्रे के पास से प्रवेश करती है?",
+      "explanation": "ब्रह्मपुत्र नदी नामचा बरवा चोटी के पास तीखा मोड़ लेकर यांग्याप दर्रे के पास भारत में प्रवेश करती है।",
+      "hint": "यह अरुणाचल प्रदेश में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नाथूला (Nathu La)",
+        "यांग्याप दर्रा (Yangyap Pass)",
+        "शिपकी ला (Shipki La)",
+        "रोहतांग (Rohtang)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 167,
+      "type": "single_select",
+      "question": "सिंधु नदी भारत के लद्दाख क्षेत्र में किस स्थान से प्रवेश करती है?",
+      "explanation": "सिंधु नदी तिब्बत से बहकर लद्दाख के दमचोक नामक स्थान से भारतीय क्षेत्र में प्रवेश करती है।",
+      "hint": "यह लद्दाख में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नाथूला (Nathu La)",
+        "यांग्याप (Yangyap)",
+        "दमचोक (Demchok)",
+        "शिपकी ला (Shipki La)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 168,
+      "type": "single_select",
+      "question": "भारत की कौन सी तीन नदियाँ भ्रंश घाटी (Rift Valley) से होकर प्रवाहित होती हैं?",
+      "explanation": "नर्मदा, ताप्ती और दामोदर नदियाँ चट्टानी भ्रंश घाटी (रिफ्ट वैली) की द्रोणी से होकर बहती हैं।",
+      "hint": "यह भ्रंश द्रोणी में बहती हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा, यमुना, घाघरा",
+        "गोदावरी, कृष्णा, कावेरी",
+        "महानदी, ब्राह्मणी, वैतरणी",
+        "नर्मदा, ताप्ती और दामोदर (Narmada, Tapti & Damodar)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 169,
+      "type": "single_select",
+      "question": "विंध्याचल पर्वतमाला और सतपुड़ा पर्वतमाला के मध्य कौन सी नदी बहती है?",
+      "explanation": "नर्मदा नदी उत्तर में विंध्याचल और दक्षिण में सतपुड़ा पर्वत श्रेणियों के बीच भ्रंश घाटी में बहती है।",
+      "hint": "यह विंध्य और सतपुड़ा के बीच है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा नदी (Narmada River)",
+        "ताप्ती (Tapti)",
+        "चंबल (Chambal)",
+        "माहे (Mahi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 170,
+      "type": "single_select",
+      "question": "सतपुड़ा पर्वत श्रेणी और अजंता पहाड़ियों के बीच कौन सी पश्चिम वाहिनी नदी बहती है?",
+      "explanation": "ताप्ती नदी उत्तर में सतपुड़ा श्रेणी और दक्षिण में अजंता/सातमाला पहाड़ियों के मध्य प्रवाहित होती है।",
+      "hint": "बैतूल से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा (Narmada)",
+        "ताप्ती नदी (Tapti River)",
+        "साबरमती (Sabarmati)",
+        "माही (Mahi)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 171,
+      "type": "single_select",
+      "question": "अरब सागर की खंभात की खाड़ी में जल गिराने वाली मुख्य 4 नदियाँ कौन सी हैं?",
+      "explanation": "नर्मदा, ताप्ती, माही और साबरमती नदियाँ गुजरात के तट पर खंभात की खाड़ी में गिरती हैं।",
+      "hint": "यह चारों पश्चिम वाहिनी हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा, यमुना, घाघरा, कोसी",
+        "गोदावरी, कृष्णा, कावेरी, महानदी",
+        "नर्मदा, ताप्ती, माही और साबरमती (Narmada, Tapti, Mahi & Sabarmati)",
+        "पेरियार, मांडवी, जुआरी, शरावती"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 172,
+      "type": "single_select",
+      "question": "अरब सागर में गिरने वाली प्रायद्वीपीय भारत की सबसे लंबी नदी कौन सी है?",
+      "explanation": "नर्मदा नदी (1312 कि.मी.) अरब सागर में जल गिराने वाली भारत की सबसे लंबी नदी है।",
+      "hint": "अमरकंटक से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "ताप्ती (Tapti)",
+        "साबरमती (Sabarmati)",
+        "माही (Mahi)",
+        "नर्मदा नदी (Narmada River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 173,
+      "type": "single_select",
+      "question": "पर्वतीय क्षेत्र की एकमात्र नदी जो अत्यधिक विसर्पण (Meandering) करती है और नौकागम्य है?",
+      "explanation": "कश्मीर घाटी के समतल मैदान में झेलम नदी मंद ढाल के कारण अत्यधिक विसर्पण करती है।",
+      "hint": "श्रीनगर इसी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "झेलम नदी (Jhelum River)",
+        "चिनाब (Chenab)",
+        "रावी (Ravi)",
+        "सतलज (Satluj)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 174,
+      "type": "single_select",
+      "question": "झेलम नदी के अत्यधिक विसर्पण के कारण कश्मीर घाटी में किस प्रसिद्ध मीठे पानी की झील का निर्माण हुआ?",
+      "explanation": "झेलम नदी के गोखुर (Ox-bow) विसर्पण से भारत की सबसे बड़ी मीठे पानी की वूलर झील बनी।",
+      "hint": "यह भारत की सबसे बड़ी मीठी झील है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "वूलर झील (Wular Lake)",
+        "डीडवाना (Didwana)",
+        "सांभर (Sambhar)",
+        "चिलका (Chilika)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 175,
+      "type": "single_select",
+      "question": "भारत की कौन सी नदी समुद्र तक न पहुँचकर कच्छ के रण के दलदल में विलीन हो जाती है?",
+      "explanation": "अजमेर की नाग पहाड़ी से निकलने वाली लूनी नदी गुजरात में कच्छ के रण में विलीन हो जाती है।",
+      "hint": "यह अंतःस्थलीय नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा (Narmada)",
+        "ताप्ती (Tapti)",
+        "लूनी नदी (Luni River)",
+        "साबरमती (Sabarmati)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 176,
+      "type": "single_select",
+      "question": "भारत में अंतःस्थलीय अपवाह (Inland Drainage) की सबसे लंबी नदी कौन सी है?",
+      "explanation": "हिमाचल से निकलकर राजस्थान के मरुस्थल में समाप्त होने वाली घग्गर अंतःस्थलीय अपवाह की सबसे लंबी नदी है।",
+      "hint": "इसे प्राचीन सरस्वती माना जाता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा (Narmada)",
+        "ताप्ती (Tapti)",
+        "लूनी (Luni)",
+        "घग्गर / सरस्वती नदी (Ghaggar / Saraswati River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 177,
+      "type": "single_select",
+      "question": "पश्चिम तटीय नदियाँ (जैसे नर्मदा, ताप्ती) समुद्र में मिलने पर डेल्टा के बजाय क्या बनाती हैं?",
+      "explanation": "तीव्र ढाल और कठोर चट्टानी मार्ग के कारण पश्चिमी नदियाँ अवसाद जमा न कर एश्चुअरी (Estuary) बनाती हैं।",
+      "hint": "यह एश्चुअरी कहलाती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "ज्वारनदमुख / एश्चुअरी (Estuary)",
+        "डेल्टा (Delta)",
+        "गोखुर झील (Ox-bow Lake)",
+        "जलप्रपात (Waterfall)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 178,
+      "type": "single_select",
+      "question": "गंगा और ब्रह्मपुत्र नदियाँ बंगाल की खाड़ी में मुहाने पर विश्व के किस सबसे बड़े डेल्टा का निर्माण करती हैं?",
+      "explanation": "गंगा और ब्रह्मपुत्र की संयुक्त धारा मेघना विश्व के सबसे विशाल मैंग्रोव सुंदरवन डेल्टा का निर्माण करती है।",
+      "hint": "यहाँ सुंदरी वृक्ष पाए जाते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सुंदरवन डेल्टा (Sundarbans Delta)",
+        "अमेजन डेल्टा (Amazon Delta)",
+        "नाइल डेल्टा (Nile Delta)",
+        "मिसिसिपी डेल्टा (Mississippi Delta)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 179,
+      "type": "single_select",
+      "question": "असम और पश्चिम बंगाल राज्यों के मध्य प्राकृतिक सीमा बनाने वाली नदी कौन सी है?",
+      "explanation": "संकोश नदी भूटान से निकलकर असम और पश्चिम बंगाल के बीच सीमा रेखा बनाती है।",
+      "hint": "यह ब्रह्मपुत्र में मिलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "लोहित (Lohit)",
+        "सुभनसिरी (Subansiri)",
+        "संकोश नदी (Sankosh River)",
+        "तीस्ता (Teesta)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 180,
+      "type": "single_select",
+      "question": "सिक्किम की चुंबी घाटी से होकर प्रवाहित होने वाली प्रमुख नदी कौन सी है?",
+      "explanation": "चुंबी घाटी क्षेत्र से अमोचू (तोर्सा) नदी प्रवाहित होती है जो सिक्किम और भूटान सीमांत में बहती है।",
+      "hint": "इसे तोर्सा भी कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "लोहित (Lohit)",
+        "तीस्ता (Teesta)",
+        "मानस (Manas)",
+        "अमोचू / तोर्सा नदी (Amo Chu / Torsa River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 181,
+      "type": "single_select",
+      "question": "सुंदरवन डेल्टा में मुख्यतः किस वृक्ष की बहुतायत के कारण इसका नाम सुंदरवन पड़ा?",
+      "explanation": "मैंग्रोव प्रजाति के 'सुंदरी' वृक्षों की प्रधानता के कारण इस डेल्टा का नाम सुंदरवन पड़ा।",
+      "hint": "यह सुंदरी मैंग्रोव वृक्ष है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सुंदरी वृक्ष (Sundari Tree - Heritiera fomes)",
+        "सागौन (Teak)",
+        "साल (Sal)",
+        "चंदन (Sandalwood)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 182,
+      "type": "single_select",
+      "question": "बंगाल की खाड़ी में अपना जल गिराने वाली मुख्य नदियाँ कौन सी हैं?",
+      "explanation": "भारत की लगभग 77% जल निकासी नदियाँ (गंगा, ब्रह्मपुत्र, महानदी, गोदावरी, कृष्णा, कावेरी) बंगाल की खाड़ी में गिरती हैं।",
+      "hint": "यह पूर्व वाहिनी नदियां हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "केवल नर्मदा और ताप्ती",
+        "गंगा, ब्रह्मपुत्र, महानदी, गोदावरी, कृष्णा, कावेरी (Ganga, Brahmaputra, Mahanadi, Godavari, etc.)",
+        "केवल लूनी और घग्गर",
+        "केवल पेरियार और मांडवी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 183,
+      "type": "single_select",
+      "question": "अरब सागर में अपना जल गिराने वाली मुख्य नदियाँ कौन सी हैं?",
+      "explanation": "सिंधु, नर्मदा, ताप्ती, माही, साबरमती, मांडवी, जुआरी, पेरियार और भरतपूजा नदियाँ अरब सागर में गिरती हैं।",
+      "hint": "यह पश्चिम वाहिनी नदियां हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा, यमुना, घाघरा",
+        "महानदी, गोदावरी, कृष्णा",
+        "सिंधु, नर्मदा, ताप्ती, माही, साबरमती, पेरियार (Indus, Narmada, Tapti, Mahi, Periyar)",
+        "दामोदर, स्वर्णरेखा, ब्राह्मणी"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 184,
+      "type": "single_select",
+      "question": "महानदी अपना प्रसिद्ध उपजाऊ डेल्टा ओडिशा के किस बंदरगाह शहर के पास बनाती है?",
+      "explanation": "महानदी कटक से आगे कई वितरिकाओं में बंटकर पारादीप के पास बंगाल की खाड़ी में विशाल डेल्टा बनाती है।",
+      "hint": "यह ओडिशा का प्रमुख बंदरगाह है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "विशाखापटनम (Visakhapatnam)",
+        "गोपालपुर (Gopalpur)",
+        "हल्दिया (Haldia)",
+        "पारादीप / कटक (Paradip / Cuttack)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 185,
+      "type": "single_select",
+      "question": "गोदावरी नदी आंध्र प्रदेश में किस नगर के पास दो धाराओं (गौतमी व वशिष्ठ) में बंटकर डेल्टा बनाती है?",
+      "explanation": "गोदावरी नदी आंध्र प्रदेश के राजमुंदरी (राजमहेंद्री) के पास विशाल डेल्टा का निर्माण करती है।",
+      "hint": "यह आंध्र प्रदेश में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "राजमुंदरी (Rajahmundry)",
+        "विजयवाड़ा (Vijayawada)",
+        "नेल्लौर (Nellore)",
+        "विशाखापटनम (Visakhapatnam)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 186,
+      "type": "single_select",
+      "question": "कृष्णा नदी बंगाल की खाड़ी में गिरने से पूर्व किस शहर के निकट अपना समृद्ध डेल्टा बनाती है?",
+      "explanation": "कृष्णा नदी विजयवाड़ा के प्रकाशम बैराज से होकर मछलीपटनम के पास अपना डेल्टा बनाती है।",
+      "hint": "यह विजयवाड़ा के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "राजमुंदरी (Rajahmundry)",
+        "विजयवाड़ा / मछलीपटनम (Vijayawada / Machilipatnam)",
+        "नेल्लौर (Nellore)",
+        "चेन्नई (Chennai)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 187,
+      "type": "single_select",
+      "question": "कावेरी नदी का उपजाऊ डेल्टा क्षेत्र किस तटीय ऐतिहासिक नगर के पास बंगाल की खाड़ी में गिरता है?",
+      "explanation": "कावेरी नदी तमिलनाडु के तंजावुर और पूंपुहार (कावेरीपट्टनम) के पास डेल्टा बनाकर समुद्र में मिलती है।",
+      "hint": "इसे दक्षिण का अन्न भंडार कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "राजमुंदरी (Rajahmundry)",
+        "विजयवाड़ा (Vijayawada)",
+        "पूंपुहार / तंजावुर (Poompuhar / Thanjavur)",
+        "नेल्लौर (Nellore)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 188,
+      "type": "single_select",
+      "question": "अलकनंदा और मंदाकिनी नदियों के पवित्र संगम स्थल को किस नाम से जाना जाता है?",
+      "explanation": "उत्तराखंड के रूद्रप्रयाग में अलकनंदा और मंदाकिनी (केदारनाथ से आने वाली) नदियों का संगम होता है।",
+      "hint": "यह भगवान शिव के नाम पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "देवप्रयाग (Devprayag)",
+        "कर्णप्रयाग (Karnaprayag)",
+        "विष्णुप्रयाग (Vishnuprayag)",
+        "रूद्रप्रयाग (Rudraprayag)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 189,
+      "type": "single_select",
+      "question": "अलकनंदा और पिंडारी (पिंडर) नदियों का संगम किस प्रयाग में होता है?",
+      "explanation": "अलकनंदा और पिंडर नदियों का संगम उत्तराखंड के कर्णप्रयाग में होता है।",
+      "hint": "यह दानवीर कर्ण के नाम पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कर्णप्रयाग (Karnaprayag)",
+        "देवप्रयाग (Devprayag)",
+        "रूद्रप्रयाग (Rudraprayag)",
+        "विष्णुप्रयाग (Vishnuprayag)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 190,
+      "type": "single_select",
+      "question": "अलकनंदा और धौलीगंगा नदियों का प्रथम संगम किस प्रयाग में होता है?",
+      "explanation": "बद्रीनाथ के पास अलकनंदा और धौलीगंगा नदियों का प्रथम संगम विष्णुप्रयाग कहलाता है।",
+      "hint": "यह भगवान विष्णु के नाम पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कर्णप्रयाग (Karnaprayag)",
+        "विष्णुप्रयाग (Vishnuprayag)",
+        "रूद्रप्रयाग (Rudraprayag)",
+        "देवप्रयाग (Devprayag)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 191,
+      "type": "single_select",
+      "question": "अलकनंदा और नंदाकिनी नदियों का संगम किस स्थल पर होता है?",
+      "explanation": "अलकनंदा और नंदाकिनी नदियों का संगम नंदप्रयाग कहलाता है।",
+      "hint": "इसका नाम नंदाकिनी से मिलता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कर्णप्रयाग (Karnaprayag)",
+        "विष्णुप्रयाग (Vishnuprayag)",
+        "नंदप्रयाग (Nandaprayag)",
+        "देवप्रयाग (Devprayag)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 192,
+      "type": "single_select",
+      "question": "गंगा, यमुना और अदृश्य सरस्वती का त्रिवेणी संगम किस पावन नगर में होता है?",
+      "explanation": "प्रयागराज (इलाहाबाद) में तीनों पवित्र नदियों का ऐतिहासिक त्रिवेणी संगम होता है जहाँ कुंभ मेला लगता है।",
+      "hint": "यह तीर्थराज कहलाता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "वाराणसी (Varanasi)",
+        "हरिद्वार (Haridwar)",
+        "अयोध्या (Ayodhya)",
+        "प्रयागराज / इलाहाबाद (Prayagraj / Allahabad)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 193,
+      "type": "single_select",
+      "question": "गोमती नदी किस जिले के पास जाकर गंगा नदी में अपने बाएं तट से मिलती है?",
+      "explanation": "पीलीभीत की फुलहर झील से निकली गोमती नदी उत्तर प्रदेश के गाजीपुर जिले के सैदपुर के पास गंगा में मिलती है।",
+      "hint": "यह गाजीपुर जिले में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सैदपुर / गाजीपुर (Saidpur / Ghazipur)",
+        "कन्नौज (Kannauj)",
+        "पटना (Patna)",
+        "वाराणसी (Varanasi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 194,
+      "type": "single_select",
+      "question": "चंबल नदी यमुना नदी में उत्तर प्रदेश के किस जिले में जाकर मिलती है?",
+      "explanation": "चंबल नदी उत्तर प्रदेश के इटावा जिले के सहसों के पास यमुना नदी में मिलती है।",
+      "hint": "यह इटावा जिला है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बांदा (Banda)",
+        "इटावा (Etawah)",
+        "हमीरपुर (Hamirpur)",
+        "गाजीपुर (Ghazipur)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 195,
+      "type": "single_select",
+      "question": "व्यास नदी और सतलज नदी का संगम पंजाब के किस स्थान पर होता है जहाँ हरिके बैराज बना है?",
+      "explanation": "पंजाब के तरनतारन जिले में हरिके नामक स्थान पर व्यास और सतलज का संगम होता है जहाँ से इंदिरा गांधी नहर निकलती है।",
+      "hint": "यहाँ से देश की सबसे लंबी नहर निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पठानकोट (Pathankot)",
+        "अमृतसर (Amritsar)",
+        "हरिके / तरनतारन (Harike / Tarn Taran)",
+        "लुधियाना (Ludhiana)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 196,
+      "type": "single_select",
+      "question": "इंद्रावती नदी किस स्थान पर जाकर गोदावरी नदी में अपने बाएं तट से मिलती है?",
+      "explanation": "इंद्रावती नदी छत्तीसगढ़ और तेलंगाना सीमा पर भद्रकाली (बीजापुर) के पास गोदावरी में मिल जाती है।",
+      "hint": "यह बीजापुर सीमा के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "राजमुंदरी (Rajahmundry)",
+        "नासिक (Nashik)",
+        "नांदेड़ (Nanded)",
+        "भद्रकाली / बीजापुर सीमा (Bhadrakali)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 197,
+      "type": "single_select",
+      "question": "तुंगभद्रा नदी किस स्थान के पास जाकर कृष्णा नदी में मिलती है?",
+      "explanation": "आंध्र प्रदेश के कर्नूल (Kurnool) जिले के पास तुंगभद्रा नदी कृष्णा नदी में मिल जाती है।",
+      "hint": "यह कर्नूल जिला है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कर्नूल (Kurnool)",
+        "विजयवाड़ा (Vijayawada)",
+        "राजमुंदरी (Rajahmundry)",
+        "हैदराबाद (Hyderabad)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 198,
+      "type": "single_select",
+      "question": "कावेरी नदी में भवानी नदी का संगम तमिलनाडु के किस स्थान पर होता है?",
+      "explanation": "तमिलनाडु के ईरोड जिले में कोडुमुडी के पास भवानी नदी कावेरी नदी में विलीन होती है।",
+      "hint": "यह ईरोड जिला है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "तंजावुर (Thanjavur)",
+        "ईरोड / कोडुमुडी (Erode / Kodumudi)",
+        "चेन्नई (Chennai)",
+        "मदुरै (Madurai)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 199,
+      "type": "single_select",
+      "question": "पंजाब की इंदिरा गांधी नहर (राजस्थान नहर) किस बैराज संगम से निकाली गई है?",
+      "explanation": "सतलज और व्यास के संगम पर स्थित हरिके बैराज से भारत की सबसे लंबी सिंचाई नहर इंदिरा गांधी नहर निकाली गई है।",
+      "hint": "यह व्यास-सतलज संगम पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "भाखड़ा बैराज (Bhakra Barrage)",
+        "नागल बैराज (Nangal Barrage)",
+        "हरिके बैराज (Harike Barrage)",
+        "कोटा बैराज (Kota Barrage)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 200,
+      "type": "single_select",
+      "question": "भागीरथी और भीलांगना नदियों के संगम पर उत्तराखंड का कौन सा विशाल बांध बना है?",
+      "explanation": "भागीरथी और उसकी सहायक भीलांगना नदी के संगम पर स्वामी रामतीर्थ सागर टिहरी बांध बना है।",
+      "hint": "यह उत्तराखंड में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "भाखड़ा (Bhakra)",
+        "पोंग (Pong)",
+        "थीन (Thein)",
+        "टिहरी बांध (Tehri Dam)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 201,
+      "type": "single_select",
+      "question": "दो नदियों के बीच स्थित उपजाऊ भूमि क्षेत्र को भूगोल में क्या कहा जाता है?",
+      "explanation": "दो नदियों के बीच की उपजाऊ मैदानी भूमि को 'दोआब' (फारसी शब्द: दो + आब) कहते हैं।",
+      "hint": "इसका शाब्दिक अर्थ दो पानी का क्षेत्र है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "दोआब (Doab)",
+        "खादर (Khadar)",
+        "बांगार (Bangar)",
+        "तराई (Tarai)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 202,
+      "type": "single_select",
+      "question": "व्यास (Beas) और रावी (Ravi) नदियों के मध्य स्थित दोआब को किस नाम से जाना जाता है?",
+      "explanation": "ब्यास (Ba) और रावी (Ri) के नाम के प्रथम अक्षरों से मिलाकर इसे 'बारी दोआब' (Bari Doab) कहते हैं।",
+      "hint": "नाम में ब और रा शामिल है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बिष्ट दोआब (Bist Doab)",
+        "बारी दोआब (Bari Doab)",
+        "रचना दोआब (Rechna Doab)",
+        "चाज दोआब (Chaj Doab)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 203,
+      "type": "single_select",
+      "question": "रावी (Ravi) और चिनाब (Chenab) नदियों के बीच के दोआब को क्या कहा जाता है?",
+      "explanation": "रावी (Ra) और चिनाब (Chna) के संगम क्षेत्र को 'रचना दोआब' (Rechna Doab) कहा जाता है।",
+      "hint": "नाम में र और चना शामिल है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बारी दोआब (Bari Doab)",
+        "चाज दोआब (Chaj Doab)",
+        "रचना दोआब (Rechna Doab)",
+        "बिष्ट दोआब (Bist Doab)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 204,
+      "type": "single_select",
+      "question": "चिनाब (Chenab) और झेलम (Jhelum) नदियों के मध्य स्थित दोआब को क्या कहते हैं?",
+      "explanation": "चिनाब (Ch) और झेलम (J) के बीच के मैदानी क्षेत्र को 'चाज दोआब' (Chaj Doab) कहते हैं।",
+      "hint": "नाम में च और ज आता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बारी (Bari)",
+        "रचना (Rechna)",
+        "बिष्ट (Bist)",
+        "चाज दोआब (Chaj Doab)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 205,
+      "type": "single_select",
+      "question": "व्यास (Beas) और सतलज (Satluj) नदियों के बीच स्थित दोआब को किस नाम से जाना जाता है?",
+      "explanation": "व्यास (Bi) और सतलज (St) के बीच के उपजाऊ क्षेत्र को 'बिष्ट दोआब' (Bist Doab) कहते हैं।",
+      "hint": "नाम में ब और स आता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बिष्ट दोआब (Bist Doab)",
+        "बारी (Bari)",
+        "रचना (Rechna)",
+        "चाज (Chaj)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 206,
+      "type": "single_select",
+      "question": "भारत में 'पांच नदियों की भूमि' (Land of Five Rivers) किस राज्य को कहा जाता है?",
+      "explanation": "झेलम, चिनाब, रावी, व्यास और सतलज के प्रवाह क्षेत्र के कारण पंजाब को पांच नदियों की भूमि कहते हैं।",
+      "hint": "इसका अर्थ 5 आब है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "हरियाणा (Haryana)",
+        "पंजाब (Punjab)",
+        "राजस्थान (Rajasthan)",
+        "हिमाचल प्रदेश (Himachal Pradesh)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 207,
+      "type": "single_select",
+      "question": "तमिलनाडु के कावेरी डेल्टा क्षेत्र तंजावुर को किस उपनाम से जाना जाता है?",
+      "explanation": "कावेरी नदी के अति उपजाऊ डेल्टा के कारण तंजावुर को दक्षिण भारत का अन्न भंडार कहते हैं।",
+      "hint": "यह धान उत्पादन हेतु प्रसिद्ध है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "भारत का राइस बाउल",
+        "भारत का मैनचेस्टर",
+        "दक्षिण भारत का अन्न भंडार (Granary of South India)",
+        "भारत का डेट्रायट"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 208,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के महानदी बेसिन को प्रचुर धान उत्पादन के कारण क्या कहा जाता है?",
+      "explanation": "कटोरेनुमा आकृति और प्रचुर धान उपज के कारण महानदी बेसिन को छत्तीसगढ़/धान का कटोरा कहते हैं।",
+      "hint": "यह चावल उत्पादन हेतु प्रसिद्ध है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "धान का कटोरा (Rice Bowl of India)",
+        "गेहूं का कटोरा",
+        "फलों की डलिया",
+        "शक्कर का कटोरा"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 209,
+      "type": "single_select",
+      "question": "उत्तराखंड की प्रसिद्ध 'फूलों की घाटी' (Valley of Flowers) किस नदी बेसिन में स्थित है?",
+      "explanation": "चमोली जिले की फूलों की घाटी अलकनंदा की सहायक भ्यूंडार गंगा नदी की घाटी में स्थित है।",
+      "hint": "यह चमोली जिले में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "भ्यूंडार गंगा / अलकनंदा (Bhyundar Ganga / Alaknanda)",
+        "यमुना (Yamuna)",
+        "मंदाकिनी (Mandakini)",
+        "भागीरथी (Bhagirathi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 210,
+      "type": "single_select",
+      "question": "केरल का प्रसिद्ध 'शांत घाटी' (Silent Valley) आंदोलन किस नदी घाटी से संबंधित था?",
+      "explanation": "साइलेंट वैली नेशनल पार्क में कुंतीपुझा नदी पर जलविद्युत परियोजना के विरोध में आंदोलन हुआ था।",
+      "hint": "यह पालक्कड़ जिले में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पेरियार (Periyar)",
+        "कुंतीपुझा नदी (Kunthipuzha River)",
+        "पाम्बा (Pamba)",
+        "भरतपूजा (Bharathapuzha)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 211,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश के विशाखापटनम जिले की प्रसिद्ध 'अराकु घाटी' किस नदी द्वारा निर्मित है?",
+      "explanation": "पूर्वी घाट में स्थित सुंदर अराकु घाटी गोस्थानी नदी द्वारा निर्मित है जहाँ बोरा गुफाएं हैं।",
+      "hint": "यह बोरा गुफाओं के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कावेरी (Cauvery)",
+        "गोदावरी (Godavari)",
+        "गोस्थानी नदी (Gosthani River)",
+        "पेन्नार (Pennar)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 212,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश की प्रसिद्ध 'स्पीति घाटी' किस नदी बेसिन में स्थित है?",
+      "explanation": "स्पीति घाटी स्पीति नदी के साथ स्थित है जो आगे चलकर सतलज नदी में मिल जाती है।",
+      "hint": "यह सतलज की सहायक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "व्यास (Beas)",
+        "रावी (Ravi)",
+        "चिनाब (Chenab)",
+        "स्पीति नदी / सतलज बेसिन (Spiti River / Satluj)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 213,
+      "type": "single_select",
+      "question": "लद्दाख की प्रसिद्ध 'नुब्रा घाटी' (Nubra Valley) किस नदी द्वारा निर्मित घाटी है?",
+      "explanation": "नुब्रा नदी (श्याोक की सहायक) लद्दाख में ठंडे मरुस्थल की नुब्रा घाटी का निर्माण करती है।",
+      "hint": "यह श्याोक की सहायक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नुब्रा नदी (Nubra River)",
+        "सिंधु (Indus)",
+        "झेलम (Jhelum)",
+        "सतलज (Satluj)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 214,
+      "type": "single_select",
+      "question": "लद्दाख में सिंधु नदी की प्रमुख बाएं तट की सहायक नदी कौन सी है जो ज़ांस्कर घाटी में बहती है?",
+      "explanation": "जांस्कर नदी लेह के पास सिंधु नदी में मिलती है जो सर्दियों में 'चदर ट्रैक' हेतु प्रसिद्ध है।",
+      "hint": "यहाँ बर्फ पर ट्रैकिंग होती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "श्याोक (Shyok)",
+        "जांस्कर नदी (Zanskar River)",
+        "गिलगित (Gilgit)",
+        "हुंजा (Hunza)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 215,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की जशपुर स्थित किस घाटी को 'छत्तीसगढ़ की फूलों की घाटी' कहते हैं?",
+      "explanation": "जशपुर जिले की लोरो घाटी विभिन्न प्रजातियों के फूलों की खेती हेतु छत्तीसगढ़ में प्रसिद्ध है।",
+      "hint": "यह जशपुर जिले में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "केशकाल (Keshkal)",
+        "चिलफी (Chilphi)",
+        "लोरो घाटी (Loro Valley)",
+        "दरभा (Darbha)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 216,
+      "type": "single_select",
+      "question": "सिक्किम और भूटान सीमा पर स्थित 'डोकलाम पठार' के पास कौन सी नदी घाटी है?",
+      "explanation": "डोकलाम क्षेत्र में चुंबी घाटी और अमोचू (तोर्सा) नदी का बेसिन स्थित है।",
+      "hint": "यह भारत-चीन-भूटान सीमा पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अमोचू / तोर्सा घाटी (Amo Chu Valley)",
+        "नुब्रा (Nubra)",
+        "स्पीति (Spiti)",
+        "अराकु (Araku)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 217,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश की प्रसिद्ध 'कुल्लू घाटी' किस नदी द्वारा निर्मित है?",
+      "explanation": "कुल्लू घाटी व्यास नदी के ऊपरी प्रवाह में पीर पंजाल और धौलाधार श्रेणियों के बीच स्थित है।",
+      "hint": "यह सेब के बागानों हेतु प्रसिद्ध है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "व्यास नदी (Beas River)",
+        "सतलज (Satluj)",
+        "रावी (Ravi)",
+        "चिनाब (Chenab)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 218,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश की 'चम्बा घाटी' किस नदी के किनारे स्थित है?",
+      "explanation": "चम्बा शहर और घाटी रावी नदी के तट पर स्थित सुंदर पर्वतीय क्षेत्र है।",
+      "hint": "यह रावी नदी तट पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "व्यास (Beas)",
+        "रावी नदी (Ravi River)",
+        "सतलज (Satluj)",
+        "चिनाब (Chenab)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 219,
+      "type": "single_select",
+      "question": "कश्मीर की प्रसिद्ध 'बेताब घाटी' (Betab Valley) किस नदी के तट पर स्थित है?",
+      "explanation": "पहलगाम के पास बेताब घाटी झेलम की सहायक लिद्दर नदी के किनारे स्थित है।",
+      "hint": "यह पहलगाम के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "झेलम (Jhelum)",
+        "चिनाब (Chenab)",
+        "लिद्दर नदी (Liddar River)",
+        "सिंधु (Indus)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 220,
+      "type": "single_select",
+      "question": "लद्दाख में श्योक नदी की प्रमुख सहायक नदी कौन सी है?",
+      "explanation": "नुब्रा नदी श्योक नदी में मिलती है जो आगे जाकर सिंधु नदी में मिल जाती है।",
+      "hint": "यह सियाचिन से आती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नुब्रा नदी (Nubra River)",
+        "जांस्कर (Zanskar)",
+        "गिलगित (Gilgit)",
+        "स्वात (Swat)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 221,
+      "type": "single_select",
+      "question": "भारत की किस नदी को भारी प्रदूषण के कारण 'जैविक मरुस्थल' (Biological Desert) कहा जाता है?",
+      "explanation": "कोयला खदानों व उद्योगों के प्रदूषण से दामोदर नदी में जलजीव समाप्त होने से इसे जैविक मरुस्थल कहते हैं।",
+      "hint": "यह छोटानागपुर से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "दामोदर नदी (Damodar River)",
+        "गंगा (Ganges)",
+        "इंद्रावती (Indravati)",
+        "महानदी (Mahanadi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 222,
+      "type": "single_select",
+      "question": "5 अक्टूबर 2009 को भारत का 'राष्ट्रीय जलीय जीव' (National Aquatic Animal) किसे घोषित किया गया?",
+      "explanation": "गंगा नदी में पाई जाने वाली अंधी स्तनधारी गांगेय डॉल्फिन (सोंस) भारत का राष्ट्रीय जलीय जीव है।",
+      "hint": "इसे 'सोंस' भी कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "घड़ियाल (Gharial)",
+        "गांगेय डॉल्फिन / सोंस (Gangetic Dolphin)",
+        "ब्लू व्हेल (Blue Whale)",
+        "समुद्री कछुआ (Sea Turtle)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 223,
+      "type": "single_select",
+      "question": "प्रतिवर्ष 'राष्ट्रीय डॉल्फिन दिवस' (National Dolphin Day) किस तिथि को मनाया जाता है?",
+      "explanation": "गांगेय डॉल्फिन के संरक्षण हेतु प्रतिवर्ष 5 अक्टूबर को राष्ट्रीय डॉल्फिन दिवस मनाया जाता है।",
+      "hint": "यह 5 अक्टूबर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "15 अगस्त",
+        "26 जनवरी",
+        "5 अक्टूबर (5th October)",
+        "10 दिसंबर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 224,
+      "type": "single_select",
+      "question": "अत्यधिक प्रदूषण एवं अपशिष्ट के कारण किस पवित्र नदी को 'खुला नाला' भी कहा जाने लगा है?",
+      "explanation": "दिल्ली-एनसीआर क्षेत्र में भारी औद्योगिक कचरे के कारण यमुना नदी को खुला नाला कहा जाने लगा है।",
+      "hint": "यह दिल्ली से गुजरती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "साबरमती (Sabarmati)",
+        "नर्मदा (Narmada)",
+        "गोदावरी (Godavari)",
+        "यमुना नदी (Yamuna River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 225,
+      "type": "single_select",
+      "question": "उत्तर प्रदेश के कतरनियाघाट वन्यजीव अभयारण्य से कौन सी प्रमुख नदी बहती है?",
+      "explanation": "बहराइच के कतरनियाघाट अभयारण्य से घाघरा की सहायक गेरुआ नदी प्रवाहित होती है जहाँ घड़ियाल पाए जाते हैं।",
+      "hint": "यहाँ घड़ियाल मिलते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गेरुआ नदी (Girwa River)",
+        "राप्ती (Rapti)",
+        "गोमती (Gomti)",
+        "गंडक (Gandak)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 226,
+      "type": "single_select",
+      "question": "ओडिशा के सिमलीपाल टाइगर रिजर्व के मध्य से कौन सी प्रमुख नदी निकलती है?",
+      "explanation": "मयूरभंज के सिमलीपाल टाइगर रिजर्व से बुधबलंगा (बूबलंग) नदी निकलती है जो बरेहीपानी प्रपात बनाती है।",
+      "hint": "यह मयूरभंज में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "ब्राह्मणी (Brahmani)",
+        "बुधबलंगा नदी (Budhabalanga River)",
+        "वैतरणी (Vaitarani)",
+        "महानदी (Mahanadi)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 227,
+      "type": "single_select",
+      "question": "भारत के पिट्सबर्ग 'जमशेदपुर' शहर से होकर कौन सी स्वर्ण अयस्क कणों वाली नदी बहती है?",
+      "explanation": "सुवर्णरेखा नदी के बालू में सोने के कण पाए जाने के कारण इसका नाम सुवर्णरेखा पड़ा।",
+      "hint": "इसके बालू में सोना मिलता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "दामोदर (Damodar)",
+        "ब्राह्मणी (Brahmani)",
+        "सुवर्णरेखा नदी (Subarnarekha River)",
+        "महानदी (Mahanadi)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 228,
+      "type": "single_select",
+      "question": "उत्तराखंड के प्रसिद्ध जिम कॉर्बेट राष्ट्रीय उद्यान के मध्य से कौन सी नदी बहती है?",
+      "explanation": "जिम कॉर्बेट राष्ट्रीय उद्यान (भारत का पहला राष्ट्रीय उद्यान) के बीच से रामगंगा नदी बहती है।",
+      "hint": "यह पहला राष्ट्रीय उद्यान है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "यमुना (Yamuna)",
+        "गंगा (Ganga)",
+        "अलकनंदा (Alaknanda)",
+        "रामगंगा नदी (Ramganga River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 229,
+      "type": "single_select",
+      "question": "राजस्थान के केवलादेव घाना राष्ट्रीय उद्यान (भरतपुर) को किन नदियों से जल प्राप्त होता है?",
+      "explanation": "भरतपुर बर्ड सेंचुरी (केवलादेव) को बाणगंगा और अजान बांध (गंभीर नदी) से पानी मिलता है।",
+      "hint": "यह पक्षी अभयारण्य है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बाणगंगा और गंभीर नदी (Banganga & Gambhir)",
+        "लूनी और बनास",
+        "चंबल और माहे",
+        "साबरमती और सुकड़ी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 230,
+      "type": "single_select",
+      "question": "मध्य प्रदेश के कान्हा राष्ट्रीय उद्यान से कौन सी दो प्रमुख नदियाँ बहती हैं?",
+      "explanation": "कान्हा टाइगर रिजर्व से नर्मदा की सहायक नदियाँ बंजर और हालोन प्रवाहित होती हैं।",
+      "hint": "यह मंडला जिले में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा और ताप्ती",
+        "बंजर और हालोन नदियाँ (Banjar & Halon)",
+        "चंबल और बेतवा",
+        "सोन और जोहिला"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 231,
+      "type": "single_select",
+      "question": "मध्य प्रदेश के पन्ना राष्ट्रीय उद्यान के मध्य से कौन सी सुंदर नदी बहती है?",
+      "explanation": "पन्ना राष्ट्रीय उद्यान की जीवन रेखा केन नदी है जो इसके बीच से होकर बहती है।",
+      "hint": "यह केन नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बेतवा (Betwa)",
+        "चंबल (Chambal)",
+        "केन नदी (Ken River)",
+        "सोन (Son)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 232,
+      "type": "single_select",
+      "question": "गंगा नदी की सफाई हेतु केंद्र सरकार द्वारा जून 2014 में कौन सा प्रमुख फ्लैगशिप प्रोग्राम शुरू किया गया?",
+      "explanation": "जून 2014 में गंगा नदी के संरक्षण एवं पुनरुद्धार हेतु नमामि गंगे एकीकृत मिशन शुरू किया गया।",
+      "hint": "यह 2014 में शुरू हुआ।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा एक्शन प्लान",
+        "स्वच्छ गंगा अभियान",
+        "गंगा बचाओ",
+        "नमामि गंगे कार्यक्रम (Namami Gange Programme)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 233,
+      "type": "single_select",
+      "question": "घड़ियालों के प्राकृतिक संरक्षण हेतु प्रसिद्ध 'राष्ट्रीय चंबल अभयारण्य' किन तीन राज्यों में फैला है?",
+      "explanation": "राष्ट्रीय चंबल घड़ियाल अभयारण्य मध्य प्रदेश, राजस्थान और उत्तर प्रदेश के त्रि-जंक्शन पर स्थित है।",
+      "hint": "यह 3 राज्यों में फैला है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "म.प्र., राजस्थान और उ.प्र. (MP, Rajasthan & UP)",
+        "गुजरात, महाराष्ट्र और म.प्र.",
+        "बिहार, झारखंड और उ.प्र.",
+        "पंजाब, हरियाणा और राजस्थान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 234,
+      "type": "single_select",
+      "question": "असम के प्रसिद्ध काजीरंगा राष्ट्रीय उद्यान (एक सींग वाले गैंडे) के उत्तरी सीमा से कौन सी नदी बहती है?",
+      "explanation": "काजीरंगा राष्ट्रीय उद्यान के उत्तर में ब्रह्मपुत्र नदी बहती है जो मानसून में उद्यान को जलमग्न करती है।",
+      "hint": "यह असम की मुख्य नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सुभनसिरी (Subansiri)",
+        "ब्रह्मपुत्र नदी (Brahmaputra River)",
+        "मानस (Manas)",
+        "लोहित (Lohit)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 235,
+      "type": "single_select",
+      "question": "ओडिशा के किस तटीय मैंग्रोव क्षेत्र में ब्राह्मणी व वैतरणी नदियों के मुहाने पर ओलिव रिडले कछुए आते हैं?",
+      "explanation": "भितरकनिका राष्ट्रीय उद्यान में ब्राह्मणी और वैतरणी के मुहाने पर घड़ियाल व ओलिव रिडले कछुए आते हैं।",
+      "hint": "यह ओलिव रिडले हेतु प्रसिद्ध है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सिमलीपाल (Simlipal)",
+        "चिलका (Chilika)",
+        "भितरकनिका (Bhitarkanika)",
+        "संबलपुर (Sambalpur)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 236,
+      "type": "single_select",
+      "question": "गांगेय डॉल्फिन को स्थानीय भाषा में असम और पश्चिम बंगाल में क्या कहा जाता है?",
+      "explanation": "गंगा डॉल्फिन अपनी दृष्टिहीनता और आवाज (सोंस-सोंस) के कारण शुशुक या सोंस कहलाती है।",
+      "hint": "यह 'श' से शुरू होता है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सुंसुक या शुशुक (Shushuk / Xusu)",
+        "गंगा मगर",
+        "जलपरी",
+        "समुद्री गाई"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 237,
+      "type": "single_select",
+      "question": "1985 में गंगा नदी के प्रदूषण को दूर करने हेतु किस संस्था का गठन किया गया था?",
+      "explanation": "प्रधानमंत्री राजीव गांधी की अध्यक्षता में 1985 में केंद्रीय गंगा प्राधिकरण (CGA) बनाया गया था।",
+      "hint": "यह 1985 में बना।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "केंद्रीय गंगा प्राधिकरण (Central Ganga Authority)",
+        "राष्ट्रीय जल आयोग",
+        "गंगा विकास बोर्ड",
+        "नमामि गंगे बोर्ड"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 238,
+      "type": "single_select",
+      "question": "अरुणाचल प्रदेश में बहने वाली लोहित नदी में लाल रंग का मुख्य कारण क्या है?",
+      "explanation": "लाल मिट्टी और लोह ऑक्साइड (Iron Oxide) के कणों के कारण लोहित नदी का पानी लाल दिखता है।",
+      "hint": "यह लोह अयस्क मृदा है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "लोह ऑक्साइड युक्त मृदा अपरदन (Iron Oxide Soil)",
+        "प्रदूषण",
+        "शवाल",
+        "रासायनिक अपशिष्ट"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 239,
+      "type": "single_select",
+      "question": "राजस्थान में बाणगंगा नदी को किस उपनाम से जाना जाता है?",
+      "explanation": "पौराणिक मान्यता के अनुसार अर्जुन के तीर से निकलने के कारण बाणगंगा को 'अर्जुन की गंगा' कहते हैं।",
+      "hint": "यह अर्जुन के बाण से जुड़ी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "विनाशक नदी",
+        "सांगपो",
+        "अर्जुन की गंगा / रुंठित सरिता (Arjun's Ganga)",
+        "जैविक मरुस्थल"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 240,
+      "type": "single_select",
+      "question": "सोन नदी के बालू कणों में क्या पाया जाता है जिसके कारण इसका नाम सोन पड़ा?",
+      "explanation": "सोन नदी के रेत (बालू) में सोने के सूक्ष्म कण पाए जाने के कारण इसे हिरण्यवाह या सोन कहते हैं।",
+      "hint": "यह सोना है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चांदी (Silver)",
+        "हीरा (Diamond)",
+        "तांबा (Copper)",
+        "स्वर्ण कण (Gold Particles)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 241,
+      "type": "single_select",
+      "question": "प्रायद्वीपीय भारत में पश्चिम की ओर बहने वाली नदियाँ डेल्टा का निर्माण क्यों नहीं करती हैं?",
+      "explanation": "पश्चिमी घाट से निकलकर अरब सागर में गिरने वाली नदियों का ढाल तीव्र और मार्ग पथरीला होता है।",
+      "hint": "यह एश्चुअरी बनाती हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "तीव्र ढाल और कठोर चट्टानी मार्ग (Steep slope & rocky bed)",
+        "कम लंबाई के कारण",
+        "जल की कमी के कारण",
+        "प्रदूषण के कारण"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 242,
+      "type": "single_select",
+      "question": "ताप्ती नदी मध्य प्रदेश के किस जिले के मुलताई नामक स्थान से निकलती है?",
+      "explanation": "ताप्ती नदी का उद्गम मध्य प्रदेश के सतपुड़ा श्रेणी में स्थित बैतूल जिले के मुलताई से होता है।",
+      "hint": "यह बैतूल जिला है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "छिंदवाड़ा (Chhindwara)",
+        "बैतूल जिला (Betul District)",
+        "होशंगाबाद (Hoshangabad)",
+        "खंडवा (Khandwa)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 243,
+      "type": "single_select",
+      "question": "नर्मदा और ताप्ती नदियों के बीच कौन सी पर्वत श्रेणी स्थित है?",
+      "explanation": "नर्मदा के दक्षिण और ताप्ती के उत्तर में सतपुड़ा पर्वत श्रेणी ब्लॉक पर्वत के रूप में स्थित है।",
+      "hint": "यह सतपुड़ा श्रेणी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "विंध्याचल (Vindhyachal)",
+        "अरावली (Aravalli)",
+        "सतपुड़ा पर्वत श्रेणी (Satpura Range)",
+        "अजंता (Ajanta)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 244,
+      "type": "single_select",
+      "question": "माही नदी का उद्गम मध्य प्रदेश के धार जिले में किस झील से होता है?",
+      "explanation": "माही नदी मध्य प्रदेश के धार जिले में विंध्याचल श्रेणी की महद झील से निकलती है।",
+      "hint": "यह धार जिले में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "जयसमंद (Jaisamand)",
+        "फुलहर (Fulhar)",
+        "मानसरोवर (Mansarovar)",
+        "महद झील / विंध्य श्रेणी (Mehad Lake / Vindhya)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 245,
+      "type": "single_select",
+      "question": "साबरमती नदी का उद्गम किस पर्वतमाला में स्थित ढेबर (जयसमंद) झील से होता है?",
+      "explanation": "साबरमती नदी राजस्थान के उदयपुर जिले में अरावली श्रेणी की जयसमंद/ढेबर झील से निकलती है।",
+      "hint": "यह अरावली श्रेणी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अरावली पर्वतमाला (Aravalli Range)",
+        "विंध्याचल (Vindhya)",
+        "सतपुड़ा (Satpura)",
+        "पश्चिम घाट (Western Ghats)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 246,
+      "type": "single_select",
+      "question": "1916 में महात्मा गांधी ने साबरमती नदी के तट पर किस प्रसिद्ध आश्रम की स्थापना की थी?",
+      "explanation": "अहमदाबाद में साबरमती नदी के किनारे गांधी जी ने ऐतिहासिक साबरमती आश्रम स्थापित किया।",
+      "hint": "यह अहमदाबाद में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सेवाग्राम (Sevagram)",
+        "साबरमती आश्रम (Sabarmati Ashram)",
+        "वर्धा आश्रम (Wardha Ashram)",
+        "सत्याग्रह आश्रम"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 247,
+      "type": "single_select",
+      "question": "राजस्थान की लूनी नदी का जल किस स्थान के बाद खारा (Saline) हो जाता है?",
+      "explanation": "लूनी नदी बाड़मेर के बालोतरा तक मीठी रहती है, उसके बाद लवणीय धरातल के कारण खारी हो जाती है।",
+      "hint": "यह बालोतरा है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अजमेर (Ajmer)",
+        "जोधपुर (Jodhpur)",
+        "बालोतरा / बाड़मेर (Balotra / Barmer)",
+        "पुष्कर (Pushkar)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 248,
+      "type": "single_select",
+      "question": "तमिलनाडु की वैगई नदी का उद्गम किस पहाड़ी से होता है?",
+      "explanation": "वैगई नदी तमिलनाडु में पश्चिमी घाट की वरुषनाद पहाड़ियों से निकलकर पाक जलडमरूमध्य में गिरती है।",
+      "hint": "यह वरुषनाद पहाड़ी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अगस्त्यमलाई (Agasthyamalai)",
+        "ब्रह्मगिरी (Brahmagiri)",
+        "अनामलाई (Anaimalai)",
+        "वरुषनाद पहाड़ियां (Varushanadu Hills)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 249,
+      "type": "single_select",
+      "question": "तमिलनाडु की ताम्रपर्णी नदी किस प्रसिद्ध पर्वत चोटी से निकलती है?",
+      "explanation": "ताम्रपर्णी नदी तिरुनेलवेली जिले में अगस्त्यमलाई चोटी से निकलकर मन्नार की खाड़ी में गिरती है।",
+      "hint": "यह अगस्त्यमलाई है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अगस्त्यमलाई चोटी (Agasthyamalai Peak)",
+        "डोडाबेटा (Doddabetta)",
+        "अनामुडी (Anamudi)",
+        "कलसुबाई (Kalsubai)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 250,
+      "type": "single_select",
+      "question": "कर्नाटक और केरल की सीमा पर स्थित 'अनामलाई पहाड़ियों' से कौन सी नदी निकलती है?",
+      "explanation": "केरल की सबसे लंबी नदी भरतपूजा (पोन्नानी) तमिलनाडु सीमा पर अनामलाई पहाड़ियों से निकलती है।",
+      "hint": "इसे पोन्नानी भी कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पेरियार (Periyar)",
+        "भरतपूजा / पोन्नानी (Bharathapuzha)",
+        "पाम्बा (Pamba)",
+        "कावेरी (Cauvery)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 251,
+      "type": "single_select",
+      "question": "गोवा राज्य की दूसरी सबसे प्रमुख और लंबी नदी कौन सी है?",
+      "explanation": "जुआरी नदी (Zuari) वास्को डी गामा बंदरगाह के पास बहने वाली गोवा की दूसरी बड़ी नदी है।",
+      "hint": "वास्को बंदरगाह इस पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "मांडवी (Mandovi)",
+        "पेरियार (Periyar)",
+        "जुआरी नदी (Zuari River)",
+        "शरावती (Sharavathi)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 252,
+      "type": "single_select",
+      "question": "कर्नाटक के उत्तर कन्नड़ जिले से निकलकर अरब सागर में गिरने वाली 'काली नदी' का संगम स्थल कहाँ है?",
+      "explanation": "कर्नाटक की काली नदी कारवार शहर के पास अरब सागर में अपना जल विसर्जित करती है।",
+      "hint": "यह कारवार में गिरती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कारवार (Karwar)",
+        "मंगलुरु (Mangaluru)",
+        "कोच्चि (Kochi)",
+        "पंजिम (Panjim)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 253,
+      "type": "single_select",
+      "question": "प्रायद्वीपीय भारत की कौन सी नदियाँ बंगाल की खाड़ी में गिरती हैं?",
+      "explanation": "पूर्व की ओर बहने वाली नदियाँ महानदी, गोदावरी, कृष्णा, कावेरी आदि बंगाल की खाड़ी में गिरती हैं।",
+      "hint": "यह बंगाल की खाड़ी में गिरती हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "महानदी, गोदावरी, कृष्णा, कावेरी (Mahanadi, Godavari, Krishna, Cauvery)",
+        "नर्मदा, ताप्ती, माही, साबरमती",
+        "पेरियार, भरतपूजा, मांडवी, जुआरी",
+        "लूनी, घग्गर, रूपनारायण, अजय"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 254,
+      "type": "single_select",
+      "question": "कर्नाटक में बेलगावी से निकलकर गोवा में प्रवाहित होने वाली मांडवी नदी को कर्नाटक में क्या कहते हैं?",
+      "explanation": "मांडवी नदी को कर्नाटक में महादयी (Mahadayi) कहा जाता है, जिसके जल पर अंतरराज्यीय विवाद है।",
+      "hint": "यह महादयी कहलाती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "महादयी नदी (Mahadayi River)",
+        "शरावती (Sharavathi)",
+        "काली (Kali)",
+        "नेत्रावती (Netravati)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 255,
+      "type": "single_select",
+      "question": "कर्नाटक के मंगलुरु शहर के पास कौन सी दो नदियाँ मिलकर अरब सागर में गिरती हैं?",
+      "explanation": "मंगलुरु तटीय शहर नेत्रावती और गुरुपूर नदियों के संगम मुहाने पर स्थित है।",
+      "hint": "यह मंगलुरु में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नेत्रावती और गुरुपूर (Netravathi & Gurupur)",
+        "मांडवी और जुआरी",
+        "काली और शरावती",
+        "पेरियार और पाम्बा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 256,
+      "type": "single_select",
+      "question": "तमिलनाडु में उत्तर से दक्षिण की ओर नदियों का सही क्रम कौन सा है?",
+      "explanation": "तमिलनाडु में उत्तर से दक्षिण क्रम: पेन्नार -> पालार -> पोन्नैयार -> कावेरी -> वैगई -> ताम्रपर्णी।",
+      "hint": "पेन्नार सबसे उत्तर में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पालार, पेन्नार, कावेरी, वैगई",
+        "पेन्नार, पालार, कावेरी, वैगई (Pennar, Palar, Cauvery, Vaigai)",
+        "कावेरी, वैगई, पेन्नार, पालार",
+        "वैगई, कावेरी, पालार, पेन्नार"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 257,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश में चित्तूर जिले से निकलकर तमिलनाडु में बहने वाली नदी कौन सी है?",
+      "explanation": "पालार नदी कर्नाटक/आंध्र के चित्तूर से निकलकर तमिलनाडु में बंगाल की खाड़ी में गिरती है।",
+      "hint": "यह पालार नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पालार नदी (Palar River)",
+        "पेरियार (Periyar)",
+        "वैगई (Vaigai)",
+        "ताम्रपर्णी (Tamraparni)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 258,
+      "type": "single_select",
+      "question": "केरल की 'पाम्बा नदी' को धार्मिक महत्व के कारण क्या कहा जाता है?",
+      "explanation": "सबरीमाला मंदिर इसी के तट पर होने से पाम्बा नदी को 'केरल की गंगा' या 'दक्षिण भागीरथी' कहते हैं।",
+      "hint": "सबरीमाला मंदिर इसके तट पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "दक्षिण की गंगा",
+        "केरल की गंगा / दक्षिण भागीरथी (Ganga of Kerala)",
+        "बिहार का शोक",
+        "जैविक मरुस्थल"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 259,
+      "type": "single_select",
+      "question": "नर्मदा नदी के उत्तर में कौन सी पर्वत श्रेणी स्थित है?",
+      "explanation": "नर्मदा नदी उत्तर में विंध्याचल श्रेणी और दक्षिण में सतपुड़ा श्रेणी के मध्य बहती है।",
+      "hint": "यह विंध्याचल श्रेणी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सतपुड़ा (Satpura)",
+        "अजंता (Ajanta)",
+        "विंध्याचल पर्वत श्रेणी (Vindhyachal Range)",
+        "अरावली (Aravalli)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 260,
+      "type": "single_select",
+      "question": "नर्मदा नदी गुजरात में किस स्थान के पास खंभात की खाड़ी में गिरती है?",
+      "explanation": "नर्मदा नदी गुजरात के भरूच (भड़ूच) शहर के पास 27 कि.मी. चौड़ी एश्चुअरी बनाकर खंभात की खाड़ी में गिरती है।",
+      "hint": "यह भरूच शहर के पास है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सूरत (Surat)",
+        "अहमदाबाद (Ahmedabad)",
+        "भावनगर (Bhavnagar)",
+        "भड़ूच / भरूच (Bharuch)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 261,
+      "type": "single_select",
+      "question": "अरुणाचल प्रदेश में तवांग क्षेत्र से निकलने वाली कामेंग नदी किसकी सहायक नदी है?",
+      "explanation": "कामेंग नदी (काझिरंगा के पास जिया भरेली) अरुणाचल से निकलकर ब्रह्मपुत्र में मिलती है।",
+      "hint": "यह ब्रह्मपुत्र की सहायक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "ब्रह्मपुत्र नदी (Brahmaputra River)",
+        "गंगा (Ganges)",
+        "सिंधु (Indus)",
+        "मेघना (Meghna)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 262,
+      "type": "single_select",
+      "question": "नागालैंड की लाइसैंग चोटी से निकलने वाली 'धनसिरी नदी' किसकी सहायक नदी है?",
+      "explanation": "धनसिरी नदी नागालैंड और असम में बहकर ब्रह्मपुत्र नदी के दक्षिण (दाएं) तट पर मिलती है।",
+      "hint": "यह नागालैंड से आती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "ब्रह्मपुत्र नदी (Brahmaputra River)",
+        "मेघना (Meghna)",
+        "हुगली (Hooghly)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 263,
+      "type": "single_select",
+      "question": "अरुणाचल प्रदेश की मिशमी पहाड़ियों से निकलने वाली 'दिबांग नदी' किसमें मिलती है?",
+      "explanation": "दिबांग और लोहित नदियाँ सादिया के पास दिहांग में मिलकर ब्रह्मपुत्र का रूप लेती हैं।",
+      "hint": "यह सादिया में मिलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सुभनसिरी (Subansiri)",
+        "मानस (Manas)",
+        "ब्रह्मपुत्र नदी (Brahmaputra River)",
+        "तीस्ता (Teesta)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 264,
+      "type": "single_select",
+      "question": "मणिपुर के सेनापति जिले से निकलने वाली 'बराक नदी' बांग्लादेश में क्या कहलाती है?",
+      "explanation": "बराक नदी बांग्लादेश में प्रवेश कर सुरमा और कुशियरा दो धाराओं में बंट जाती है।",
+      "hint": "यह सुरमा और कुशियरा है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पद्मा (Padma)",
+        "जमुना (Jamuna)",
+        "मेघना (Meghna)",
+        "सुरमा और कुशियरा (Surma & Kushiyara)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 265,
+      "type": "single_select",
+      "question": "भारत और बांग्लादेश के मध्य 'टिपाईमुख बांध' विवाद किस नदी पर प्रस्तावित बांध पर है?",
+      "explanation": "मणिपुर में बराक और तुईवई नदियों के संगम पर प्रस्तावित टिपाईमुख बांध पर विवाद है।",
+      "hint": "यह मणिपुर में बराक नदी पर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बराक नदी (Barak River)",
+        "तीस्ता (Teesta)",
+        "गंगा (Ganga)",
+        "ब्रह्मपुत्र (Brahmaputra)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 266,
+      "type": "single_select",
+      "question": "भारत, म्यांमार और बांग्लादेश को जोड़ने वाली 'कालादान मल्टीमॉडल परियोजना' किस नदी पर है?",
+      "explanation": "मिजोरम की कालादान नदी म्यांमार के सितवे (Sittwe) बंदरगाह तक नौवहन मार्ग प्रदान करती है।",
+      "hint": "यह म्यांमार में सितवे तक जाती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "बराक (Barak)",
+        "कालादान नदी (Kaladan River)",
+        "इम्फाल (Imphal)",
+        "सुभनसिरी (Subansiri)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 267,
+      "type": "single_select",
+      "question": "सिक्किम की चोलमू (त्सो ल्हामो) झील और जेमू ग्लेशियर से किस नदी का उद्गम होता है?",
+      "explanation": "सिक्किम की उच्चतम झील त्सो ल्हामो (5330 मी) से तीस्ता नदी का उद्गम होता है।",
+      "hint": "यह सिक्किम की मुख्य नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "मानस (Manas)",
+        "लोहित (Lohit)",
+        "तीस्ता नदी (Teesta River)",
+        "सुभनसिरी (Subansiri)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 268,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश में बारालाचा ला दर्रे के दोनों ओर से निकलने वाली चंद्रा और भागा नदियाँ क्या बनाती हैं?",
+      "explanation": "लाहौल में चंद्रा और भागा नदियाँ तांडी नामक स्थान पर मिलकर चंद्रभागा (चिनाब) बनाती हैं।",
+      "hint": "इसे चंद्रभागा भी कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "झेलम (Jhelum)",
+        "रावी (Ravi)",
+        "व्यास (Beas)",
+        "चिनाब नदी (Chenab River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 269,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश के कुल्लू में रोहतांग दर्रे के पास से कौन सी नदी निकलती है?",
+      "explanation": "रावी नदी रोहतांग दर्रे के पास कांगड़ा घाटी से निकलकर चम्बा से बहती है।",
+      "hint": "यह रोहतांग के पास से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "रावी नदी (Ravi River)",
+        "चिनाब (Chenab)",
+        "सतलज (Satluj)",
+        "सिंधु (Indus)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 270,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश में रोहतांग दर्रे के दक्षिण में स्थित 'व्यास कुंड' से किस नदी का उद्गम होता है?",
+      "explanation": "व्यास नदी का उद्गम रोहतांग दर्रे के समीप स्थित व्यास कुंड (Beas Kund) से होता है।",
+      "hint": "कुंड के नाम पर नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "रावी (Ravi)",
+        "व्यास नदी (Beas River)",
+        "सतलज (Satluj)",
+        "चिनाब (Chenab)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 271,
+      "type": "single_select",
+      "question": "तिब्बत में मानसरोवर झील के पास स्थित 'राक्षसताल' (Rakshastal) से कौन सी नदी निकलती है?",
+      "explanation": "सतलज नदी का उद्गम तिब्बत में 4555 मीटर की ऊंचाई पर स्थित राक्षसताल से होता है।",
+      "hint": "यह शिपकी ला दर्रे से भारत आती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सिंधु (Indus)",
+        "ब्रह्मपुत्र (Brahmaputra)",
+        "सतलज नदी (Satluj River)",
+        "झेलम (Jhelum)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 272,
+      "type": "single_select",
+      "question": "सिक्किम और पश्चिम बंगाल की सीमा पर तीस्ता की सबसे बड़ी सहायक नदी कौन सी है?",
+      "explanation": "रंगीत नदी तीस्ता की मुख्य सहायक नदी है जो सिक्किम में वाटर राफ्टिंग हेतु प्रसिद्ध है।",
+      "hint": "यह सिक्किम में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "रंगीत नदी (Rangit River)",
+        "लोहित (Lohit)",
+        "मानस (Manas)",
+        "अमोचू (Amo Chu)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 273,
+      "type": "single_select",
+      "question": "पश्चिम बंगाल के दार्जिलिंग पहाड़ियों से निकलकर बिहार/बंगाल सीमा पर बहने वाली नदी कौन सी है?",
+      "explanation": "महानंदा नदी दार्जिलिंग की महालधीराम पहाड़ियों से निकलकर गंगा के बाएं तट पर अंतिम सहायक नदी है।",
+      "hint": "यह गंगा की अंतिम बाएं तट सहायक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "महानंदा नदी (Mahananda River)",
+        "कोसी (Kosi)",
+        "गंडक (Gandak)",
+        "दामोदर (Damodar)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 274,
+      "type": "single_select",
+      "question": "नेपाल से निकलकर बिहार में गंगा में मिलने वाली 'सप्तकोशी' की मुख्य धारा क्या कहलाती है?",
+      "explanation": "नेपाल के गोसाईंथान से निकलने वाली अरुण नदी सप्तकोशी की मुख्य पूर्ववर्ती धारा है।",
+      "hint": "यह नेपाल से आती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंडक (Gandak)",
+        "अरुण नदी (Arun River)",
+        "कमला (Kamla)",
+        "बागमती (Bagmati)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 275,
+      "type": "single_select",
+      "question": "झारखंड के देवघर जिले से निकलकर पश्चिम बंगाल में बहने वाली नदी कौन सी है?",
+      "explanation": "अजय नदी बिहार/झारखंड के मुंगेर/देवघर से निकलकर पश्चिम बंगाल के काटवा में भागीरथी में मिलती है।",
+      "hint": "यह देवघर से निकलती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "दामोदर (Damodar)",
+        "सुवर्णरेखा (Subarnarekha)",
+        "अजय नदी (Ajay River)",
+        "रूपनारायण (Rupnarayan)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 276,
+      "type": "single_select",
+      "question": "त्रिपुरा की प्रसिद्ध गोमती नदी किस देश में जाकर मेघना नदी में मिल जाती है?",
+      "explanation": "त्रिपुरा की गोमती नदी बांग्लादेश में प्रवेश कर मेघना नदी बेसिन में विलीन होती है।",
+      "hint": "यह हमारा पूर्वी पड़ोसी देश है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नेपाल (Nepal)",
+        "म्यांमार (Myanmar)",
+        "चीन (China)",
+        "बांग्लादेश (Bangladesh)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 277,
+      "type": "single_select",
+      "question": "झारखंड के चतरा जिले से निकलकर बिहार के फतुहा में गंगा में मिलने वाली नदी कौन सी है?",
+      "explanation": "पुनपुन नदी छोटानागपुर पठार से निकलकर बिहार के फतुहा में गंगा में मिलती है।",
+      "hint": "यह पवित्र मानी जाती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पुनपुन नदी (Punpun River)",
+        "सोन (Son)",
+        "कोसी (Kosi)",
+        "दामोदर (Damodar)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 278,
+      "type": "single_select",
+      "question": "मिजोरम की सबसे प्रमुख उत्तर वाहिनी नदी कौन सी है जो बैराबी के पास बहती है?",
+      "explanation": "त्लवांग (धलेश्वरी) नदी मिजोरम की सबसे लंबी नदी है जो उत्तर की ओर बहकर बराक में मिलती है।",
+      "hint": "यह मिजोरम की सबसे लंबी नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कलदान (Kaladan)",
+        "धलेश्वरी / त्लवांग नदी (Dhaleswari / Tlawng)",
+        "इम्फाल (Imphal)",
+        "बराक (Barak)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 279,
+      "type": "single_select",
+      "question": "जम्मू-कश्मीर में सिंधु नदी की दाएं तट की प्रमुख सहायक नदी कौन सी है?",
+      "explanation": "श्योक नदी (मृत्यु की नदी) काराकोरम श्रेणी से निकलकर लेह के उत्तर में सिंधु के दाएं तट पर मिलती है।",
+      "hint": "इसे 'मृत्यु की नदी' कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "जांस्कर (Zanskar)",
+        "पंचनद (Panjnad)",
+        "श्योक नदी (Shyok River)",
+        "झेलम (Jhelum)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 280,
+      "type": "single_select",
+      "question": "उत्तराखंड के पिथौरागढ़ जिले में स्थित 'कुटी यांग्टी' किस नदी की प्रारंभिक शाखा है?",
+      "explanation": "कुटी यांग्टी और गूंजी नदियाँ मिलकर पिथौरागढ़ में काली (शारदा) नदी का निर्माण करती हैं।",
+      "hint": "यह पिथौरागढ़ में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "काली / महाकाली नदी (Kali / Mahakali)",
+        "यमुना (Yamuna)",
+        "अलकनंदा (Alaknanda)",
+        "भागीरथी (Bhagirathi)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 281,
+      "type": "single_select",
+      "question": "विश्व का सबसे बड़ा नदी द्वीप 'माजुली' किस नदी में स्थित है?",
+      "explanation": "असम के जोरहाट/माजुली में ब्रह्मपुत्र नदी के मध्य स्थित माजुली विश्व का सबसे विशाल नदी द्वीप है।",
+      "hint": "यह असम में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "माजुली द्वीप - ब्रह्मपुत्र नदी (Majuli Island - Brahmaputra)",
+        "गंगा (Ganges)",
+        "सिंधु (Indus)",
+        "अमेजन (Amazon)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 282,
+      "type": "single_select",
+      "question": "माजुली को किस वर्ष भारत का पहला 'नदी द्वीप जिला' (River Island District) घोषित किया गया?",
+      "explanation": "सितंबर 2016 में असम सरकार ने माजुली को भारत का प्रथम नदी द्वीप जिला घोषित किया।",
+      "hint": "यह 2016 में बना।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "2010",
+        "2016",
+        "2020",
+        "2005"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 283,
+      "type": "single_select",
+      "question": "विश्व का सबसे छोटा बसा हुआ नदी द्वीप 'उमानंदा' असम में किस नदी में स्थित है?",
+      "explanation": "गुवाहाटी के पास ब्रह्मपुत्र नदी के मध्य स्थित उमानंदा (पीकॉक आइलैंड) सबसे छोटा नदी द्वीप है।",
+      "hint": "इसे पीकॉक आइलैंड कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "हुगली (Hooghly)",
+        "गंगा (Ganga)",
+        "उमानंदा - ब्रह्मपुत्र नदी (Umananda - Brahmaputra)",
+        "कावेरी (Cauvery)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 284,
+      "type": "single_select",
+      "question": "उमानंदा नदी द्वीप पर 17वीं सदी का कौन सा प्रसिद्ध ऐतिहासिक मंदिर बना हुआ है?",
+      "explanation": "उमानंदा द्वीप पर अहोम राजा गदाधर सिंह द्वारा निर्मित भगवान शिव का उमानंदा मंदिर स्थित है।",
+      "hint": "यह भगवान शिव का मंदिर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कामाख्या मंदिर (Kamakhya)",
+        "नवग्रह मंदिर (Navagraha)",
+        "अग्निगढ़ (Agnigarh)",
+        "उमानंदा देवालॉय शिव मंदिर (Umananda Temple)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 285,
+      "type": "single_select",
+      "question": "तमिलनाडु में कावेरी और कोलिडम (कोलेरून) नदियों से घिरा प्रसिद्ध मंदिर द्वीप कौन सा है?",
+      "explanation": "कावेरी और उसकी शाखा कोलेरून के बीच श्रीरंगम द्वीप पर प्रसिद्ध रंगनाथस्वामी मंदिर स्थित है।",
+      "hint": "यहाँ रंगनाथस्वामी मंदिर है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "श्रीरंगम द्वीप (Srirangam Island)",
+        "शिवसमुद्रम (Shivanasamudra)",
+        "भवानी (Bhavani)",
+        "माजुली (Majuli)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 286,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश के विजयवाड़ा में कृष्णा नदी के मध्य स्थित सुंदर पर्यटन द्वीप कौन सा है?",
+      "explanation": "विजयवाड़ा में कृष्णा नदी के शांत जल के मध्य 133 एकड़ में फैला भवानी द्वीप स्थित है।",
+      "hint": "यह विजयवाड़ा में है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "श्रीरंगम (Srirangam)",
+        "भवानी द्वीप (Bhavani Island)",
+        "व्हीलर द्वीप (Wheeler)",
+        "उमानंदा (Umananda)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 287,
+      "type": "single_select",
+      "question": "ओडिशा में महानदी के मुहाने के पास स्थित 'अब्दुल कलाम द्वीप' (व्हीलर आइलैंड) किस हेतु प्रसिद्ध है?",
+      "explanation": "धमरा/महानदी मुहाने पर स्थित कलाम द्वीप भारत का प्रमुख सामरिक मिसाइल परीक्षण प्रक्षेपण स्थल है।",
+      "hint": "यहाँ से अग्नि/पृथ्वी मिसाइल टेस्ट होती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "मिसाइल परीक्षण केंद्र (Missile Testing Launchpad)",
+        "चाय बागान",
+        "नौका दौड़",
+        "टाइगर रिजर्व"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 288,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश की पुलिकट झील को बंगाल की खाड़ी से कौन सा श्रीहरिकोटा द्वीप अलग करता है?",
+      "explanation": "पुलिकट झील के मुहाने पर श्रीहरिकोटा द्वीप स्थित है जहाँ ISRO का इसरो अंतरिक्ष केंद्र है।",
+      "hint": "यहाँ ISRO का रॉकेट लॉन्च पैड है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "व्हीलर द्वीप",
+        "अब्दुल कलाम द्वीप",
+        "माजुली",
+        "श्रीहरिकोटा सतीश धवन अंतरिक्ष केंद्र (Sriharikota Space Centre)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 289,
+      "type": "single_select",
+      "question": "राजस्थान की कौन सी नदियाँ अंतःस्थलीय प्रवाह (Inland Drainage) की नदियाँ हैं?",
+      "explanation": "राजस्थान के मरुस्थल में विलीन होने वाली लूनी, घग्गर, कांतली, बाणगंगा और रूपनारायण अंतःप्रवाही हैं।",
+      "hint": "यह मरुस्थल में गायब होती हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "लूनी, घग्गर, कांतली, रूपांघर (Luni, Ghaggar, Kantli, Rupangar)",
+        "गंगा, यमुना, घाघरा",
+        "नर्मदा, ताप्ती, माही",
+        "गोदावरी, कृष्णा, कावेरी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 290,
+      "type": "single_select",
+      "question": "घग्गर नदी मानसून में राजस्थान से आगे बहकर पाकिस्तान के मरुस्थल में किस नाम से जानी जाती है?",
+      "explanation": "अत्यधिक वर्षा में घग्गर का पानी पाकिस्तान के फोर्ट अब्बास तक पहुँचता है जहाँ इसे हाकरा कहते हैं।",
+      "hint": "पाकिस्तान में इसे हाकरा कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "सिंधु (Indus)",
+        "हाकरा नदी (Hakra River)",
+        "नीलम (Neelum)",
+        "सुरमा (Surma)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 291,
+      "type": "single_select",
+      "question": "राजस्थान की सबसे बड़ी खारे पानी की 'सांभर झील' में जल गिराने वाली नदियाँ कौन सी हैं?",
+      "explanation": "जयपुर/नागौर की सांभर झील में मंथा, रूपनगढ़, खारी और खंडेल नदियाँ अपना लवणयुक्त जल गिराती हैं।",
+      "hint": "यह 4 अंतःप्रवाही नदियाँ हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "नर्मदा और ताप्ती",
+        "गंगा और यमुना",
+        "मंथा, रूपनगढ़, खारी और खंडेल (Mantha, Rupangarh, Khari & Khandel)",
+        "लूनी और सुकड़ी"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 292,
+      "type": "single_select",
+      "question": "मणिपुर की प्रसिद्ध तैरती द्वीपों (फुमडी) वाली 'लोकतक झील' को किस नदी से पानी मिलता है?",
+      "explanation": "मणिपुर की लोकतक झील (केयबुल लामजाओ नेशनल पार्क) में मणिपुर नदी अपना जल गिराती है।",
+      "hint": "यह मणिपुर नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "इम्फाल (Imphal)",
+        "बराक (Barak)",
+        "सुभनसिरी (Subansiri)",
+        "मणिपुर नदी (Manipur River)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 293,
+      "type": "single_select",
+      "question": "ओडिशा की प्रसिद्ध चिलका झील में महानदी की कौन सी दो वितरिका नदियाँ जल गिराती हैं?",
+      "explanation": "भारत की सबसे बड़ी तटीय लैगून चिलका झील में महानदी की वितरिकाएँ दया और भार्गवी गिरती हैं।",
+      "hint": "यह दया और भार्गवी नदियाँ हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "दया और भार्गवी नदी (Daya & Bhargavi Rivers)",
+        "ईब और मांड",
+        "कोयल और शंख",
+        "बुधबलंगा और सुवर्णरेखा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 294,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश और तमिलनाडु की सीमा पर स्थित 'पुलिकट झील' में कौन सी नदियाँ गिरती हैं?",
+      "explanation": "पुलिकट लैगून झील में उत्तर से कलांगी और दक्षिण से अरणी नदियाँ अपना जल विसर्जित करती हैं।",
+      "hint": "यह अरणी और कलांगी हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "अरणी और कलांगी नदियाँ (Arani & Kalangi)",
+        "कावेरी और वैगई",
+        "पेरियार और पाम्बा",
+        "दया और भार्गवी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 295,
+      "type": "single_select",
+      "question": "आंध्र प्रदेश में कृष्णा और गोदावरी नदियों के डेल्टा के मध्य कौन सी ताजे पानी की झील स्थित है?",
+      "explanation": "कृष्णा और गोदावरी डेल्टा के बीच स्थित कोलेरू झील मीठे पानी की प्रसिद्ध आद्रभूमि है।",
+      "hint": "यह दोनों डेल्टाओं के बीच है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "चिलका (Chilika)",
+        "पुलिकट (Pulicat)",
+        "कोलेरू झील (Kolleru Lake)",
+        "वेम्बनाड (Vembanad)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 296,
+      "type": "single_select",
+      "question": "केरल की सबसे बड़ी तटीय लैगून 'वेम्बनाड झील' में कौन सी नदियाँ अपना जल विसर्जित करती हैं?",
+      "explanation": "नेहरू ट्रॉफी बोट रेस वाली वेम्बनाड झील में पेरियार, पाम्बा, मनीमाला और मीनाचिल नदियाँ गिरती हैं।",
+      "hint": "यहाँ बोट रेस होती है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "पेरियार, पाम्बा, मनीमाला, मीनाचिल (Periyar, Pamba, Manimala, Meenachil)",
+        "मांडवी और जुआरी",
+        "कावेरी और वैगई",
+        "गंगा और यमुना"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 297,
+      "type": "single_select",
+      "question": "केरल की प्रसिद्ध मीठे पानी की 'सास्थमकोट्टा झील' को किस नदी से जल प्राप्त होता है?",
+      "explanation": "केरल के कोल्लम जिले की सास्थमकोट्टा झील को कल्लड़ा नदी से स्वच्छ जल प्राप्त होता है।",
+      "hint": "यह कल्लड़ा नदी है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कल्लड़ा नदी (Kallada River)",
+        "पेरियार (Periyar)",
+        "पाम्बा (Pamba)",
+        "भरतपूजा (Bharathapuzha)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 298,
+      "type": "single_select",
+      "question": "कृष्णा-गोदावरी बेसिन का 'KG-D6 ब्लॉक' समुद्र में किस बहुमूल्य प्राकृतिक संसाधन हेतु प्रसिद्ध है?",
+      "explanation": "कृष्णा-गोदावरी अपतटीय बेसिन में रिलायंस का KG-D6 ब्लॉक विशाल प्राकृतिक गैस भण्डार हेतु विख्यात है।",
+      "hint": "यह प्राकृतिक गैस का ब्लॉक है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "कोयला (Coal)",
+        "प्राकृतिक गैस एवं खनिज तेल (Natural Gas & Petroleum)",
+        "बॉक्साइट (Bauxite)",
+        "लोह अयस्क (Iron Ore)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 299,
+      "type": "single_select",
+      "question": "भारत की सर्वाधिक प्रदूषित नदियों की सूची में सीपीसीबी (CPCB) द्वारा प्रथम स्थान पर कौन सी नदी है?",
+      "explanation": "केंद्रीय प्रदूषण नियंत्रण बोर्ड के अनुसार गुजरात की साबरमती व अमलाखाड़ी अत्यधिक प्रदूषित नदियां हैं।",
+      "hint": "यह औद्योगिक रासायनिक अपशिष्ट से प्रदूषित है।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "गंगा (Ganges)",
+        "यमुना (Yamuna)",
+        "साबरमती / अमलाखाड़ी (Sabarmati / Amlakhadi)",
+        "दामोदर (Damodar)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 300,
+      "type": "single_select",
+      "question": "गंगा नदी को स्वच्छ बनाने हेतु 'राष्ट्रीय गंगा नदी बेसिन प्राधिकरण' (NGRBA) का गठन कब हुआ था?",
+      "explanation": "फरवरी 2009 में पर्यावरण संरक्षण अधिनियम 1986 के तहत NGRBA की स्थापना की गई थी।",
+      "hint": "यह 2009 में बना।",
+      "difficulty": "Easy",
+      "topic": "भारत की नदियाँ",
+      "reference": "",
+      "options": [
+        "2000",
+        "2005",
+        "2015",
+        "2009 (2009)"
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-16T08:52:07Z"
+}
