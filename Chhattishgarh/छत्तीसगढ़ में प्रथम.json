@@ -1,0 +1,882 @@
+{
+  "id": "quiz_cg1st2026_x9k2p",
+  "title": "छत्तीसगढ़ में प्रथम प्रश्नोत्तरी",
+  "subject": "सामान्य ज्ञान (General Knowledge)",
+  "topic": "छत्तीसगढ़ में प्रथम",
+  "difficulty": "easy",
+  "language": "hindi",
+  "config": {
+    "subject": "सामान्य ज्ञान (General Knowledge)",
+    "customSubject": "",
+    "topic": "छत्तीसगढ़ में प्रथम",
+    "subtopic": "",
+    "language": "hindi",
+    "questionCount": 50,
+    "difficulty": "easy",
+    "format": "single_select",
+    "timerMinutes": 17,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ राज्य के प्रथम राज्यपाल (Governor) कौन थे?",
+      "explanation": "1 नवंबर 2000 को छत्तीसगढ़ के गठन के समय दिनेश नंदन सहाय राज्य के प्रथम राज्यपाल बने। उन्होंने राज्य के संवैधानिक प्रमुख के रूप में कार्य किया।",
+      "hint": "इनका नाम 'दिनेश' से शुरू होता है और वे पूर्व आईपीएस (IPS) अधिकारी थे।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "दिनेश नंदन सहाय (Dinesh Nandan Sahay)",
+        "कृष्ण मोहन सेठ (Krishna Mohan Seth)",
+        "शेखर दत्त (Shekhar Dutt)",
+        "बलराम दास टंडन (Balram Das Tandon)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम मुख्यमंत्री (Chief Minister) कौन थे?",
+      "explanation": "नवगठित छत्तीसगढ़ राज्य के प्रथम मुख्यमंत्री अजीत जोगी थे। उन्होंने 1 नवंबर 2000 को पदभार संभाला था।",
+      "hint": "वे राज्य गठन के बाद पहली सरकार के मुखिया बने थे।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "डॉ. रमन सिंह (Dr. Raman Singh)",
+        "अजीत जोगी (Ajit Jogi)",
+        "भूपेश बघेल (Bhupesh Baghel)",
+        "मोतीला वोरा (Motilal Vora)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम निर्वाचित मुख्यमंत्री (Elected Chief Minister) कौन बने?",
+      "explanation": "वर्ष 2003 के पहले विधानसभा चुनाव के बाद डॉ. रमन सिंह छत्तीसगढ़ के प्रथम निर्वाचित मुख्यमंत्री बने। उन्होंने लगातार तीन कार्यकाल तक राज्य का नेतृत्व किया।",
+      "hint": "पेशे से चिकित्सक रहे यह नेता 2003 में चुनकर मुख्यमंत्री बने।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "अजीत जोगी (Ajit Jogi)",
+        "रविशंकर शुक्ल (Ravishankar Shukla)",
+        "डॉ. रमन सिंह (Dr. Raman Singh)",
+        "विद्याचरण शुक्ल (Vidya Charan Shukla)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ विधानसभा (Vidhan Sabha) के प्रथम अध्यक्ष (Speaker) कौन थे?",
+      "explanation": "राजेंद्र प्रसाद शुक्ल छत्तीसगढ़ विधानसभा के प्रथम अध्यक्ष चुने गए थे। उन्होंने राज्य की विधायिका की प्रारंभिक कार्यवाही का मार्गदर्शन किया।",
+      "hint": "उनके नाम के अंत में 'शुक्ल' आता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "धरमलाल कौशिक (Dharamlal Kaushik)",
+        "गौरीशंकर अग्रवाल (Gaurishankar Agrawal)",
+        "चरणदास महंत (Charan Das Mahant)",
+        "राजेंद्र प्रसाद शुक्ल (Rajendra Prasad Shukla)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की प्रथम महिला राज्यपाल (प्रभार के रूप में) कौन थीं?",
+      "explanation": "आनंदीबेन पटेल ने छत्तीसगढ़ की प्रथम महिला राज्यपाल के रूप में अतिरिक्त प्रभार (Additional Charge) संभाला था। वे गुजरात की पूर्व मुख्यमंत्री भी रह चुकी हैं।",
+      "hint": "वे मध्य प्रदेश की राज्यपाल भी रह चुकी हैं।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "आनंदीबेन पटेल (Anandiben Patel)",
+        "अनुसुइया उइके (Anusuiya Uikey)",
+        "सरोजिनी नायडू (Sarojini Naidu)",
+        "प्रतिभा पाटिल (Pratibha Patil)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ उच्च न्यायालय (High Court) के प्रथम मुख्य न्यायाधीश (Chief Justice) कौन थे?",
+      "explanation": "बिलासपुर स्थित छत्तीसगढ़ उच्च न्यायालय के प्रथम मुख्य न्यायाधीश न्यायमूर्ति डब्ल्यू. ए. शिशक थे। राज्य गठन के साथ ही उच्च न्यायालय की स्थापना हुई थी।",
+      "hint": "उनका उपनाम 'शिशक' है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "न्यायमूर्ति आर. एस. गर्ग (Justice R. S. Garg)",
+        "न्यायमूर्ति डब्ल्यू. ए. शिशक (Justice W. A. Shishak)",
+        "न्यायमूर्ति दीपक गुप्ता (Justice Deepak Gupta)",
+        "न्यायमूर्ति ए. के. पटनायक (Justice A. K. Patnaik)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम मुख्य सचिव (Chief Secretary) कौन थे?",
+      "explanation": "अरुण कुमार छत्तीसगढ़ राज्य के प्रथम मुख्य सचिव नियुक्त किए गए थे। मुख्य सचिव राज्य प्रशासन के सर्वोच्च प्रशासनिक अधिकारी होते हैं।",
+      "hint": "उनका नाम अत्यंत सरल और छोटा है—अरुण।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "सुनील कुमार (Sunil Kumar)",
+        "विवेक ढांड (Vivek Dhand)",
+        "अरुण कुमार (Arun Kumar)",
+        "आर. पी. मंडल (R. P. Mandal)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम पुलिस महानिदेशक (DGP) कौन थे?",
+      "explanation": "मोहन शुक्ल छत्तीसगढ़ राज्य के प्रथम पुलिस महानिदेशक बने थे। वे राज्य लोक सेवा आयोग (CGPSC) के प्रथम अध्यक्ष भी रहे।",
+      "hint": "उनका उपनाम 'शुक्ल' है और वे पहले डीजीपी थे।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "विश्व रंजन (Vishwa Ranjan)",
+        "डी. एम. अवस्थी (D. M. Awasthi)",
+        "अशोक जुनेजा (Ashok Juneja)",
+        "मोहन शुक्ल (Mohan Shukla)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "1857 के स्वतंत्रता संग्राम में छत्तीसगढ़ के प्रथम शहीद (Martyr) कौन थे?",
+      "explanation": "सोनाखान के जमींदार वीर नारायण सिंह 1857 के संग्राम में छत्तीसगढ़ के प्रथम शहीद माने जाते हैं। उन्होंने जनता को अन्न उपलब्ध कराने के लिए संघर्ष किया था।",
+      "hint": "वे सोनाखान क्षेत्र से संबंधित थे और उनके नाम के आगे 'वीर' लगता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "वीर नारायण सिंह (Veer Narayan Singh)",
+        "गुंडाधुर (Gundadhur)",
+        "सुरेंद्र साय (Surendra Sai)",
+        "हनुमान सिंह (Hanuman Singh)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का प्रथम जनजातीय विद्रोह (Tribal Rebellion) कौन-सा माना जाता है?",
+      "explanation": "हल्बा विद्रोह (1774–1776) को छत्तीसगढ़ का प्रथम जनजातीय विद्रोह माना जाता है। यह बस्तर क्षेत्र में हुआ था।",
+      "hint": "इस विद्रोह का नाम 'ह' अक्षर से शुरू होता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "मुंडा विद्रोह (Munda Rebellion)",
+        "हल्बा विद्रोह (Halba Rebellion)",
+        "कोल विद्रोह (Kol Rebellion)",
+        "तारापुर विद्रोह (Tarapur Rebellion)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "पद्मश्री (Padma Shri) से सम्मानित छत्तीसगढ़ के प्रथम व्यक्ति कौन थे?",
+      "explanation": "साहित्यकार मुकुटधर पांडेय वर्ष 1976 में पद्मश्री पाने वाले छत्तीसगढ़ के प्रथम व्यक्ति थे। उन्हें छायावाद के प्रमुख रचनाकारों में गिना जाता है।",
+      "hint": "वे एक प्रसिद्ध कवि और साहित्यकार थे, जिनका उपनाम 'पांडेय' है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "हबीब तनवीर (Habib Tanvir)",
+        "तीजनबाई (Teejan Bai)",
+        "मुकुटधर पांडेय (Mukutdhar Pandey)",
+        "पंडित सुंदरलाल शर्मा (Pandit Sundarlal Sharma)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "पद्मश्री प्राप्त करने वाली छत्तीसगढ़ की प्रथम महिला कौन थीं?",
+      "explanation": "पंडवानी गायिका तीजनबाई वर्ष 1987 में पद्मश्री से सम्मानित होने वाली छत्तीसगढ़ की प्रथम महिला बनीं। उन्होंने पंडवानी को विश्व स्तर पर पहचान दिलाई।",
+      "hint": "वे पंडवानी लोकगायन की प्रसिद्ध कलाकार हैं।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "सुलोचना (Sulochana)",
+        "ममता चंद्राकर (Mamta Chandrakar)",
+        "फूलबासन बाई (Phoolbasan Bai)",
+        "तीजनबाई (Teejan Bai)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की प्रथम महिला सांसद (Member of Parliament) कौन थीं?",
+      "explanation": "मिनीमाता छत्तीसगढ़ की प्रथम महिला सांसद चुनी गई थीं। वे रायपुर लोकसभा क्षेत्र से सांसद बनीं।",
+      "hint": "उनके नाम पर राज्य का एक प्रसिद्ध सम्मान और बाँध भी है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "मिनीमाता (Minimata)",
+        "करुणा शुक्ला (Karuna Shukla)",
+        "सरोज पांडेय (Saroj Pandey)",
+        "रेणुका सिंह (Renuka Singh)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ राज्य गठन के बाद प्रथम महिला मंत्री कौन बनीं?",
+      "explanation": "गीता देवी सिंह छत्तीसगढ़ राज्य गठन के बाद मंत्रिमंडल में शामिल होने वाली प्रथम महिला मंत्री थीं।",
+      "hint": "उनका पहला नाम 'गीता' है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "रेणु जोगी (Renu Jogi)",
+        "गीता देवी सिंह (Geeta Devi Singh)",
+        "लता उसेंडी (Lata Usendi)",
+        "अनीता भेड़िया (Anita Bhediya)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ लोक सेवा आयोग (CGPSC) के प्रथम अध्यक्ष कौन थे?",
+      "explanation": "मोहन शुक्ल छत्तीसगढ़ लोक सेवा आयोग के प्रथम अध्यक्ष नियुक्त हुए थे। यह आयोग राज्य की प्रशासनिक सेवाओं के लिए परीक्षाएं आयोजित करता है।",
+      "hint": "वे राज्य के प्रथम पुलिस महानिदेशक भी रहे।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "आर. एस. विश्वकर्मा (R. S. Vishwakarma)",
+        "के. आर. पिस्दा (K. R. Pisda)",
+        "मोहन शुक्ल (Mohan Shukla)",
+        "प्रवीण वर्मा (Praveen Verma)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम मुख्य सूचना आयुक्त (Chief Information Commissioner) कौन थे?",
+      "explanation": "ए. के. विजयवर्गीय छत्तीसगढ़ के प्रथम मुख्य सूचना आयुक्त बने थे। सूचना का अधिकार अधिनियम के अंतर्गत यह पद स्थापित किया गया था।",
+      "hint": "उनके नाम के संक्षिप्त अक्षर 'ए. के.' हैं।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "एम. के. राउत (M. K. Raut)",
+        "एन. के. अग्रवाल (N. K. Agrawal)",
+        "एस. के. तिवारी (S. K. Tiwari)",
+        "ए. के. विजयवर्गीय (A. K. Vijayavargiya)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम इतिहासकार (Historian) किसे माना जाता है?",
+      "explanation": "बाबू रेवाराम को छत्तीसगढ़ का प्रथम इतिहासकार माना जाता है। उन्होंने छत्तीसगढ़ के इतिहास पर प्रारंभिक लेखन कार्य किया।",
+      "hint": "उनके नाम में 'बाबू' और 'रेवाराम' आते हैं।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "बाबू रेवाराम (Babu Rewaram)",
+        "प्यारेलाल गुप्त (Pyarelal Gupta)",
+        "डॉ. बलदेव प्रसाद मिश्र (Dr. Baldev Prasad Mishra)",
+        "लक्ष्मण मस्तुरिया (Laxman Masturia)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में कलचुरि वंश (Kalchuri Dynasty) के प्रथम शासक कौन थे?",
+      "explanation": "कलिंगराज छत्तीसगढ़ में कलचुरि वंश के प्रथम शासक थे। उन्होंने तुम्माण को अपनी राजधानी बनाया था।",
+      "hint": "उनका नाम प्राचीन 'कलिंग' शब्द से मिलता-जुलता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "रत्नदेव प्रथम (Ratnadeva I)",
+        "कलिंगराज (Kalingaraj)",
+        "जाजल्लदेव प्रथम (Jajalladeva I)",
+        "कमलराज (Kamalraj)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में प्रथम मराठा शासक (Maratha Ruler) कौन थे?",
+      "explanation": "बिंबाजी भोंसले छत्तीसगढ़ के प्रथम मराठा शासक थे। उन्होंने रतनपुर को केंद्र बनाकर शासन किया।",
+      "hint": "वे भोंसले वंश से संबंधित थे और उनका नाम 'बिंबाजी' था।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "महिपत राव दिनकर (Mahipat Rao Dinkar)",
+        "परसराम त्रिंबक (Parshuram Trimbak)",
+        "बिंबाजी भोंसले (Bimbaji Bhonsle)",
+        "व्यंकोजी भोंसले (Venkoji Bhonsle)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में प्रथम मराठा सूबेदार (Subedar) कौन थे?",
+      "explanation": "महिपत राव दिनकर छत्तीसगढ़ के प्रथम मराठा सूबेदार नियुक्त हुए थे। उन्होंने रतनपुर से सूबेदारी का कार्य संभाला।",
+      "hint": "उनके नाम में 'महिपत राव' आता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "विट्ठल राव दिनकर (Vitthal Rao Dinkar)",
+        "केशव गोविंद (Keshav Govind)",
+        "भीकाजी गोपाल (Bhikaji Gopal)",
+        "महिपत राव दिनकर (Mahipat Rao Dinkar)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "बस्तर की प्रथम महिला शासिका (Female Ruler) कौन थीं?",
+      "explanation": "प्रफुल्लकुमारी देवी बस्तर रियासत की प्रथम महिला शासिका थीं। उनके शासनकाल से जुड़ी अनेक ऐतिहासिक घटनाएं प्रसिद्ध हैं।",
+      "hint": "उनका नाम 'प्रफुल्ल' से शुरू होता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "प्रफुल्लकुमारी देवी (Prafulla Kumari Devi)",
+        "रानी दुर्गावती (Rani Durgavati)",
+        "अहिल्याबाई होल्कर (Ahilyabai Holkar)",
+        "रानी अवंतीबाई (Rani Avantibai)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में महात्मा गांधी (Mahatma Gandhi) का प्रथम आगमन कब हुआ था?",
+      "explanation": "महात्मा गांधी पहली बार 20 दिसंबर 1920 को छत्तीसगढ़ आए थे। उनके आगमन से यहाँ स्वतंत्रता आंदोलन को नई ऊर्जा मिली।",
+      "hint": "यह घटना दिसंबर 1920 में घटित हुई थी।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "15 अगस्त 1919",
+        "20 दिसंबर 1920",
+        "26 जनवरी 1922",
+        "10 अप्रैल 1930"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की प्रथम छत्तीसगढ़ी फिल्म (Chhattisgarhi Film) कौन-सी थी?",
+      "explanation": "'कहि देबे संदेश' छत्तीसगढ़ की प्रथम छत्तीसगढ़ी फिल्म मानी जाती है। यह फिल्म छत्तीसगढ़ी सिनेमा की शुरुआत का प्रतीक है।",
+      "hint": "फिल्म के शीर्षक में 'संदेश' शब्द आता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "घर द्वार (Ghar Dwar)",
+        "भुलवा के चंदा (Bhulwa Ke Chanda)",
+        "कहि देबे संदेश (Kahi Debe Sandesh)",
+        "मोर छइयां भुइयां (Mor Chhaiya Bhuinya)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ी भाषा का प्रथम व्याकरण (Grammar) किसने लिखा था?",
+      "explanation": "काव्योपाध्याय हीरालाल ने 1885 में छत्तीसगढ़ी भाषा का प्रथम व्याकरण तैयार किया था। इससे भाषा के अध्ययन को व्यवस्थित आधार मिला।",
+      "hint": "उनके नाम में 'हीरालाल' आता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "पंडित लोचनप्रसाद पांडेय (Pandit Lochanprasad Pandey)",
+        "श्रीकांत वर्मा (Shrikant Verma)",
+        "माधवराव सप्रे (Madhavrao Sapre)",
+        "काव्योपाध्याय हीरालाल (Kavyopadhyay Hiralal)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का प्रथम महाविद्यालय (College) कहाँ स्थापित हुआ था?",
+      "explanation": "छत्तीसगढ़ महाविद्यालय (1938) रायपुर में स्थापित राज्य का प्रथम महाविद्यालय है। इसने उच्च शिक्षा के क्षेत्र में महत्वपूर्ण भूमिका निभाई।",
+      "hint": "यह संस्थान प्रदेश की राजधानी रायपुर में स्थित है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "छत्तीसगढ़ महाविद्यालय, रायपुर (Chhattisgarh College, Raipur)",
+        "कल्याण महाविद्यालय, भिलाई (Kalyan College, Bhilai)",
+        "सीएमडी महाविद्यालय, बिलासपुर (CMD College, Bilaspur)",
+        "दिग्विजय महाविद्यालय, राजनांदगांव (Digvijay College, Rajnandgaon)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का प्रथम विश्वविद्यालय (University) कौन-सा है?",
+      "explanation": "खैरागढ़ स्थित इंदिरा कला संगीत विश्वविद्यालय छत्तीसगढ़ का प्रथम विश्वविद्यालय है। यह कला और संगीत की शिक्षा के लिए देश-विदेश में प्रसिद्ध है।",
+      "hint": "यह विश्वविद्यालय कला और संगीत को समर्पित है तथा खैरागढ़ में है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "पंडित रविशंकर शुक्ल विश्वविद्यालय (Pt. Ravishankar Shukla University)",
+        "इंदिरा कला संगीत विश्वविद्यालय (Indira Kala Sangeet Vishwavidyalaya)",
+        "गुरु घासीदास विश्वविद्यालय (Guru Ghasidas Vishwavidyalaya)",
+        "हिदायतुल्ला राष्ट्रीय विधि विश्वविद्यालय (HNLU)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का प्रथम राष्ट्रीय विधि विश्वविद्यालय (National Law University) कहाँ स्थित है?",
+      "explanation": "हिदायतुल्ला राष्ट्रीय विधि विश्वविद्यालय (HNLU) रायपुर में स्थित है और यह राज्य का प्रथम विधि विश्वविद्यालय है।",
+      "hint": "यह कानून की पढ़ाई के लिए जाना जाता है और रायपुर में स्थित है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "बिलासपुर (Bilaspur)",
+        "दुर्ग (Durg)",
+        "रायपुर (Raipur)",
+        "जगदलपुर (Jagdalpur)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में प्रथम आकाशवाणी केंद्र (All India Radio Station) कहाँ स्थापित किया गया?",
+      "explanation": "छत्तीसगढ़ का प्रथम आकाशवाणी केंद्र रायपुर में स्थापित किया गया था। इससे प्रसारण और समाचार सेवा को नई गति मिली।",
+      "hint": "यह केंद्र प्रदेश की राजधानी में स्थित है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "बिलासपुर (Bilaspur)",
+        "जगदलपुर (Jagdalpur)",
+        "अंबिकापुर (Ambikapur)",
+        "रायपुर (Raipur)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का प्रथम दैनिक समाचार पत्र (Daily Newspaper) कौन-सा था?",
+      "explanation": "'महाकौशल' को छत्तीसगढ़ का प्रथम दैनिक समाचार पत्र माना जाता है। इसने क्षेत्रीय पत्रकारिता को आगे बढ़ाया।",
+      "hint": "इसका नाम एक प्राचीन भौगोलिक क्षेत्र 'महाकौशल' पर रखा गया है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "महाकौशल (Mahakoshal)",
+        "देशबंधु (Deshbandhu)",
+        "नवभारत (Navabharat)",
+        "हरिभूमि (Haribhoomi)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का प्रथम टाइगर रिजर्व (Tiger Reserve) कौन-सा है?",
+      "explanation": "अचानकमार टाइगर रिजर्व (2008) छत्तीसगढ़ का प्रथम टाइगर रिजर्व घोषित किया गया था। यह बाघ संरक्षण के लिए महत्वपूर्ण क्षेत्र है।",
+      "hint": "इसका नाम 'अ' अक्षर से शुरू होता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "इंद्रावती टाइगर रिजर्व (Indravati Tiger Reserve)",
+        "अचानकमार टाइगर रिजर्व (Achanakmar Tiger Reserve)",
+        "उदंती-सीतानदी टाइगर रिजर्व (Udanti-Sitanadi Tiger Reserve)",
+        "गुरु घासीदास-तमोर पिंगला (Guru Ghasidas-Tamor Pingla)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की सबसे लंबी नदी (Longest River) कौन-सी है?",
+      "explanation": "महानदी छत्तीसगढ़ की सबसे लंबी नदी है। इसका उद्गम धमतरी जिले के सिहावा पर्वत से होता है।",
+      "hint": "यह नदी धमतरी के सिहावा से निकलती है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "शिवनाथ (Sheonath)",
+        "इंद्रावती (Indravati)",
+        "महानदी (Mahanadi)",
+        "हसदेव (Hasdeo)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की सबसे ऊँची चोटी (Highest Peak) कौन-सी है?",
+      "explanation": "गौरलाटा छत्तीसगढ़ की सबसे ऊँची चोटी है, जिसकी ऊँचाई लगभग 1,225 मीटर है। यह सामरी पाट क्षेत्र में स्थित है।",
+      "hint": "यह चोटी उत्तरी छत्तीसगढ़ के बलरामपुर क्षेत्र में स्थित है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "मैनपाट (Mainpat)",
+        "बैलाडीला (Bailadila)",
+        "चिरमिरी (Chirmiri)",
+        "गौरलाटा (Gaurlata)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का सबसे प्राचीन मंदिर (Oldest Temple) कौन-सा माना जाता है?",
+      "explanation": "तालागांव (बिलासपुर) स्थित देवरानी-जेठानी मंदिर को छत्तीसगढ़ का सबसे प्राचीन मंदिर माना जाता है। यह अपनी स्थापत्य कला के लिए प्रसिद्ध है।",
+      "hint": "यह मंदिर 'देवरानी-जेठानी' के नाम से जाना जाता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "देवरानी-जेठानी मंदिर (Devrani-Jethani Temple)",
+        "भोरमदेव मंदिर (Bhoramdeo Temple)",
+        "लक्ष्मण मंदिर, सिरपुर (Laxman Temple, Sirpur)",
+        "दंतेश्वरी मंदिर (Danteshwari Temple)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का सबसे चौड़ा जलप्रपात (Widest Waterfall) कौन-सा है?",
+      "explanation": "चित्रकोट जलप्रपात छत्तीसगढ़ का सबसे चौड़ा जलप्रपात है। यह इंद्रावती नदी पर जगदलपुर के पास स्थित है।",
+      "hint": "इसे 'भारत का नियाग्रा' भी कहा जाता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "तीरथगढ़ जलप्रपात (Tirathgarh Waterfall)",
+        "चित्रकोट जलप्रपात (Chitrakote Waterfall)",
+        "अमृतधारा जलप्रपात (Amritdhara Waterfall)",
+        "सातधारा जलप्रपात (Satdhara Waterfall)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में प्रथम शक्कर कारखाना (Sugar Mill) कहाँ स्थापित किया गया?",
+      "explanation": "छत्तीसगढ़ का प्रथम शक्कर कारखाना कवर्धा (कबीरधाम) जिले में स्थापित किया गया था। यह गन्ना उत्पादक किसानों के लिए महत्वपूर्ण रहा।",
+      "hint": "यह कारखाना भोरमदेव क्षेत्र के पास कवर्धा में स्थित है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "बलौदाबाजार (Balodabazar)",
+        "सूरजपुर (Surajpur)",
+        "कवर्धा (Kawardha)",
+        "बालोद (Balod)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम औद्योगिक प्रशिक्षण संस्थान (ITI) की स्थापना कहाँ हुई थी?",
+      "explanation": "राज्य के प्रथम औद्योगिक प्रशिक्षण केंद्र की स्थापना 1904 में कोनी (बिलासपुर) में हुई थी। यह तकनीकी कौशल विकास की प्रारंभिक कड़ी थी।",
+      "hint": "यह स्थान बिलासपुर के पास 'कोनी' में स्थित है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "रायपुर (Raipur)",
+        "भिलाई (Bhilai)",
+        "कोरबा (Korba)",
+        "कोनी, बिलासपुर (Koni, Bilaspur)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में प्रथम महिला कृषि वैज्ञानिक (Woman Agricultural Scientist) कौन थीं?",
+      "explanation": "डॉ. जयालक्ष्मी गांगुली को छत्तीसगढ़ में प्रथम महिला कृषि वैज्ञानिक के रूप में जाना जाता है। उन्होंने कृषि अनुसंधान में योगदान दिया।",
+      "hint": "उनका पहला नाम 'जयालक्ष्मी' है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "डॉ. जयालक्ष्मी गांगुली (Dr. Jayalakshmi Ganguli)",
+        "डॉ. रेणुका शुक्ला (Dr. Renuka Shukla)",
+        "डॉ. सीमा वर्मा (Dr. Seema Verma)",
+        "डॉ. कविता शर्मा (Dr. Kavita Sharma)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का प्रथम सॉफ्टवेयर पार्क (Software Park) कहाँ प्रारंभ किया गया?",
+      "explanation": "छत्तीसगढ़ का प्रथम सॉफ्टवेयर पार्क भिलाई में प्रारंभ किया गया था। भिलाई तकनीकी और शैक्षणिक केंद्र के रूप में भी जाना जाता है।",
+      "hint": "यह इस्पात नगरी भिलाई में स्थित है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "रायगढ़ (Raigarh)",
+        "भिलाई (Bhilai)",
+        "बिलासपुर (Bilaspur)",
+        "राजनांदगांव (Rajnandgaon)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में प्रथम रेलखंड (Railway Section) किन स्थानों के बीच शुरू हुआ था?",
+      "explanation": "छत्तीसगढ़ का प्रथम रेलखंड नागपुर से राजनांदगांव के बीच 1888 में स्थापित हुआ था। इससे क्षेत्रीय आवागमन और व्यापार को गति मिली।",
+      "hint": "यह मार्ग नागपुर और राजनांदगांव को जोड़ता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "रायपुर – बिलासपुर (Raipur – Bilaspur)",
+        "बिलासपुर – कटनी (Bilaspur – Katni)",
+        "नागपुर – राजनांदगांव (Nagpur – Rajnandgaon)",
+        "दुर्ग – दल्ली राजहरा (Durg – Dalli Rajhara)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "पद्मभूषण (Padma Bhushan) प्राप्त करने वाले छत्तीसगढ़ के प्रथम व्यक्ति कौन थे?",
+      "explanation": "प्रसिद्ध रंगकर्मी हबीब तनवीर वर्ष 2002 में पद्मभूषण से सम्मानित होने वाले छत्तीसगढ़ के प्रथम व्यक्ति बने। उन्होंने 'नया थिएटर' के माध्यम से लोकनाट्य को ऊँचाई दी।",
+      "hint": "वे 'नया थिएटर' और नाट्य कला के लिए प्रसिद्ध थे।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "मुकुटधर पांडेय (Mukutdhar Pandey)",
+        "तीजनबाई (Teejan Bai)",
+        "डॉ. सुरेंद्र दुबे (Dr. Surendra Dubey)",
+        "हबीब तनवीर (Habib Tanvir)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 41,
+      "type": "single_select",
+      "question": "पद्मविभूषण (Padma Vibhushan) से सम्मानित छत्तीसगढ़ की प्रथम विभूति कौन हैं?",
+      "explanation": "तीजनबाई वर्ष 2019 में पद्मविभूषण से सम्मानित होने वाली छत्तीसगढ़ की प्रथम विभूति बनीं। यह भारत के सर्वोच्च नागरिक सम्मानों में से एक है।",
+      "hint": "वे पंडवानी गायिका हैं जिन्हें पद्मश्री और पद्मभूषण भी मिल चुका है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "तीजनबाई (Teejan Bai)",
+        "हबीब तनवीर (Habib Tanvir)",
+        "पंडित सुंदरलाल शर्मा (Pandit Sundarlal Sharma)",
+        "पंडित रविशंकर शुक्ल (Pt. Ravishankar Shukla)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में प्रथम जंगल सत्याग्रह (Jungle Satyagraha) कहाँ हुआ था?",
+      "explanation": "छत्तीसगढ़ का प्रथम जंगल सत्याग्रह धमतरी जिले के सिहावा क्षेत्र में हुआ था। यह वन अधिकारों और स्वतंत्रता आंदोलन से जुड़ा महत्वपूर्ण घटनाक्रम था।",
+      "hint": "यह स्थान धमतरी जिले में स्थित है और महानदी का उद्गम भी यहीं से है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "रुद्री (Rudri)",
+        "सिहावा (Sihawa)",
+        "कंडेल (Kandel)",
+        "गरियाबंद (Gariaband)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की प्रथम साहित्यिक संस्था (Literary Institution) 'कवि समाज' की स्थापना किसने की थी?",
+      "explanation": "पंडित सुंदरलाल शर्मा के नेतृत्व में 'कवि समाज' नामक प्रथम साहित्यिक संस्था की स्थापना की गई थी। इसका संबंध राजिम क्षेत्र से रहा।",
+      "hint": "उन्हें छत्तीसगढ़ में 'गांधी' के रूप में भी याद किया जाता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "माधवराव सप्रे (Madhavrao Sapre)",
+        "लोचनप्रसाद पांडेय (Lochanprasad Pandey)",
+        "पंडित सुंदरलाल शर्मा (Pandit Sundarlal Sharma)",
+        "बलदेव प्रसाद मिश्र (Baldev Prasad Mishra)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "प्रथम छत्तीसगढ़ी नाटक (Chhattisgarhi Play) 'कलिकाल' के लेखक कौन थे?",
+      "explanation": "पंडित लोचनप्रसाद पांडेय को छत्तीसगढ़ी के प्रथम नाटक 'कलिकाल' का लेखक माना जाता है। उन्होंने साहित्य की कई विधाओं में योगदान दिया।",
+      "hint": "उनके नाम में 'लोचनप्रसाद' आता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "मुकुटधर पांडेय (Mukutdhar Pandey)",
+        "हबीब तनवीर (Habib Tanvir)",
+        "बाबू रेवाराम (Babu Rewaram)",
+        "पंडित लोचनप्रसाद पांडेय (Pandit Lochanprasad Pandey)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ राज्य महिला आयोग (State Women Commission) की प्रथम अध्यक्ष कौन थीं?",
+      "explanation": "हेमवंत पोर्ते छत्तीसगढ़ राज्य महिला आयोग की प्रथम अध्यक्ष नियुक्त हुई थीं। यह आयोग महिलाओं के अधिकारों और कल्याण के लिए कार्य करता है।",
+      "hint": "उनका पहला नाम 'हेमवंत' है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "हेमवंत पोर्ते (Hemwant Porte)",
+        "किरणमयी नायक (Kiranmayi Nayak)",
+        "हर्षिता पांडेय (Harshita Pandey)",
+        "प्रतिभा कौशिक (Pratibha Kaushik)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम लोकायुक्त (Lokayukta) कौन बने थे?",
+      "explanation": "न्यायमूर्ति कृष्ण मुरारी अग्रवाल छत्तीसगढ़ के प्रथम लोकायुक्त नियुक्त हुए थे। यह संस्था सार्वजनिक जीवन में शुचिता और पारदर्शिता से जुड़ी है।",
+      "hint": "उनका नाम भगवान कृष्ण के नाम से शुरू होता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "न्यायमूर्ति एल. सी. भादू (Justice L. C. Bhadoo)",
+        "न्यायमूर्ति कृष्ण मुरारी अग्रवाल (Justice Krishna Murari Aggarwal)",
+        "न्यायमूर्ति टी. पी. शर्मा (Justice T. P. Sharma)",
+        "न्यायमूर्ति प्रीतिंकर दिवाकर (Justice Pritinker Diwaker)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ राज्य के प्रथम व्यक्ति जो किसी राज्य के मुख्यमंत्री बने, कौन थे?",
+      "explanation": "पंडित रविशंकर शुक्ल अविभाजित मध्य प्रदेश के प्रथम मुख्यमंत्री बने थे। उन्हें आधुनिक मध्य प्रदेश के निर्माण में अग्रणी माना जाता है।",
+      "hint": "उनके नाम पर रायपुर का प्रमुख विश्वविद्यालय भी है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "ई. राघवेंद्र राव (E. Raghavendra Rao)",
+        "डॉ. खूबचंद बघेल (Dr. Khubchand Baghel)",
+        "पंडित रविशंकर शुक्ल (Pt. Ravishankar Shukla)",
+        "सेठ गोविंददास (Seth Govind Das)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के प्रथम व्यक्ति जो किसी राज्य के राज्यपाल बने, कौन थे?",
+      "explanation": "ई. राघवेंद्र राव छत्तीसगढ़ अंचल के प्रथम व्यक्ति थे जो किसी राज्य के राज्यपाल बने। उन्होंने मध्य प्रदेश के राज्यपाल का पद संभाला था।",
+      "hint": "उनके नाम के आगे 'ई.' लिखा जाता है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "विद्याचरण शुक्ल (Vidya Charan Shukla)",
+        "मोतीला वोरा (Motilal Vora)",
+        "अजीत जोगी (Ajit Jogi)",
+        "ई. राघवेंद्र राव (E. Raghavendra Rao)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 49,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ को सर्वप्रथम किस वर्ष संभाग (Division) का दर्जा प्राप्त हुआ था?",
+      "explanation": "छत्तीसगढ़ को सर्वप्रथम वर्ष 1862 में संभाग का दर्जा प्राप्त हुआ था। यह ब्रिटिश प्रशासनिक व्यवस्था का महत्वपूर्ण चरण था।",
+      "hint": "यह 19वीं शताब्दी के उत्तरार्ध (1860 के दशक) की बात है।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "1862",
+        "1854",
+        "1905",
+        "1956"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में प्रथम चक्रधर सम्मान (Chakradhar Samman) प्राप्तकर्ता कौन थे?",
+      "explanation": "शास्त्रीय गायिका किशोरी अमोनकर छत्तीसगढ़ का प्रथम चक्रधर सम्मान प्राप्त करने वाली कलाकार थीं। यह सम्मान कला और संगीत के क्षेत्र में दिया जाता है।",
+      "hint": "वे शास्त्रीय संगीत की प्रख्यात गायिका थीं।",
+      "difficulty": "easy",
+      "topic": "छत्तीसगढ़ में प्रथम",
+      "reference": "",
+      "options": [
+        "तीजनबाई (Teejan Bai)",
+        "किशोरी अमोनकर (Kishori Amonkar)",
+        "हबीब तनवीर (Habib Tanvir)",
+        "देवदास बंजारे (Devdas Banjare)"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-17T03:23:00Z"
+}
