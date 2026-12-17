@@ -1,0 +1,899 @@
+{
+  "id": "quiz_rlyz8k2m_7p4q1",
+  "title": "भारतीय रेलवे ज़ोन",
+  "subject": "General Knowledge",
+  "topic": "railway zones",
+  "difficulty": "Medium",
+  "language": "Hindi",
+  "config": {
+    "subject": "General Knowledge",
+    "customSubject": "",
+    "topic": "railway zones",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 50,
+    "difficulty": "Medium",
+    "format": "single_select",
+    "timerMinutes": 17,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "मध्य रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "मध्य रेलवे का मुख्यालय मुंबई में है।",
+      "hint": "यह महाराष्ट्र की राजधानी है。",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "पुणे",
+        "मुंबई",
+        "नागपुर",
+        "नासिक"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "पूर्व मध्य रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "पूर्व मध्य रेलवे का मुख्यालय हाजीपुर, बिहार में है।",
+      "hint": "यह वैशाली क्षेत्र में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "पटना",
+        "गया",
+        "हाजीपुर",
+        "मुजफ्फरपुर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "पूर्व तट रेलवे का मुख्यालय किस शहर में है?",
+      "explanation": "पूर्व तट रेलवे का मुख्यालय भुवनेश्वर में है।",
+      "hint": "यह ओडिशा की राजधानी है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "कटक",
+        "पुरी",
+        "राउरकेला",
+        "भुवनेश्वर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "उत्तर मध्य रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "उत्तर मध्य रेलवे का मुख्यालय प्रयागराज में है।",
+      "hint": "इस शहर का पुराना नाम इलाहाबाद था।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "प्रयागराज",
+        "कानपुर",
+        "आगरा",
+        "लखनऊ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "उत्तर पूर्वी रेलवे का मुख्यालय किस शहर में है?",
+      "explanation": "उत्तर पूर्वी रेलवे का मुख्यालय गोरखपुर में है।",
+      "hint": "यह गोरखनाथ मंदिर के लिए प्रसिद्ध है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "वाराणसी",
+        "गोरखपुर",
+        "बरेली",
+        "लखनऊ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "पूर्वोत्तर सीमांत रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "इसका मुख्यालय गुवाहाटी के मालीगाँव में है।",
+      "hint": "यह असम का प्रमुख शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "शिलांग",
+        "डिब्रूगढ़",
+        "गुवाहाटी",
+        "इंफाल"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "उत्तर पश्चिम रेलवे का मुख्यालय किस शहर में है?",
+      "explanation": "उत्तर पश्चिम रेलवे का मुख्यालय जयपुर में है।",
+      "hint": "इसे गुलाबी नगरी कहा जाता है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "बीकानेर",
+        "अजमेर",
+        "जोधपुर",
+        "जयपुर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "दक्षिण रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "दक्षिण रेलवे का मुख्यालय चेन्नई में है।",
+      "hint": "यह तमिलनाडु की राजधानी है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "चेन्नई",
+        "कोयंबटूर",
+        "मदुरै",
+        "तिरुचिरापल्ली"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "दक्षिण मध्य रेलवे का मुख्यालय किस शहर में है?",
+      "explanation": "दक्षिण मध्य रेलवे का मुख्यालय सिकंदराबाद में है।",
+      "hint": "यह हैदराबाद का जुड़वाँ शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "विजयवाड़ा",
+        "सिकंदराबाद",
+        "हैदराबाद",
+        "गुंटूर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "दक्षिण पूर्व मध्य रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "इसका मुख्यालय बिलासपुर, छत्तीसगढ़ में है।",
+      "hint": "यह छत्तीसगढ़ का प्रमुख रेलवे शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "रायपुर",
+        "दुर्ग",
+        "बिलासपुर",
+        "जगदलपुर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "दक्षिण पश्चिम रेलवे का मुख्यालय किस शहर में है?",
+      "explanation": "दक्षिण पश्चिम रेलवे का मुख्यालय हुब्बल्ली में है।",
+      "hint": "इसका पुराना अंग्रेज़ी नाम Hubli है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "मैसूर",
+        "बेंगलुरु",
+        "मंगलुरु",
+        "हुब्बल्ली"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "पश्चिम मध्य रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "पश्चिम मध्य रेलवे का मुख्यालय जबलपुर में है।",
+      "hint": "यह नर्मदा नदी के निकट है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "जबलपुर",
+        "भोपाल",
+        "इंदौर",
+        "ग्वालियर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "उत्तर रेलवे का मुख्यालय किस शहर में है?",
+      "explanation": "उत्तर रेलवे का मुख्यालय नई दिल्ली में है।",
+      "hint": "यह भारत की राष्ट्रीय राजधानी है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "अंबाला",
+        "नई दिल्ली",
+        "चंडीगढ़",
+        "लुधियाना"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "पूर्व रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "पूर्व रेलवे का मुख्यालय कोलकाता में है।",
+      "hint": "यह पश्चिम बंगाल की राजधानी है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "आसनसोल",
+        "सिलीगुड़ी",
+        "कोलकाता",
+        "दुर्गापुर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "पश्चिम रेलवे का मुख्यालय किस स्थान पर है?",
+      "explanation": "पश्चिम रेलवे का मुख्यालय मुंबई के चर्चगेट में है।",
+      "hint": "यह दक्षिण मुंबई का प्रसिद्ध टर्मिनस है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "मुंबई सेंट्रल",
+        "दादर",
+        "बांद्रा",
+        "चर्चगेट"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "दक्षिण पूर्व रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "दक्षिण पूर्व रेलवे का मुख्यालय कोलकाता के गार्डन रीच में है।",
+      "hint": "यह पूर्व रेलवे के मुख्यालय वाले महानगर में है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "कोलकाता",
+        "भुवनेश्वर",
+        "रांची",
+        "जमशेदपुर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "मेट्रो रेलवे का मुख्यालय किस शहर में है?",
+      "explanation": "मेट्रो रेलवे का मुख्यालय कोलकाता में है।",
+      "hint": "भारत की पहली मेट्रो सेवा इसी शहर में शुरू हुई।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "दिल्ली",
+        "कोलकाता",
+        "मुंबई",
+        "चेन्नई"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "दक्षिण तट रेलवे का मुख्यालय कहाँ है?",
+      "explanation": "दक्षिण तट रेलवे का मुख्यालय विशाखापत्तनम में है।",
+      "hint": "यह आंध्र प्रदेश का प्रमुख बंदरगाह शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "विजयवाड़ा",
+        "गुंटूर",
+        "विशाखापत्तनम",
+        "तिरुपति"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "रेलवे ज़ोन का प्रशासनिक प्रमुख सामान्यतः कौन होता है?",
+      "explanation": "प्रत्येक ज़ोन का नेतृत्व महाप्रबंधक (General Manager) करता है।",
+      "hint": "इस पद का संक्षिप्त रूप GM है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "मंडल रेल प्रबंधक",
+        "रेलवे बोर्ड अध्यक्ष",
+        "स्टेशन मास्टर",
+        "महाप्रबंधक"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "रेलवे ज़ोन के अंतर्गत छोटी प्रशासनिक इकाई क्या कहलाती है?",
+      "explanation": "एक ज़ोन को कई मंडलों (Divisions) में बाँटा जाता है।",
+      "hint": "इसका नेतृत्व DRM करता है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "मंडल",
+        "परिक्षेत्र",
+        "उपमंडल",
+        "खंड"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "DRM का पूरा अंग्रेज़ी पदनाम क्या है?",
+      "explanation": "DRM का पूरा नाम Divisional Railway Manager है।",
+      "hint": "पदनाम में Divisional शब्द आता है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "District Railway Member",
+        "Divisional Railway Manager",
+        "Director Railway Management",
+        "Deputy Rail Minister"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "मध्य रेलवे का गठन किस वर्ष हुआ था?",
+      "explanation": "मध्य रेलवे का गठन 5 नवंबर 1951 को हुआ था।",
+      "hint": "यह स्वतंत्रता के कुछ वर्ष बाद बना था।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "1950",
+        "1952",
+        "1951",
+        "1955"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "दक्षिण रेलवे की स्थापना किस तारीख को हुई थी?",
+      "explanation": "दक्षिण रेलवे की स्थापना 14 अप्रैल 1951 को हुई थी।",
+      "hint": "यह 1951 की अप्रैल की तारीख है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "1 जनवरी 1952",
+        "1 नवंबर 1956",
+        "2 अक्टूबर 1966",
+        "14 अप्रैल 1951"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "दक्षिण मध्य रेलवे की स्थापना किस वर्ष हुई?",
+      "explanation": "दक्षिण मध्य रेलवे का गठन 2 अक्टूबर 1966 को हुआ था।",
+      "hint": "यह गांधी जयंती का वर्ष है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "1966",
+        "1955",
+        "1972",
+        "1981"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "पूर्व मध्य रेलवे का गठन किस वर्ष हुआ?",
+      "explanation": "पूर्व मध्य रेलवे का गठन 1 अक्टूबर 2002 को किया गया था।",
+      "hint": "यह 21वीं सदी के शुरुआती वर्षों में बना।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "2003",
+        "2002",
+        "1998",
+        "2010"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "उत्तर मध्य और पश्चिम मध्य रेलवे की स्थापना किस वर्ष हुई?",
+      "explanation": "दोनों ज़ोन 1 अप्रैल 2003 को स्थापित हुए थे।",
+      "hint": "यह पूर्व मध्य रेलवे के गठन के अगले वर्ष हुआ।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "2001",
+        "2002",
+        "2003",
+        "2005"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "पूर्वोत्तर सीमांत रेलवे की स्थापना किस वर्ष हुई?",
+      "explanation": "पूर्वोत्तर सीमांत रेलवे का गठन 1958 में हुआ था।",
+      "hint": "यह दशक के अंतिम वर्षों में बना।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "1952",
+        "1961",
+        "1955",
+        "1958"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "उत्तर पश्चिम रेलवे किस तारीख से प्रभावी हुआ?",
+      "explanation": "उत्तर पश्चिम रेलवे 1 अक्टूबर 2002 से प्रभावी हुआ।",
+      "hint": "इसकी स्थापना का महीना अक्टूबर था।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "1 अक्टूबर 2002",
+        "1 अप्रैल 2003",
+        "15 अगस्त 2002",
+        "1 जनवरी 2004"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "दक्षिण पूर्व मध्य रेलवे का मुख्यालय किस राज्य में है?",
+      "explanation": "बिलासपुर छत्तीसगढ़ में स्थित है।",
+      "hint": "यह राज्य वर्ष 2000 में बना था।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "मध्य प्रदेश",
+        "छत्तीसगढ़",
+        "झारखंड",
+        "ओडिशा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "पूर्व तट रेलवे का मुख्यालय किस राज्य में है?",
+      "explanation": "भुवनेश्वर ओडिशा में स्थित है।",
+      "hint": "इस राज्य की राजधानी भुवनेश्वर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "आंध्र प्रदेश",
+        "पश्चिम बंगाल",
+        "ओडिशा",
+        "झारखंड"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "उत्तर पूर्वी रेलवे का मुख्यालय किस राज्य में है?",
+      "explanation": "गोरखपुर उत्तर प्रदेश में स्थित है।",
+      "hint": "यह भारत का सर्वाधिक जनसंख्या वाला राज्य है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "बिहार",
+        "उत्तराखंड",
+        "मध्य प्रदेश",
+        "उत्तर प्रदेश"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "पूर्वोत्तर सीमांत रेलवे का मुख्यालय किस राज्य में है?",
+      "explanation": "मालीगाँव, गुवाहाटी असम में स्थित है।",
+      "hint": "यह राज्य चाय उत्पादन के लिए प्रसिद्ध है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "असम",
+        "मेघालय",
+        "त्रिपुरा",
+        "मणिपुर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "पश्चिम मध्य रेलवे के अंतर्गत कौन-सा मंडल आता है?",
+      "explanation": "कोटा मंडल पश्चिम मध्य रेलवे का हिस्सा है।",
+      "hint": "यह राजस्थान का प्रमुख शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "जयपुर",
+        "कोटा",
+        "अजमेर",
+        "जोधपुर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "उत्तर पश्चिम रेलवे के चार मंडलों में कौन-सा शामिल है?",
+      "explanation": "अजमेर, बीकानेर, जयपुर और जोधपुर इसके मंडल हैं।",
+      "hint": "यह राजस्थान का ऐतिहासिक रेलवे शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "कोटा",
+        "रतलाम",
+        "अजमेर",
+        "आगरा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "दक्षिण पश्चिम रेलवे के अंतर्गत कौन-सा मंडल आता है?",
+      "explanation": "बेंगलुरु, हुब्बल्ली और मैसूर इसके मंडल हैं।",
+      "hint": "यह कर्नाटक की राजधानी है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "चेन्नई",
+        "मदुरै",
+        "तिरुवनंतपुरम",
+        "बेंगलुरु"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "पूर्व मध्य रेलवे के अंतर्गत कौन-सा मंडल आता है?",
+      "explanation": "दानापुर मंडल पूर्व मध्य रेलवे के पाँच मंडलों में शामिल है।",
+      "hint": "यह पटना के निकट है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "दानापुर",
+        "आसनसोल",
+        "हावड़ा",
+        "मालदा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "पूर्व रेलवे के अंतर्गत कौन-सा मंडल शामिल है?",
+      "explanation": "आसनसोल मंडल पूर्व रेलवे का एक मंडल है।",
+      "hint": "यह पश्चिम बंगाल का औद्योगिक शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "रांची",
+        "आसनसोल",
+        "रायपुर",
+        "नागपुर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "पश्चिम रेलवे के अंतर्गत कौन-सा मंडल शामिल है?",
+      "explanation": "रतलाम मंडल पश्चिम रेलवे के मंडलों में से एक है।",
+      "hint": "यह मध्य प्रदेश का प्रमुख रेलवे जंक्शन है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "भोपाल",
+        "जबलपुर",
+        "रतलाम",
+        "कोटा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "मध्य रेलवे के अंतर्गत कौन-सा मंडल शामिल है?",
+      "explanation": "भुसावल मंडल मध्य रेलवे के पाँच मंडलों में से एक है।",
+      "hint": "यह महाराष्ट्र का प्रमुख रेलवे जंक्शन है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "अहमदाबाद",
+        "वडोदरा",
+        "राजकोट",
+        "भुसावल"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "उत्तर रेलवे के अंतर्गत कौन-सा मंडल शामिल है?",
+      "explanation": "फिरोजपुर मंडल उत्तर रेलवे के मंडलों में शामिल है।",
+      "hint": "यह पंजाब का सीमावर्ती शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "फिरोजपुर",
+        "जयपुर",
+        "बिलासपुर",
+        "सलेम"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 41,
+      "type": "single_select",
+      "question": "पूर्व तट रेलवे के अंतर्गत कौन-सा मंडल है?",
+      "explanation": "खुर्दा रोड मंडल पूर्व तट रेलवे का प्रमुख मंडल है।",
+      "hint": "यह ओडिशा में भुवनेश्वर के निकट है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "गुंटकल",
+        "खुर्दा रोड",
+        "गोरखपुर",
+        "जोधपुर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "दक्षिण रेलवे के अंतर्गत कौन-सा मंडल शामिल है?",
+      "explanation": "पालक्काड मंडल दक्षिण रेलवे का हिस्सा है।",
+      "hint": "यह केरल में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "मैसूर",
+        "हुब्बल्ली",
+        "पालक्काड",
+        "गुंटूर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "दक्षिण मध्य रेलवे के अंतर्गत कौन-सा मंडल शामिल है?",
+      "explanation": "नांदेड़ मंडल दक्षिण मध्य रेलवे के मंडलों में से एक है।",
+      "hint": "यह महाराष्ट्र का धार्मिक शहर है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "अजमेर",
+        "मदुरै",
+        "आगरा",
+        "नांदेड़"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "उत्तर मध्य रेलवे के अंतर्गत कौन-सा मंडल शामिल है?",
+      "explanation": "आगरा मंडल उत्तर मध्य रेलवे के तीन मंडलों में से एक है।",
+      "hint": "यह ताजमहल के लिए प्रसिद्ध है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "आगरा",
+        "अंबाला",
+        "मालदा",
+        "गुंटकल"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "दक्षिण पूर्व रेलवे के अंतर्गत कौन-सा मंडल आता है?",
+      "explanation": "चक्रधरपुर मंडल दक्षिण पूर्व रेलवे के चार मंडलों में शामिल है।",
+      "hint": "यह झारखंड में स्थित है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "समस्तीपुर",
+        "चक्रधरपुर",
+        "बीकानेर",
+        "वाराणसी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "रेलवे ज़ोन और मंडल का सही प्रशासनिक क्रम क्या है?",
+      "explanation": "ज़ोन के अंतर्गत मंडल और मंडल के अंतर्गत स्टेशन आते हैं।",
+      "hint": "सबसे बड़ी इकाई पहले रखें।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "मंडल → ज़ोन → स्टेशन",
+        "स्टेशन → ज़ोन → मंडल",
+        "ज़ोन → मंडल → स्टेशन",
+        "स्टेशन → मंडल → ज़ोन"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "रेलवे ज़ोन बनाने का प्रमुख प्रशासनिक उद्देश्य क्या है?",
+      "explanation": "ज़ोन बड़े रेल नेटवर्क के प्रशासन और परिचालन को बेहतर बनाते हैं।",
+      "hint": "यह प्रबंधन के विकेंद्रीकरण से संबंधित है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "केवल टिकट बिक्री",
+        "केवल स्टेशन निर्माण",
+        "केवल ट्रेन निर्माण",
+        "प्रशासन और परिचालन का विकेंद्रीकरण"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "रेलवे मंडल के दैनिक प्रशासन का नेतृत्व सामान्यतः कौन करता है?",
+      "explanation": "मंडल रेल प्रबंधक मंडल के प्रशासन और परिचालन का नेतृत्व करता है।",
+      "hint": "इस अधिकारी का संक्षिप्त पदनाम DRM है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "मंडल रेल प्रबंधक",
+        "महाप्रबंधक",
+        "स्टेशन अधीक्षक",
+        "रेलवे बोर्ड सचिव"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 49,
+      "type": "single_select",
+      "question": "दक्षिण तट रेलवे किस अधिनियम की किस धारा के तहत गठित किया गया?",
+      "explanation": "4 मई 2026 की अधिसूचना में रेल अधिनियम, 1989 की धारा 3(4) का उपयोग किया गया।",
+      "hint": "अधिनियम 1989 का है और उपधारा 4 है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "रेल अधिनियम 1950 की धारा 5",
+        "रेल अधिनियम 1989 की धारा 3(4)",
+        "संविधान का अनुच्छेद 280",
+        "रेलवे बोर्ड नियम 2001"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "दक्षिण तट रेलवे किस तारीख से प्रभावी हुआ?",
+      "explanation": "दक्षिण तट रेलवे 1 जून 2026 से प्रभावी हुआ।",
+      "hint": "यह 2026 के जून महीने का पहला दिन था।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "1 अप्रैल 2026",
+        "4 मई 2026",
+        "1 जून 2026",
+        "15 अगस्त 2026"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 51,
+      "type": "single_select",
+      "question": "दक्षिण तट रेलवे के गठन के बाद भारतीय रेलवे में कुल कितने ज़ोन हुए?",
+      "explanation": "दक्षिण तट रेलवे के गठन के बाद कुल ज़ोन 18 हो गए।",
+      "hint": "नया ज़ोन 18वाँ है।",
+      "difficulty": "Medium",
+      "topic": "railway zones",
+      "reference": "",
+      "options": [
+        "16",
+        "17",
+        "19",
+        "18"
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-17T02:02:00Z"
+}
