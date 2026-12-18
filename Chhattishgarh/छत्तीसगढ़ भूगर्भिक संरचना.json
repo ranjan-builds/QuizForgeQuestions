@@ -1,0 +1,882 @@
+{
+  "id": "quiz_cg92m4n8_k3p7r",
+  "title": "छत्तीसगढ़ भूगर्भिक संरचना",
+  "subject": "छत्तीसगढ़ भूगोल",
+  "topic": "Chhattisgarh bhugarbhik sanrachana",
+  "difficulty": "Easy",
+  "language": "Hindi",
+  "config": {
+    "subject": "छत्तीसगढ़ भूगोल",
+    "customSubject": "",
+    "topic": "Chhattisgarh bhugarbhik sanrachana",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 50,
+    "difficulty": "Easy",
+    "format": "single_select",
+    "timerMinutes": 17,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की भूगर्भिक संरचना (Geological structure) में सबसे प्राचीन शैल समूह कौन-सा है?",
+      "explanation": "आर्कियन शैल समूह (Archaean group) छत्तीसगढ़ की सबसे प्राचीन चट्टानें हैं। ये राज्य के लगभग आधे भाग में विस्तृत हैं।",
+      "hint": "ये चट्टानें जीवाश्म रहित और अत्यंत पुरानी होती हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "आर्कियन शैल समूह",
+        "गोंडवाना शैल समूह",
+        "दक्कन ट्रैप",
+        "विंध्यन शैल समूह"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में आर्कियन शैल समूह (Archaean rocks) का लगभग कितना प्रतिशत विस्तार पाया जाता है?",
+      "explanation": "आर्कियन शैल समूह छत्तीसगढ़ के लगभग 50 प्रतिशत भाग में फैला हुआ है। यह राज्य का सबसे बड़ा भूगर्भिक हिस्सा है।",
+      "hint": "यह कुल क्षेत्रफल का लगभग आधा भाग है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "लगभग 25%",
+        "लगभग 50%",
+        "लगभग 17%",
+        "लगभग 6%"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "कड़प्पा शैल समूह (Cuddapah rocks) मुख्य रूप से किस क्षेत्र में विस्तृत है?",
+      "explanation": "कड़प्पा शैल समूह महानदी बेसिन के तश्तरीनुमा मैदान में प्रमुख रूप से पाया जाता है। यह क्षेत्र छत्तीसगढ़ की कृषि और खनिज दृष्टि से महत्वपूर्ण है।",
+      "hint": "यह राज्य की प्रमुख नदी के बेसिन से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "बस्तर पठार",
+        "सरगुजा पाट",
+        "महानदी बेसिन",
+        "मैकल श्रेणी"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "कड़प्पा शैल समूह (Cuddapah group) मुख्यतः किस खनिज के लिए प्रसिद्ध है?",
+      "explanation": "कड़प्पा शैल समूह चूना पत्थर (Limestone) और डोलोमाइट के भंडारों के लिए जाना जाता है। सीमेंट उद्योग के लिए यह अत्यंत महत्वपूर्ण है।",
+      "hint": "इसका उपयोग सीमेंट निर्माण में बड़े पैमाने पर होता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कोयला",
+        "बॉक्साइट",
+        "सोना",
+        "चूना पत्थर"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "गोंडवाना शैल समूह (Gondwana rocks) छत्तीसगढ़ में किस खनिज के लिए सर्वाधिक प्रसिद्ध है?",
+      "explanation": "गोंडवाना शैल समूह कोयला (Coal) भंडारों के लिए प्रसिद्ध है। यह उत्तरी और पूर्वी बघेलखंड क्षेत्र में पाया जाता है।",
+      "hint": "ताप विद्युत संयंत्रों का मुख्य ईंधन इसी तंत्र में मिलता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कोयला",
+        "हीरा",
+        "अभ्रक",
+        "जिप्सम"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में गोंडवाना शैल समूह (Gondwana group) का लगभग कितना विस्तार माना जाता है?",
+      "explanation": "गोंडवाना शैल समूह राज्य के लगभग 17 प्रतिशत क्षेत्र में विस्तृत है। यह मुख्यतः उत्तरी छत्तीसगढ़ में मिलता है।",
+      "hint": "यह कड़प्पा से कम लेकिन धारवाड़ से अधिक है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "लगभग 5%",
+        "लगभग 17%",
+        "लगभग 50%",
+        "लगभग 1%"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "धारवाड़ शैल समूह (Dharwar rocks) किस प्रकार के खनिजों के लिए प्रसिद्ध है?",
+      "explanation": "धारवाड़ शैल समूह धात्विक खनिजों, विशेषकर लौह अयस्क (Iron ore) के लिए प्रसिद्ध है। बैलाडीला और रावघाट इसके प्रमुख उदाहरण हैं।",
+      "hint": "भिलाई इस्पात संयंत्र को कच्चा माल इसी वर्ग से मिलता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "खनिज तेल",
+        "प्राकृतिक गैस",
+        "लौह अयस्क",
+        "नमक"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "दक्कन ट्रैप (Deccan Trap) का निर्माण मुख्यतः किस प्रकार की गतिविधि से हुआ है?",
+      "explanation": "दक्कन ट्रैप बेसाल्ट लावा के प्रवाह और शीतलन से निर्मित हुआ है। यह छत्तीसगढ़ के पाट प्रदेशों और मैकल क्षेत्र में मिलता है।",
+      "hint": "यह ज्वालामुखीय प्रक्रिया से जुड़ा शब्द है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "हिमानी निक्षेप",
+        "नदी डेल्टा",
+        "प्रवाल भित्ति",
+        "बेसाल्ट लावा"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "दक्कन ट्रैप (Deccan Trap) से छत्तीसगढ़ में मुख्यतः कौन-सा खनिज संबद्ध है?",
+      "explanation": "दक्कन ट्रैप और लेटराइट आवरण से बॉक्साइट (Bauxite) का संबंध है। जशपुर-सामरी पाट इसके प्रमुख क्षेत्रों में है।",
+      "hint": "यह एल्युमिनियम का मुख्य अयस्क है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "बॉक्साइट",
+        "कोयला",
+        "चूना पत्थर",
+        "मैंगनीज"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में सबसे कम विस्तार किस शैल समूह का पाया जाता है?",
+      "explanation": "विंध्यन शैल समूह (Vindhyan group) का छत्तीसगढ़ में विस्तार अत्यंत सीमित (1% से भी कम) है। यह मुख्यतः भवन निर्माण सामग्री से जुड़ा है।",
+      "hint": "यह शैल समूह राज्य के मानचित्र पर नगण्य रूप में दिखता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "आर्कियन",
+        "विंध्यन",
+        "कड़प्पा",
+        "गोंडवाना"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "आर्कियन शैल समूह की प्रमुख चट्टानों में कौन शामिल नहीं है?",
+      "explanation": "ग्रेनाइट, नीस और शिष्ट आर्कियन शैल समूह की प्रमुख चट्टानें हैं, जबकि कोयला गोंडवाना तंत्र से जुड़ा है।",
+      "hint": "इनमें से एक जीवाश्म ईंधन है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "ग्रेनाइट",
+        "नीस",
+        "कोयला",
+        "शिष्ट"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में कड़प्पा शैल समूह का लगभग कितना प्रतिशत विस्तार है?",
+      "explanation": "कड़प्पा शैल समूह छत्तीसगढ़ के लगभग 25–30 प्रतिशत क्षेत्र में फैला है। इसे छत्तीसगढ़ बेसिन की पहचान भी माना जाता है।",
+      "hint": "यह आर्कियन के बाद दूसरा सबसे बड़ा समूह है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "लगभग 5%",
+        "लगभग 10%",
+        "लगभग 15%",
+        "लगभग 25–30%"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में गोंडवाना शैल समूह मुख्य रूप से किस दिशा में पाया जाता है?",
+      "explanation": "गोंडवाना शैल समूह उत्तरी और पूर्वी बघेलखंड क्षेत्र में प्रमुख रूप से विस्तृत है।",
+      "hint": "सरगुजा संभाग का अधिकांश भाग इसी दिशा में आता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "उत्तरी और पूर्वी भाग",
+        "केवल दक्षिण-पश्चिम भाग",
+        "केवल मध्य मैदानी भाग",
+        "केवल तटीय भाग"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "बैलाडीला की पहाड़ियां किस शैल समूह से संबंधित हैं?",
+      "explanation": "बैलाडीला धारवाड़ शैल समूह से जुड़ी उच्च श्रेणी का लौह अयस्क क्षेत्र है।",
+      "hint": "यह दंतेवाड़ा जिले में स्थित है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "गोंडवाना",
+        "धारवाड़",
+        "विंध्यन",
+        "दक्कन ट्रैप"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "दक्कन ट्रैप की चट्टानों के अपक्षय से सामान्यतः किस प्रकार की मिट्टी बनती है?",
+      "explanation": "बेसाल्ट लावा निर्मित दक्कन ट्रैप के अपक्षय से काली मिट्टी का निर्माण होता है।",
+      "hint": "इसे रेगुर मिट्टी भी कहा जाता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "लाल-पीली मिट्टी",
+        "बलुई मिट्टी",
+        "काली मिट्टी",
+        "जलोढ़ मिट्टी"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की भूगर्भिक संरचना में 'चिल्फी' और 'सोनाखान' किससे संबंधित हैं?",
+      "explanation": "चिल्फी और सोनाखान श्रृंखलाएं धारवाड़ शैल समूह की उप-श्रृंखलाओं के रूप में जानी जाती हैं।",
+      "hint": "ये खनिज संपन्न प्राचीन रूपांतरित शैल क्रम हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "गोंडवाना क्रम",
+        "दक्कन ट्रैप",
+        "विंध्यन क्रम",
+        "धारवाड़ शैल समूह"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "डोलोमाइट (Dolomite) छत्तीसगढ़ में मुख्यतः किस शैल समूह से जुड़ा है?",
+      "explanation": "डोलोमाइट और चूना पत्थर कड़प्पा शैल समूह की प्रमुख विशेषताएं हैं।",
+      "hint": "यह महानदी बेसिन में प्रचुर मात्रा में मिलता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कड़प्पा शैल समूह",
+        "दक्कन ट्रैप",
+        "गोंडवाना समूह",
+        "नवीन जलोढ़"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "आर्कियन शैल समूह में जीवाश्म (Fossils) क्यों नहीं मिलते?",
+      "explanation": "आर्कियन चट्टानें अत्यंत प्राचीन और अत्यधिक तापीय-दाब रूपांतरित हैं, इसलिए उनमें जीवाश्म संरक्षित नहीं रहते।",
+      "hint": "इनका निर्माण जीवन के प्रारंभिक चरण से भी पहले हुआ था।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "क्योंकि वे समुद्री तल पर बनी हैं",
+        "क्योंकि वे अत्यंत प्राचीन और रूपांतरित हैं",
+        "क्योंकि वे केवल रेत से बनी हैं",
+        "क्योंकि वे हिमनदों से बनी हैं"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "जशपुर-सामरी पाट क्षेत्र मुख्यतः किस भूगर्भिक संरचना से जुड़ा है?",
+      "explanation": "जशपुर-सामरी पाट क्षेत्र दक्कन ट्रैप और बॉक्साइट युक्त लेटराइट संरचना से जुड़ा है।",
+      "hint": "यह उत्तरी छत्तीसगढ़ का पठारी हिस्सा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "गोंडवाना कोयला क्षेत्र",
+        "कड़प्पा बेसिन",
+        "दक्कन ट्रैप / पाट क्षेत्र",
+        "विंध्यन पट्टी"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "रावघाट क्षेत्र किस खनिज के लिए जाना जाता है?",
+      "explanation": "रावघाट लौह अयस्क का प्रमुख क्षेत्र है, जो धारवाड़ शैल समूह से संबंधित है।",
+      "hint": "यह कांकेर जिले के अंतर्गत आता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "चूना पत्थर",
+        "कोयला",
+        "बॉक्साइट",
+        "लौह अयस्क"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में धारवाड़ शैल समूह का अनुमानित विस्तार कितना है?",
+      "explanation": "धारवाड़ शैल समूह छत्तीसगढ़ के लगभग 6–8 प्रतिशत भाग में विस्तृत है।",
+      "hint": "यह गोंडवाना से कम और विंध्यन से अधिक है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "लगभग 6–8%",
+        "लगभग 50%",
+        "लगभग 30%",
+        "लगभग 20%"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में दक्कन ट्रैप का अनुमानित विस्तार कितना है?",
+      "explanation": "दक्कन ट्रैप का विस्तार राज्य में लगभग 4–5 प्रतिशत के आसपास माना जाता है।",
+      "hint": "यह धारवाड़ से थोड़ा कम है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "लगभग 25%",
+        "लगभग 4–5%",
+        "लगभग 40%",
+        "लगभग 18%"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "विंध्यन शैल समूह मुख्य रूप से किस उपयोग से जुड़ा है?",
+      "explanation": "विंध्यन शैल समूह का सीमित विस्तार भवन निर्माण पत्थरों और आंशिक खनिज पैच से जुड़ा है।",
+      "hint": "यह संरचनात्मक पत्थरों के लिए जानी जाती है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कोयला खनन",
+        "सोना शोधन",
+        "भवन निर्माण पत्थर",
+        "यूरेनियम उत्पादन"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "बस्तर और सरगुजा के आधार भागों में किस शैल समूह की प्रधानता है?",
+      "explanation": "बस्तर और सरगुजा के आधार क्षेत्रों में आर्कियन शैल समूह की प्रधानता पाई जाती है।",
+      "hint": "यह सबसे पुरानी चट्टानों का समूह है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "विंध्यन",
+        "दक्कन ट्रैप",
+        "गोंडवाना",
+        "आर्कियन"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के 'तश्तरीनुमा मैदान' (Saucer-shaped plain) की भूगर्भिक पहचान क्या है?",
+      "explanation": "महानदी बेसिन का तश्तरीनुमा मैदान मुख्यतः कड़प्पा शैल समूह से निर्मित है।",
+      "hint": "इसे छत्तीसगढ़ का धान का कटोरा भी कहा जाता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कड़प्पा शैल समूह",
+        "गोंडवाना शैल समूह",
+        "दक्कन ट्रैप",
+        "विंध्यन शैल समूह"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "गोंडवाना शैल समूह को भारत में किसके लिए जाना जाता है?",
+      "explanation": "गोंडवाना क्रम भारत में कोयला निक्षेपों के लिए विश्वविख्यात है।",
+      "hint": "कोरबा और हसदेव घाटी इसी से जुड़े हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "हीरा",
+        "कोयला",
+        "तांबा",
+        "चांदी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "मैकल श्रेणी के समीपवर्ती क्षेत्रों में किसका प्रभाव देखा जाता है?",
+      "explanation": "मैकल श्रेणी के क्षेत्र में दक्कन ट्रैप और बॉक्साइट/काली मिट्टी का प्रभाव मिलता है।",
+      "hint": "यह कवर्धा-पेंड्रा की ओर फैला पर्वतीय क्षेत्र है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कोयला बेसिन",
+        "डेल्टाई जलोढ़",
+        "दक्कन ट्रैप",
+        "तटीय रेत"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "भूगर्भिक संरचना का अध्ययन क्यों आवश्यक है?",
+      "explanation": "भूगर्भिक संरचना से खनिज संसाधनों, जलभृतों और स्थलाकृति के विकास की समझ मिलती है।",
+      "hint": "यह खनन और भूगोल दोनों से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "केवल भाषा सीखने के लिए",
+        "केवल मौसम पूर्वानुमान के लिए",
+        "केवल खेल नियमों के लिए",
+        "खनिज वितरण और स्थलाकृति समझने के लिए"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा शैल समूह छत्तीसगढ़ में सबसे अधिक क्षेत्रफल घेरता है?",
+      "explanation": "आर्कियन शैल समूह (~50%) छत्तीसगढ़ में सबसे अधिक क्षेत्रफल घेरता है।",
+      "hint": "यह राज्य की सबसे प्राचीन चट्टानें हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "आर्कियन शैल समूह",
+        "कड़प्पा शैल समूह",
+        "गोंडवाना शैल समूह",
+        "धारवाड़ शैल समूह"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "सीमेंट उद्योग के लिए आवश्यक कच्चा माल छत्तीसगढ़ में मुख्यतः किस तंत्र में मिलता है?",
+      "explanation": "कड़प्पा शैल समूह में पाया जाने वाला चूना पत्थर सीमेंट उद्योग की मुख्य आवश्यकता है।",
+      "hint": "बलौदाबाजार-भाटापारा व रायपुर बेल्ट इसी से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "गोंडवाना",
+        "कड़प्पा",
+        "दक्कन ट्रैप",
+        "विंध्यन"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "लौह अयस्क (Iron ore) के लिए प्रसिद्ध धारवाड़ शैल समूह किस श्रेणी में आता है?",
+      "explanation": "धारवाड़ शैल समूह धात्विक खनिज संपन्न प्राचीन रूपांतरित शैल समूह है।",
+      "hint": "यह अधात्विक नहीं बल्कि धात्विक है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "अवसादी ईंधन समूह",
+        "तटीय निक्षेप",
+        "धात्विक खनिज संबद्ध समूह",
+        "हिमानी समूह"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की भूगर्भिक संरचना में 'नीस' (Gneiss) किस प्रकार की चट्टान है?",
+      "explanation": "नीस आर्कियन शैल समूह की प्रमुख रूपांतरित चट्टान है।",
+      "hint": "यह ग्रेनाइट से जुड़ी प्राचीन चट्टान है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कोयला युक्त चट्टान",
+        "ज्वालामुखी राख",
+        "नवीन बालू",
+        "रूपांतरित/आग्नेय आधार चट्टान"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "कोयला भंडारों की दृष्टि से छत्तीसगढ़ का कौन-सा तंत्र सबसे महत्वपूर्ण है?",
+      "explanation": "गोंडवाना शैल समूह छत्तीसगढ़ के कोयला भंडारों का मुख्य आधार है।",
+      "hint": "यह उत्तरी क्षेत्र में पाया जाता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "गोंडवाना शैल समूह",
+        "दक्कन ट्रैप",
+        "कड़प्पा शैल समूह",
+        "विंध्यन शैल समूह"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "आर्कियन और कड़प्पा के बीच विस्तार की दृष्टि से सही क्रम क्या है?",
+      "explanation": "छत्तीसगढ़ में आर्कियन (~50%) का विस्तार कड़प्पा (~25–30%) से अधिक है।",
+      "hint": "पहला नाम सबसे बड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कड़प्पा > आर्कियन",
+        "आर्कियन > कड़प्पा",
+        "गोंडवाना > आर्कियन",
+        "दक्कन > कड़प्पा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "बस्तर के लौह अयस्क क्षेत्रों का संबंध सामान्यतः किस समूह से होता है?",
+      "explanation": "बस्तर के लौह अयस्क निक्षेप धारवाड़ शैल समूह से संबद्ध माने जाते हैं।",
+      "hint": "यह धात्विक खनिजों का समूह है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "विंध्यन",
+        "गोंडवाना",
+        "धारवाड़",
+        "जलोढ़"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में पाट प्रदेशों (जैसे सामरी पाट) में किसका संचय पाया जाता है?",
+      "explanation": "पाट प्रदेशों में बॉक्साइट और लेटराइट का संचय पाया जाता है।",
+      "hint": "यह एल्युमिनियम से जुड़ा खनिज है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "हीरा",
+        "जिप्सम",
+        "सेंधा नमक",
+        "बॉक्साइट"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "निम्नलिखित में से किस शैल समूह को 'छत्तीसगढ़ तंत्र' के संदर्भ में भी पढ़ा जाता है?",
+      "explanation": "कड़प्पा शैल समूह को छत्तीसगढ़ बेसिन की प्रमुख अवसादी संरचना के रूप में पढ़ा जाता है।",
+      "hint": "यह चूना पत्थर और डोलोमाइट से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कड़प्पा शैल समूह",
+        "दक्कन ट्रैप",
+        "विंध्यन शैल समूह",
+        "नवीन जलोढ़"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "गोंडवाना शैल समूह का निर्माण मुख्यतः किस प्रकार की चट्टानों से हुआ है?",
+      "explanation": "गोंडवाना शैल समूह मुख्यतः अवसादी चट्टानों से बना है, जिनमें कोयले की परतें मिलती हैं।",
+      "hint": "वनस्पतियों के दबने से इनमें कोयला बना।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "आग्नेय लावा चट्टानें",
+        "अवसादी चट्टानें",
+        "प्रवाल चट्टानें",
+        "हिमानी चट्टानें"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "दक्कन ट्रैप की प्रमुख चट्टान कौन-सी है?",
+      "explanation": "बेसाल्ट दक्कन ट्रैप की प्रमुख ज्वालामुखीय चट्टान है।",
+      "hint": "यह गहरे रंग की लावा चट्टान है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "चॉक",
+        "संगमरमर",
+        "बेसाल्ट",
+        "बलुआ पत्थर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में किस शैल समूह का विस्तार '1% से भी कम' बताया जाता है?",
+      "explanation": "विंध्यन शैल समूह का विस्तार छत्तीसगढ़ में अत्यंत सीमित (1% से कम) है।",
+      "hint": "यह सूची का सबसे छोटा हिस्सा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "आर्कियन",
+        "कड़प्पा",
+        "गोंडवाना",
+        "विंध्यन"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 41,
+      "type": "single_select",
+      "question": "आर्कियन शैल समूह की पहचान किस गुण से होती है?",
+      "explanation": "यह सबसे प्राचीन, जीवाश्महीन और व्यापक आधारभूत शैल समूह है।",
+      "hint": "इसमें जीवाश्म नहीं मिलते।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "अत्यंत प्राचीन व जीवाश्महीन",
+        "नवीनतम जलोढ़ मिट्टी",
+        "केवल समुद्री सीपियां",
+        "केवल कोयला परतें"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के मध्य भाग में किस शैल समूह का प्रमुख विस्तार है?",
+      "explanation": "छत्तीसगढ़ के मध्य मैदानी (महानदी बेसिन) भाग में कड़प्पा शैल समूह प्रमुख है।",
+      "hint": "यह चूना पत्थर के लिए जाना जाता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "दक्कन ट्रैप",
+        "कड़प्पा",
+        "विंध्यन",
+        "हिमालयी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "लौह अयस्क और धात्विक खनिजों के संदर्भ में कौन-सा विकल्प सही है?",
+      "explanation": "धारवाड़ शैल समूह धात्विक खनिजों और लौह अयस्क से संबद्ध है।",
+      "hint": "बैलाडीला इसी से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "गोंडवाना — लौह अयस्क",
+        "विंध्यन — कोयला",
+        "धारवाड़ — लौह अयस्क",
+        "दक्कन — चूना पत्थर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में कोयला आधारित ताप विद्युत केंद्रों के लिए कौन-सा तंत्र आधार है?",
+      "explanation": "गोंडवाना शैल समूह के कोयला भंडार ताप विद्युत केंद्रों का आधार हैं।",
+      "hint": "यह उत्तरी-पूर्वी हिस्से में मिलता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "कड़प्पा तंत्र",
+        "विंध्यन तंत्र",
+        "दक्कन ट्रैप",
+        "गोंडवाना तंत्र"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ की भूगर्भिक संरचना में 'शिष्ट' (Schist) किससे संबंधित है?",
+      "explanation": "शिष्ट आर्कियन शैल समूह की रूपांतरित चट्टानों में गिना जाता है।",
+      "hint": "यह प्राचीन आधार चट्टानों का हिस्सा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "आर्कियन शैल समूह",
+        "गोंडवाना समूह",
+        "दक्कन ट्रैप",
+        "नवीन जलोढ़"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "डोलोमाइट और चूना पत्थर का संयुक्त संदर्भ किस समूह से मिलता है?",
+      "explanation": "कड़प्पा शैल समूह में चूना पत्थर और डोलोमाइट दोनों पाए जाते हैं।",
+      "hint": "यह महानदी बेसिन में प्रमुख है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "गोंडवाना",
+        "कड़प्पा",
+        "दक्कन",
+        "विंध्यन"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "निम्नलिखित में से किस क्षेत्र में बॉक्साइट की उपस्थिति पाई जाती है?",
+      "explanation": "जशपुर-सामरी पाट क्षेत्र में बॉक्साइट पाया जाता है।",
+      "hint": "यह उत्तर-पूर्वी पाट प्रदेश है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "महानदी डेल्टा",
+        "मैकल व जशपुर-सामरी पाट",
+        "दंतेवाड़ा मैदान",
+        "रायपुर शहर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में शैल समूहों के अध्ययन से किस उद्योग को सीधा लाभ मिलता है?",
+      "explanation": "खनिज आधारित शैल समूहों की जानकारी से सीमेंट, इस्पात और ऊर्जा उद्योगों को लाभ मिलता है।",
+      "hint": "चूना पत्थर, कोयला और लौह अयस्क प्रमुख हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "केवल वस्त्र उद्योग",
+        "सीमेंट, इस्पात और ऊर्जा उद्योग",
+        "केवल मत्स्य पालन",
+        "केवल पर्यटन"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 49,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ के किस भाग में कोयले की खदानें अधिकतर पाई जाती हैं?",
+      "explanation": "गोंडवाना शैल समूह के कारण उत्तरी और मध्य-पूर्वी कोयला पट्टियों में खदानें अधिक हैं।",
+      "hint": "सरगुजा व कोरबा क्षेत्र इसके उदाहरण हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "उत्तरी व मध्य-पूर्वी क्षेत्र",
+        "सुदूर पश्चिमी सीमा",
+        "दक्षिणी तटीय क्षेत्र",
+        "केवल रायपुर बेसिन"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "भूगर्भिक संरचना के अनुसार 'काली मिट्टी' किससे जुड़ी है?",
+      "explanation": "दक्कन ट्रैप की बेसाल्ट चट्टानों के अपक्षय से काली मिट्टी बनती है।",
+      "hint": "यह लावा निर्मित चट्टानों से जुड़ी है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh bhugarbhik sanrachana",
+      "reference": "",
+      "options": [
+        "विंध्यन बालू",
+        "दक्कन ट्रैप (बेसाल्ट)",
+        "गोंडवाना कोयला",
+        "आर्कियन ग्रेनाइट"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-18T17:00:00Z"
+}
