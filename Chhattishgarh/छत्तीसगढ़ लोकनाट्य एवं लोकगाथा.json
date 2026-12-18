@@ -1,0 +1,542 @@
+{
+  "id": "quiz_cg84k9m2_x7q2p",
+  "title": "छत्तीसगढ़ लोकनाट्य एवं लोकगाथा",
+  "subject": "छत्तीसगढ़ सामान्य ज्ञान",
+  "topic": "Chhattisgarh loknatya & lokgatha",
+  "difficulty": "Easy",
+  "language": "Hindi",
+  "config": {
+    "subject": "छत्तीसगढ़ सामान्य ज्ञान",
+    "customSubject": "",
+    "topic": "Chhattisgarh loknatya & lokgatha",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 30,
+    "difficulty": "Easy",
+    "format": "single_select",
+    "timerMinutes": 10,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ का सबसे लोकप्रिय खुला मंच लोकनाट्य (Folk theatre) कौन-सा है?",
+      "explanation": "नाचा (Nacha) छत्तीसगढ़ का सर्वाधिक लोकप्रिय और पारंपरिक लोकनाट्य है, जिसका मंचन खुले मंच पर किया जाता है।",
+      "hint": "इसके पात्रों में जोकर और परी प्रमुख होते हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "नाचा",
+        "भतरा नाट",
+        "रहस",
+        "खंभ स्वांग"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "नाचा (Nacha) लोकनाट्य के जनक या भीष्म पितामह किसे माना जाता है?",
+      "explanation": "दाऊ दुलार सिंह मंदराजी को छत्तीसगढ़ में नाचा लोकनाट्य का जनक माना जाता है।",
+      "hint": "इनका संबंध राजनांदगांव जिले के रवेली से रहा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "हबीब तनवीर",
+        "दाऊ दुलार सिंह मंदराजी",
+        "झाड़ूराम देवांगन",
+        "खुमान साव"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "पंडवानी (Pandwani) लोकगाथा मुख्य रूप से किस महाकाव्य की कथा पर आधारित है?",
+      "explanation": "पंडवानी में महाभारत के पांडवों, विशेषकर महाबली भीम के पराक्रम की कथा गाई जाती है।",
+      "hint": "यह कौरवों और पांडवों से जुड़ा भारतीय महाकाव्य है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "रामायण",
+        "रामचरितमानस",
+        "महाभारत",
+        "भागवत पुराण"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "तीजनबाई (Teejan Bai) किस लोकगाथा के गायन के लिए विश्व प्रसिद्ध हैं?",
+      "explanation": "तीजनबाई पंडवानी गायन की कापालिक शैली की सबसे प्रसिद्ध कलाकार हैं।",
+      "hint": "इन्हें पद्म विभूषण से भी सम्मानित किया जा चुका है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "भरथरी",
+        "चंदैनी",
+        "ढोला-मारू",
+        "पंडवानी"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "भरथरी (Bharthari) लोकगाथा किसकी कथा से जुड़ी है?",
+      "explanation": "भरथरी गायन में राजा भरथरी और रानी पिंगला की कथा तथा वैराग्य का वर्णन मिलता है।",
+      "hint": "यह वियोग और संन्यास की मार्मिक गाथा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "राजा भरथरी और रानी पिंगला",
+        "लोरिक और चंदा",
+        "नल और दमयंती",
+        "राम और सीता"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "भरथरी गायन के लिए सर्वाधिक विख्यात लोकगायिका कौन हैं?",
+      "explanation": "सुरुजबाई खांडे भरथरी गायन को लोकप्रिय बनाने वाली प्रमुख गायिका हैं।",
+      "hint": "इनका नाम छत्तीसगढ़ के लोकसंगीत में सम्मान के साथ लिया जाता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "उषा बारले",
+        "सुरुजबाई खांडे",
+        "शांतिबाई चेलक",
+        "रेखा देवार"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "चंदैनी (Chandaini) लोकगाथा किसकी प्रेम कहानी पर आधारित है?",
+      "explanation": "चंदैनी लोरिक और चंदा की प्रसिद्ध प्रेम एवं वीरता गाथा है।",
+      "hint": "इसे लोरिकायन परंपरा से भी जोड़ा जाता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "राजा मोरध्वज और रानी",
+        "दुष्यंत और शकुंतला",
+        "लोरिक और चंदा",
+        "सत्यवान और सावित्री"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "बस्तर क्षेत्र का प्रसिद्ध लोकनाट्य भतरा नाट (Bhatra Nat) किस समुदाय से जुड़ा है?",
+      "explanation": "भतरा नाट बस्तर की भतरा जनजाति द्वारा प्रस्तुत किया जाने वाला पारंपरिक लोकनाट्य है।",
+      "hint": "इसका नाम एक जनजातीय समुदाय के नाम पर पड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "कोरकू जनजाति",
+        "कंवर जनजाति",
+        "बैगा जनजाति",
+        "भतरा जनजाति"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "भतरा नाट (Bhatra Nat) को किस अन्य नाम से भी जाना जाता है?",
+      "explanation": "उड़िया संस्कृति के प्रभाव के कारण भतरा नाट को उड़िया नाट भी कहा जाता है।",
+      "hint": "यह नाम पड़ोसी राज्य की भाषा से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "उड़िया नाट",
+        "मराठी नाट",
+        "गोंडी नाट",
+        "भोजपुरी नाट"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "खंभ स्वांग (Khamb Swang) लोकनाट्य किस जनजाति से संबंधित है?",
+      "explanation": "खंभ स्वांग कोरकू जनजाति द्वारा मेघनाद खंभ के चारों ओर किया जाने वाला लोकनाट्य है।",
+      "hint": "यह स्वांग मेघनाद की स्मृति में आयोजित होता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "हल्बा",
+        "कोरकू",
+        "उरांव",
+        "कोल"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "रहस (Rahas) लोकनाट्य मुख्य रूप से किस देवता की लीलाओं पर आधारित है?",
+      "explanation": "रहस भगवान श्रीकृष्ण की रासलीला और जीवन लीलाओं पर आधारित भक्तिमय लोकनाट्य है।",
+      "hint": "इसका आयोजन राधा-कृष्ण की कथाओं से जुड़ा होता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "भगवान शिव",
+        "भगवान गणेश",
+        "भगवान श्रीकृष्ण",
+        "हनुमान जी"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "बांस गीत (Bans Geet) परंपरा मुख्य रूप से किस समुदाय से जुड़ी है?",
+      "explanation": "बांस गीत राउत या यादव समुदाय की विशिष्ट लोकगाथा गायन परंपरा है।",
+      "hint": "यह पशुपालक समुदाय से जुड़ा गायन है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "लोहार समुदाय",
+        "कुम्हार समुदाय",
+        "तेली समुदाय",
+        "राउत या यादव समुदाय"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "पंडवानी गायन में मुख्य गायक के साथ हुंकारा भरने वाले सहयोगी को क्या कहते हैं?",
+      "explanation": "पंडवानी में मुख्य कथावाचक के साथ संवाद और हुंकारा भरने वाले पात्र को रागी कहा जाता है।",
+      "hint": "यह शब्द राग या संगीत से मिलता-जुलता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "रागी",
+        "विदूषक",
+        "सूत्रधार",
+        "नट"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "पंडवानी की वेदमती शैली (Vedmati style) में कलाकार प्रायः किस मुद्रा में गाते हैं?",
+      "explanation": "वेदमती शैली में कलाकार बैठकर शांत और शास्त्रीय ढंग से पंडवानी की कथा प्रस्तुत करते हैं।",
+      "hint": "यह शैली कापालिक शैली के खड़े होकर अभिनय करने से भिन्न है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "दौड़ते हुए",
+        "बैठकर",
+        "घुटनों के बल चलकर",
+        "मंच के पीछे छिपकर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "पंडवानी की वेदमती शैली के प्रमुख कलाकारों में किसका नाम आता है?",
+      "explanation": "झाड़ूराम देवांगन पंडवानी की वेदमती शैली के प्रमुख और सम्मानित साधकों में गिने जाते हैं।",
+      "hint": "इन्हें पंडवानी के पितामह के रूप में भी याद किया जाता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "दाऊ मंदराजी",
+        "मदन निषाद",
+        "झाड़ूराम देवांगन",
+        "नकुल यादव"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "ढोला-मारू (Dhola-Maru) मूलतः किस क्षेत्र की प्रेमगाथा मानी जाती है, जो छत्तीसगढ़ में भी गाई जाती है?",
+      "explanation": "ढोला-मारू मूलतः राजस्थान की प्रसिद्ध प्रेमगाथा है, जिसे छत्तीसगढ़ी परिवेश में ढोलागीत के रूप में गाया जाता है।",
+      "hint": "यह मरुस्थलीय भारतीय राज्य से जुड़ी कथा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "गुजरात",
+        "पंजाब",
+        "बिहार",
+        "राजस्थान"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "नाचा लोकनाट्य में हास्य और व्यंग्य के माध्यम से दर्शकों को जोड़ने वाला पात्र कौन होता है?",
+      "explanation": "जोकर या विदूषक नाचा का केंद्रीय हास्य पात्र होता है, जो सामाजिक व्यंग्य भी प्रस्तुत करता है।",
+      "hint": "सर्कस और लोकनाट्य दोनों में यह हंसाने का काम करता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "जोकर",
+        "राजा",
+        "सेनापति",
+        "पुरोहित"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "नाचा में स्त्री वेश धारण कर गीत-नृत्य प्रस्तुत करने वाले पात्र को क्या कहा जाता है?",
+      "explanation": "नाचा में स्त्री पात्र के रूप में नृत्य-गायन करने वाले कलाकार को परी कहा जाता है।",
+      "hint": "यह शब्द लोककथाओं की उड़ने वाली पात्र से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "गौरा",
+        "परी",
+        "सखी",
+        "रानी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "चंदैनी गायन में सामान्यतः किन वाद्ययंत्रों का प्रयोग किया जाता है?",
+      "explanation": "चंदैनी लोकगाथा के गायन में टिमकी और ढोलक जैसे लोकवाद्य प्रमुख रूप से बजते हैं।",
+      "hint": "इनमें से एक छोटा तालवाद्य है जिसे टिमकी कहते हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "सितार और सरोद",
+        "बांसुरी और शहनाई",
+        "टिमकी और ढोलक",
+        "हारमोनियम और वायलिन"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "पंडवानी गायन के दौरान कथावाचक के हाथ में प्रायः कौन-सा वाद्ययंत्र देखा जाता है?",
+      "explanation": "पंडवानी में तंबूरा या एकतारा मुख्य वाद्ययंत्र है, जिसे कलाकार कथा के साथ बजाते हैं।",
+      "hint": "यह एक तार वाला पारंपरिक वाद्य है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "नगाड़ा",
+        "मृदंग",
+        "डमरू",
+        "तंबूरा"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "भतरा नाट (Bhatra Nat) की विशेषता के संबंध में कौन-सा कथन सही है?",
+      "explanation": "भतरा नाट में केवल पुरुष कलाकार भाग लेते हैं और स्त्री पात्रों की भूमिका भी पुरुष ही निभाते हैं।",
+      "hint": "यह पारंपरिक नियम से जुड़ा प्रश्न है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "इसमें केवल पुरुष कलाकार भाग लेते हैं",
+        "इसमें केवल बच्चे अभिनय करते हैं",
+        "यह केवल मंदिर के भीतर होता है",
+        "इसमें कोई संवाद नहीं होता"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "मुड़िया जनजाति का शिकार प्रधान लोकनाट्य कौन-सा है?",
+      "explanation": "माओपाटा मुड़िया जनजाति का शिकार पर आधारित पारंपरिक लोकनाट्य और नृत्य है।",
+      "hint": "इसमें गौर या जंगली भैंसे के शिकार का दृश्य दिखाया जाता है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "रहस",
+        "माओपाटा",
+        "नाचा",
+        "ददरिया"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "खंभ स्वांग (Khamb Swang) में किस खंभे की स्मृति में नाट्य प्रस्तुत किया जाता है?",
+      "explanation": "कोरकू जनजाति मेघनाद खंभ स्थापित कर उसकी स्मृति में खंभ स्वांग करती है।",
+      "hint": "यह रावण के पुत्र के नाम से जुड़ा खंभा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "अर्जुन खंभ",
+        "भीम खंभ",
+        "मेघनाद खंभ",
+        "कर्ण खंभ"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "उषा बारले (Usha Barle) किस लोकविधा की जानी-मानी कलाकार हैं?",
+      "explanation": "उषा बारले पंडवानी गायन की प्रमुख कलाकार हैं और कापालिक शैली में प्रस्तुति देती हैं।",
+      "hint": "यह वही लोकगाथा है जिससे तीजनबाई जुड़ी हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "भतरा नाट",
+        "बांस गीत",
+        "खंभ स्वांग",
+        "पंडवानी"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "लोकगाथा (Folk ballad) की सबसे प्रमुख विशेषता क्या है?",
+      "explanation": "लोकगाथा मौखिक परंपरा से पीढ़ी दर पीढ़ी आगे बढ़ने वाली कथात्मक और गेय रचना है।",
+      "hint": "यह लिखित ग्रंथ से अधिक जनस्मृति पर निर्भर करती है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "मौखिक परंपरा में कथात्मक गायन",
+        "केवल मूक अभिनय",
+        "केवल शास्त्रीय नृत्य",
+        "केवल चित्रकला"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "भतरा नाट के कथानक मुख्य रूप से किन प्रसंगों पर आधारित होते हैं?",
+      "explanation": "भतरा नाट में रामायण, महाभारत और पौराणिक आख्यानों के युद्ध व कथा प्रसंग मंचित होते हैं।",
+      "hint": "रावण वध या कंस वध इसके उदाहरण हैं।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "आधुनिक विज्ञान कथाएं",
+        "रामायण, महाभारत और पौराणिक कथाएं",
+        "खेलों के नियम",
+        "व्यापारिक लेखा-जोखा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "पुनाराम निषाद (Punarram Nishad) का संबंध किस लोकविधा से है?",
+      "explanation": "पुनाराम निषाद पंडवानी की वेदमती शैली के प्रमुख लोकगायकों में माने जाते हैं।",
+      "hint": "यह छत्तीसगढ़ की महाभारत-आधारित लोकगाथा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "चंदैनी",
+        "रहस",
+        "पंडवानी",
+        "माओपाटा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "लोकनाट्य और लोकगाथा में मूल अंतर क्या है?",
+      "explanation": "लोकनाट्य मंच पर पात्रों द्वारा अभिनय के साथ प्रस्तुत होता है, जबकि लोकगाथा मुख्यतः कथात्मक गायन परंपरा है।",
+      "hint": "एक में रंगमंचीय अभिनय प्रमुख है और दूसरे में कथा-गायन।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "लोकगाथा केवल विदेशों में होती है",
+        "लोकनाट्य में कोई संगीत नहीं होता",
+        "दोनों में कोई अंतर नहीं है",
+        "लोकनाट्य मंच-अभिनय प्रधान है और लोकगाथा कथा-गायन प्रधान"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ में बांस गीत (Bans Geet) के लिए किस प्रकार का वाद्ययंत्र प्रयोग होता है?",
+      "explanation": "बांस गीत में बांस से बना लंबा व मोटा वाद्ययंत्र बजाया जाता है।",
+      "hint": "इसका नाम एक पौधे के नाम पर है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "बांस का वाद्ययंत्र",
+        "पीतल का घंटा",
+        "कांच की वीणा",
+        "लोहे का नगाड़ा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "आल्हा (Alha) लोकगाथा मुख्य रूप से किस भाव के लिए जानी जाती है?",
+      "explanation": "आल्हा युद्ध, पराक्रम और वीरता की ओजपूर्ण लोकगाथा है।",
+      "hint": "यह वीर रस से जुड़ी गाथा है।",
+      "difficulty": "Easy",
+      "topic": "Chhattisgarh loknatya & lokgatha",
+      "reference": "",
+      "options": [
+        "हास्य",
+        "वीरता और युद्ध",
+        "करुण विलाप",
+        "श्रृंगार"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-18T16:17:00Z"
+}
