@@ -1,0 +1,372 @@
+{
+  "id": "quiz_c7m4p9x2_g1n8r",
+  "title": "कंप्यूटर की पीढ़ियाँ प्रश्नोत्तरी",
+  "subject": "कंप्यूटर विज्ञान",
+  "topic": "Computer Generations",
+  "difficulty": "Easy",
+  "language": "Hindi",
+  "config": {
+    "subject": "कंप्यूटर विज्ञान",
+    "customSubject": "",
+    "topic": "Computer Generations",
+    "subtopic": "",
+    "language": "Hindi",
+    "questionCount": 20,
+    "difficulty": "Easy",
+    "format": "single_select",
+    "timerMinutes": 7,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "कंप्यूटर की पहली पीढ़ी (First Generation) में मुख्य रूप से किस तकनीक का उपयोग किया गया था?",
+      "explanation": "पहली पीढ़ी के कंप्यूटरों में गणना और स्विचिंग के लिए वैक्यूम ट्यूब (Vacuum Tubes) का उपयोग किया जाता था। ये आकार में बहुत बड़े और अधिक ऊष्मा उत्पन्न करने वाले होते थे।",
+      "hint": "यह कांच की नलिका जैसी इलेक्ट्रॉनिक युक्ति थी।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "वैक्यूम ट्यूब (Vacuum Tubes)",
+        "ट्रांजिस्टर (Transistors)",
+        "इंटीग्रेटेड सर्किट (Integrated Circuits)",
+        "माइक्रोप्रोसेसर (Microprocessors)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "कंप्यूटर की दूसरी पीढ़ी (Second Generation) के कंप्यूटर किस तकनीक पर आधारित थे?",
+      "explanation": "दूसरी पीढ़ी में वैक्यूम ट्यूब के स्थान पर ट्रांजिस्टर (Transistors) का उपयोग शुरू हुआ। इससे कंप्यूटर छोटे, तेज़ और अधिक विश्वसनीय बने।",
+      "hint": "इस आविष्कार ने बेल लैब्स (Bell Labs) के माध्यम से इलेक्ट्रॉनिक्स को बदल दिया।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "आर्टिफिशियल इंटेलिजेंस (Artificial Intelligence)",
+        "ट्रांजिस्टर (Transistors)",
+        "वीएलएसआई (VLSI)",
+        "अल्ट्रा-लार्ज-स्केल इंटीग्रेशन (ULSI)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "इंटीग्रेटेड सर्किट (IC) चिप्स का उपयोग कंप्यूटर की किस पीढ़ी में शुरू हुआ?",
+      "explanation": "तीसरी पीढ़ी (Third Generation) के कंप्यूटरों में अनेक ट्रांजिस्टरों को एक सिलिकॉन चिप पर मिलाकर इंटीग्रेटेड सर्किट (IC) बनाया गया। इससे लागत और आकार दोनों में बड़ी कमी आई।",
+      "hint": "यह पहली और दूसरी पीढ़ी के ठीक बाद की अवस्था है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "पहली पीढ़ी (First Generation)",
+        "दूसरी पीढ़ी (Second Generation)",
+        "तीसरी पीढ़ी (Third Generation)",
+        "पांचवीं पीढ़ी (Fifth Generation)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "माइक्रोप्रोसेसर (Microprocessor) किस पीढ़ी के कंप्यूटरों की मुख्य पहचान है?",
+      "explanation": "चौथी पीढ़ी (Fourth Generation) में वीएलएसआई (VLSI) तकनीक के जरिए पूरे सीपीयू (CPU) को एक ही चिप पर समाहित किया गया, जिसे माइक्रोप्रोसेसर कहते हैं। इसी से पर्सनल कंप्यूटर (PC) लोकप्रिय हुए।",
+      "hint": "यह वही तकनीक है जो आज के डेस्कटॉप और लैपटॉप के भीतर होती है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "दूसरी पीढ़ी (Second Generation)",
+        "तीसरी पीढ़ी (Third Generation)",
+        "पहली पीढ़ी (First Generation)",
+        "चौथी पीढ़ी (Fourth Generation)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "कंप्यूटर की पांचवीं पीढ़ी (Fifth Generation) मुख्य रूप से किस अवधारणा पर केंद्रित है?",
+      "explanation": "पांचवीं पीढ़ी के कंप्यूटर कृत्रिम बुद्धिमत्ता (Artificial Intelligence), मशीन लर्निंग और प्राकृतिक भाषा प्रसंस्करण (Natural Language Processing) पर आधारित हैं। इनका उद्देश्य मानव जैसी समझ विकसित करना है।",
+      "hint": "इसमें वॉइस रिकग्निशन और स्मार्ट निर्णय लेने की क्षमता शामिल है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "कृत्रिम बुद्धिमत्ता (Artificial Intelligence)",
+        "पंच कार्ड (Punch Cards)",
+        "मैग्नेटिक ड्रम (Magnetic Drum)",
+        "असेंबली भाषा (Assembly Language)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "पहली पीढ़ी के कंप्यूटरों में डेटा और निर्देश डालने के लिए मुख्य रूप से किसका उपयोग होता था?",
+      "explanation": "पहली पीढ़ी में इनपुट और आउटपुट के लिए पंच कार्ड (Punch Cards) और पेपर टेप का इस्तेमाल किया जाता था। कीबोर्ड और मॉनिटर उस समय मानक नहीं थे।",
+      "hint": "इन कार्डों में छेद करके जानकारी दर्ज की जाती थी।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "टचस्क्रीन (Touchscreen)",
+        "पंच कार्ड (Punch Cards)",
+        "यूएसबी फ्लैश ड्राइव (USB Flash Drive)",
+        "ऑप्टिकल माउस (Optical Mouse)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "पहली पीढ़ी के कंप्यूटर मुख्य रूप से किस भाषा में प्रोग्राम किए जाते थे?",
+      "explanation": "पहली पीढ़ी के कंप्यूटर सीधे मशीन भाषा (Machine Language), यानी 0 और 1 के बाइनरी कोड को समझते थे। इससे प्रोग्रामिंग कठिन और समय लेने वाली होती थी।",
+      "hint": "यह हार्डवेयर के सबसे करीब की बाइनरी भाषा है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "पायथन (Python)",
+        "एसक्यूएल (SQL)",
+        "मशीन भाषा (Machine Language)",
+        "एचटीएमएल (HTML)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "दूसरी पीढ़ी के कंप्यूटरों में किस प्रकार की प्रोग्रामिंग भाषाओं का प्रयोग बढ़ा?",
+      "explanation": "दूसरी पीढ़ी में असेंबली भाषा (Assembly Language) के साथ-साथ प्रारंभिक उच्च-स्तरीय भाषाओं जैसे FORTRAN और COBOL का उपयोग शुरू हुआ। इससे कोड लिखना अपेक्षाकृत आसान हो गया।",
+      "hint": "इसमें निमोनिक्स (Mnemonics) जैसे प्रतीकों का उपयोग होता था।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "केवल बाइनरी कोड (Binary Code)",
+        "जावास्क्रिप्ट (JavaScript)",
+        "रस्ट (Rust)",
+        "असेंबली भाषा (Assembly Language)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "तीसरी पीढ़ी के कंप्यूटरों में ऑपरेटिंग सिस्टम के उपयोग से क्या लाभ मिला?",
+      "explanation": "तीसरी पीढ़ी में ऑपरेटिंग सिस्टम आने से एक ही समय में कई प्रोग्राम चलाने (Multiprogramming) और संसाधनों के बेहतर प्रबंधन की सुविधा मिली। इससे उपयोगकर्ता की उत्पादकता बढ़ी।",
+      "hint": "यह हार्डवेयर और उपयोगकर्ता के बीच समन्वय स्थापित करता है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "मल्टीप्रोग्रामिंग और बेहतर संसाधन प्रबंधन",
+        "बिजली की खपत का शून्य हो जाना",
+        "मेमोरी की पूर्ण समाप्ति",
+        "केवल ऑफ़लाइन गणना की बाध्यता"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "चौथी पीढ़ी के कंप्यूटरों में 'VLSI' का पूर्ण रूप क्या है?",
+      "explanation": "VLSI का अर्थ Very Large Scale Integration है। इस तकनीक से एक ही सिलिकॉन चिप पर लाखों ट्रांजिस्टर एकीकृत किए जा सके।",
+      "hint": "यह शब्द बड़े पैमाने पर एकीकरण (Integration) को दर्शाता है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "Virtual Logic System Interface",
+        "Very Large Scale Integration",
+        "Variable Link Storage Index",
+        "Vector Language System Instruction"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा पहली पीढ़ी के कंप्यूटर का एक प्रसिद्ध उदाहरण है?",
+      "explanation": "ENIAC (Electronic Numerical Integrator and Computer) पहली पीढ़ी का एक प्रसिद्ध इलेक्ट्रॉनिक कंप्यूटर था। इसमें लगभग 18,000 वैक्यूम ट्यूब का उपयोग किया गया था।",
+      "hint": "यह 1940 के दशक में विकसित किया गया था।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "मैकबुक एयर (MacBook Air)",
+        "आईबीएम थिंकपैड (IBM ThinkPad)",
+        "एनिएक (ENIAC)",
+        "रास्पबेरी पाई (Raspberry Pi)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "जीयूआई (GUI - Graphical User Interface) का व्यापक प्रसार मुख्य रूप से किस पीढ़ी के दौरान हुआ?",
+      "explanation": "चौथी पीढ़ी में माउस और ग्राफिकल यूज़र इंटरफेस (GUI) के विकास ने कंप्यूटर को आम लोगों के लिए सरल बनाया। उपयोगकर्ता कमांड याद किए बिना आइकन और विंडो पर क्लिक कर सकते थे।",
+      "hint": "यह विंडोज़ (Windows) और मैक (Mac) के लोकप्रिय होने का दौर है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "पहली पीढ़ी (First Generation)",
+        "दूसरी पीढ़ी (Second Generation)",
+        "तीसरी पीढ़ी (Third Generation)",
+        "चौथी पीढ़ी (Fourth Generation)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "कंप्यूटर की पीढ़ियों के विकास में सबसे सामान्य प्रवृत्ति (Trend) क्या रही है?",
+      "explanation": "समय के साथ कंप्यूटरों का आकार और लागत घटी है, जबकि गति, क्षमता और ऊर्जा दक्षता में उल्लेखनीय वृद्धि हुई है। यह बदलाव हार्डवेयर लघुकरण के कारण संभव हुआ।",
+      "hint": "आकार छोटा और गति तेज़ होने की दिशा में बदलाव देखें।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "आकार घटता गया और गति व दक्षता बढ़ती गई",
+        "आकार बढ़ता गया और गति घटती गई",
+        "बिजली की खपत हर पीढ़ी में दोगुनी होती गई",
+        "स्टोरेज क्षमता हमेशा स्थिर रही"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "दूसरी पीढ़ी के कंप्यूटरों में प्राथमिक या सहायक संग्रहण के लिए किसका प्रयोग होता था?",
+      "explanation": "दूसरी पीढ़ी में चुंबकीय कोर (Magnetic Core) मेमोरी और मैग्नेटिक टेप/डिस्क का उपयोग किया जाता था। यह पहली पीढ़ी के ड्रम मेमोरी की तुलना में अधिक तेज़ था।",
+      "hint": "यह शब्द चुंबकीय (Magnetic) गुण से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "एनवीएमई एसएसडी (NVMe SSD)",
+        "मैग्नेटिक कोर और टेप (Magnetic Core and Tape)",
+        "ब्लू-रे डिस्क (Blu-ray Disc)",
+        "क्लाउड ऑब्जेक्ट स्टोरेज (Cloud Storage)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "इंटीग्रेटेड सर्किट (IC) चिप मुख्य रूप से किस अर्धचालक पदार्थ से बनाई जाती है?",
+      "explanation": "अधिकांश आईसी (IC) चिप्स सिलिकॉन (Silicon) नामक अर्धचालक पदार्थ से बनाई जाती हैं। इसी कारण प्रौद्योगिकी केंद्र को 'सिलिकॉन वैली' कहा जाता है।",
+      "hint": "इस तत्व का रासायनिक प्रतीक Si है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "तांबा (Copper)",
+        "एल्यूमीनियम (Aluminum)",
+        "सिलिकॉन (Silicon)",
+        "सोना (Gold)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "कंप्यूटर नेटवर्क और इंटरनेट का घरेलू स्तर पर व्यापक विस्तार किस पीढ़ी से जोड़ा जाता है?",
+      "explanation": "चौथी पीढ़ी के दौरान माइक्रोप्रोसेसर और नेटवर्किंग तकनीकों के विकास से लैन (LAN), वैन (WAN) और इंटरनेट का उपयोग तेजी से फैला।",
+      "hint": "यह वह समय है जब पीसी (PC) आपस में जुड़ने लगे।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "पहली पीढ़ी (First Generation)",
+        "दूसरी पीढ़ी (Second Generation)",
+        "तीसरी पीढ़ी (Third Generation)",
+        "चौथी पीढ़ी (Fourth Generation)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "पहली पीढ़ी के कंप्यूटरों की एक बड़ी कमी क्या थी?",
+      "explanation": "वैक्यूम ट्यूब के कारण पहली पीढ़ी के कंप्यूटर बहुत अधिक गर्मी पैदा करते थे और उनमें खराबी आने की संभावना अधिक रहती थी। उन्हें ठंडा रखने के लिए विशेष वातानुकूलन की आवश्यकता होती थी।",
+      "hint": "यह रखरखाव और ऊर्जा खपत से जुड़ी समस्या है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "अत्यधिक ऊष्मा उत्पादन और बार-बार खराबी",
+        "पॉकेट में रखने योग्य आकार",
+        "पूर्णतः स्वचालित अनुवाद क्षमता",
+        "बिना बिजली के चलने की सुविधा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "तीसरी पीढ़ी में कीबोर्ड और मॉनिटर के उपयोग से क्या बदलाव आया?",
+      "explanation": "तीसरी पीढ़ी में पंच कार्ड पर निर्भरता कम हुई और कीबोर्ड व मॉनिटर के माध्यम से इंटरैक्शन अधिक सहज हुआ। इससे परिणाम तुरंत देखना आसान हो गया।",
+      "hint": "यह उपयोगकर्ता के इनपुट-आउटपुट अनुभव में सुधार था।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "डेटा केवल प्रिंटर से दर्ज किया जाने लगा",
+        "मानव-कंप्यूटर संवाद अधिक प्रत्यक्ष और तेज़ हुआ",
+        "प्रोग्रामिंग केवल चुंबक से होने लगी",
+        "मेमोरी की आवश्यकता समाप्त हो गई"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "पांचवीं पीढ़ी के कंप्यूटरों में किस प्रकार की प्रोसेसिंग पर विशेष ध्यान दिया जाता है?",
+      "explanation": "पांचवीं पीढ़ी में समानांतर प्रसंस्करण (Parallel Processing) और क्वांटम/न्यूरोमॉर्फिक जैसी उन्नत तकनीकों के माध्यम से जटिल समस्याओं को तेज़ी से हल किया जाता है।",
+      "hint": "इसमें कई कार्यों को एक साथ संभालने की क्षमता होती है।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "केवल एक-एक बिट की क्रमिक गणना",
+        "मैनुअल गियर गणना",
+        "समानांतर प्रसंस्करण (Parallel Processing)",
+        "एनालॉग टेप रीडिंग"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "ट्रांजिस्टर आधारित दूसरी पीढ़ी के कंप्यूटरों को पहली पीढ़ी की तुलना में अधिक विश्वसनीय क्यों माना जाता है?",
+      "explanation": "ट्रांजिस्टर ठोस अवस्था (Solid-state) के घटक थे, जिनमें कांच के बल्ब या फिलामेंट जैसी नाजुक संरचना नहीं थी। इसलिए वे कम गरम होते थे और अधिक समय तक चलते थे।",
+      "hint": "इनकी भौतिक संरचना वैक्यूम ट्यूब से अधिक मजबूत थी।",
+      "difficulty": "Easy",
+      "topic": "Computer Generations",
+      "reference": "",
+      "options": [
+        "क्योंकि वे पानी के भीतर काम कर सकते थे",
+        "क्योंकि उनमें कोई सॉफ्टवेयर नहीं होता था",
+        "क्योंकि वे केवल अंकगणित जोड़ सकते थे",
+        "क्योंकि वे ठोस अवस्था के थे और कम गरम होते थे"
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-20T17:34:00Z"
+}
