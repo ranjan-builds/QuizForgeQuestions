@@ -14,7 +14,7 @@
     "questionCount": 100,
     "difficulty": "Medium",
     "format": "mixed",
-    "timerMinutes": 34,
+    "timerMinutes": 120,
     "includeExplanations": true,
     "includeHints": true,
     "includeLabels": true,
