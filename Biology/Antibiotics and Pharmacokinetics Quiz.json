@@ -1,0 +1,287 @@
+{
+  "id": "quiz_m7x4p2k9_a8q3w",
+  "title": "Antibiotics and Pharmacokinetics Quiz",
+  "subject": "Pharmaceutical Sciences",
+  "topic": "Antibiotics and Pharmacokinetics",
+  "difficulty": "Easy",
+  "language": "English",
+  "config": {
+    "subject": "Pharmaceutical Sciences",
+    "customSubject": "",
+    "topic": "Antibiotics and Pharmacokinetics",
+    "subtopic": "",
+    "language": "English",
+    "questionCount": 15,
+    "difficulty": "Easy",
+    "format": "single_select",
+    "timerMinutes": 5,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "Which strained ring structure is essential for the antibacterial activity of penicillins?",
+      "explanation": "Penicillins contain a four-membered beta-lactam ring fused to a thiazolidine ring. Opening of this beta-lactam ring inactivates the antibiotic.",
+      "hint": "It is a four-membered cyclic amide.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Beta-lactam ring",
+        "Pyridine ring",
+        "Quinoline ring",
+        "Purine ring"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "In first-order elimination kinetics, what remains constant over time?",
+      "explanation": "Under first-order kinetics, a constant fraction or percentage of the drug is eliminated per unit of time. As a result, the rate of elimination is proportional to plasma concentration.",
+      "hint": "Think in terms of proportion rather than fixed milligrams.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Absolute mass eliminated per hour",
+        "Fraction of drug eliminated per unit time",
+        "Total volume of distribution",
+        "Peak plasma concentration"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "What is the typical bioavailability (F) of a drug administered directly by intravenous (IV) bolus injection?",
+      "explanation": "Intravenous administration places the entire dose directly into systemic circulation without absorption barriers. Therefore, its bioavailability is 100% (or 1.0).",
+      "hint": "No gastrointestinal absorption or first-pass loss occurs.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "25%",
+        "50%",
+        "100%",
+        "75%"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "Why should tetracyclines generally not be taken with milk or antacids containing calcium, magnesium, or aluminum?",
+      "explanation": "Tetracyclines chelate divalent and trivalent metal cations to form poorly absorbed complexes in the gut. This significantly lowers their oral bioavailability.",
+      "hint": "Metal ions bind to the drug and block absorption.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "They accelerate renal tubular secretion",
+        "They permanently block hepatic enzymes",
+        "They increase blood-brain barrier penetration",
+        "They form poorly absorbed chelate complexes"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "What does the apparent volume of distribution (Vd) relate?",
+      "explanation": "Volume of distribution is a proportionality constant relating the total amount of drug in the body to its plasma concentration. It indicates whether a drug stays mostly in blood or distributes widely into tissues.",
+      "hint": "It connects administered dose to measured blood levels.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Amount of drug in the body to plasma concentration",
+        "Elimination rate constant to dosing interval",
+        "Protein-bound fraction to gastric pH",
+        "Dissolution rate to tablet hardness"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "Which bacterial ribosomal subunit is the primary binding site for aminoglycoside antibiotics?",
+      "explanation": "Aminoglycosides bind primarily to the 30S ribosomal subunit, causing mRNA misreading and inhibiting protein synthesis. Streptomycin and gentamicin belong to this class.",
+      "hint": "It is the smaller of the two bacterial ribosomal subunits.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "50S subunit",
+        "30S subunit",
+        "60S subunit",
+        "40S subunit"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "For a drug obeying first-order kinetics, how is elimination half-life (t1/2) related to the elimination rate constant (ke)?",
+      "explanation": "Elimination half-life equals 0.693 divided by the elimination rate constant (ln 2 / ke). A higher elimination rate constant yields a shorter half-life.",
+      "hint": "The numerator is the natural logarithm of 2, approximately 0.693.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "t1/2 = ke / 0.693",
+        "t1/2 = 0.693 × ke",
+        "t1/2 = 0.693 / ke",
+        "t1/2 = 1 / (ke)^2"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "In cephalosporins, the beta-lactam ring is fused to which six-membered ring?",
+      "explanation": "Cephalosporins feature a beta-lactam ring fused to a six-membered dihydrothiazine ring. This bicyclic cephem nucleus distinguishes them structurally from penicillins.",
+      "hint": "It contains sulfur and a double bond in a six-membered ring.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Piperidine ring",
+        "Morpholine ring",
+        "Cyclohexane ring",
+        "Dihydrothiazine ring"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "How is clearance (CL) best defined in pharmacokinetics?",
+      "explanation": "Clearance is the volume of plasma completely cleared of a drug per unit of time. It measures the body's overall ability to eliminate the drug.",
+      "hint": "Its units are typically mL/min or L/h.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Volume of plasma cleared of drug per unit time",
+        "Percentage of dose bound to albumin",
+        "Time required for peak absorption",
+        "Number of active metabolites formed"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "Macrolide antibiotics such as erythromycin exert their antibacterial effect primarily by binding to which target?",
+      "explanation": "Macrolides bind reversibly to the 50S ribosomal subunit of bacteria, blocking translocation during protein synthesis. They feature a large macrocyclic lactone ring.",
+      "hint": "It is the larger bacterial ribosomal subunit.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Cell wall peptidoglycan cross-links",
+        "Bacterial 50S ribosomal subunit",
+        "Folic acid reductase enzyme",
+        "Outer membrane porin channels"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "Which organ is primarily responsible for the hepatic first-pass effect after oral drug administration?",
+      "explanation": "After absorption from the gastrointestinal tract, portal blood carries drugs directly to the liver before they enter systemic circulation. Enzymes there can metabolize a portion of the dose.",
+      "hint": "Blood from the portal vein drains into this organ.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Spleen",
+        "Pancreas",
+        "Liver",
+        "Gallbladder"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "Fluoroquinolones such as ciprofloxacin primarily inhibit which bacterial enzymes?",
+      "explanation": "Fluoroquinolones target bacterial DNA gyrase (topoisomerase II) and topoisomerase IV, disrupting DNA supercoiling and replication. Adding a fluorine atom at C-6 improved potency and spectrum.",
+      "hint": "These enzymes manage DNA unwinding and supercoiling.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "RNA polymerase and ligase",
+        "Peptidyl transferase and helicase",
+        "DNA primase and telomerase",
+        "DNA gyrase and topoisomerase IV"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "Which statement describes zero-order elimination kinetics?",
+      "explanation": "In zero-order kinetics, a constant amount of drug is eliminated per unit time regardless of concentration. This usually occurs when metabolic enzymes or transport systems become saturated.",
+      "hint": "Elimination rate is flat rather than proportional to concentration.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "A constant amount of drug is eliminated per unit time",
+        "Half-life stays independent of dose at saturation",
+        "Drug absorption is always complete and instantaneous",
+        "Renal filtration stops completely"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "Sulfonamides act as competitive antagonists because they structurally mimic which metabolite?",
+      "explanation": "Sulfonamides are structural analogs of para-aminobenzoic acid (PABA). They competitively inhibit dihydropteroate synthase in the bacterial folic acid synthesis pathway.",
+      "hint": "It is a building block required for bacterial folate synthesis.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Glutamic acid",
+        "Para-aminobenzoic acid (PABA)",
+        "Mevalonic acid",
+        "Uric acid"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "In general, which fraction of a drug in plasma is able to diffuse across capillary walls to reach tissue receptors?",
+      "explanation": "Only the unbound (free) fraction of a drug can readily cross membranes, undergo glomerular filtration, and interact with pharmacological targets. Protein-bound drug acts primarily as a circulating reservoir.",
+      "hint": "Binding to albumin temporarily restricts tissue access.",
+      "difficulty": "Easy",
+      "topic": "Antibiotics and Pharmacokinetics",
+      "reference": "",
+      "options": [
+        "Albumin-bound fraction",
+        "Lipid-micelle fraction",
+        "Globulin-complexed fraction",
+        "Unbound (free) fraction"
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "aiGeneratedDisclaimer": true,
+  "createdAt": "2026-12-21T05:43:00Z"
+}
