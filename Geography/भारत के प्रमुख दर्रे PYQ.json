@@ -1,0 +1,712 @@
+{
+  "id": "quiz_b7m4x9k2_p8q3r",
+  "title": "भारत के प्रमुख दर्रे",
+  "subject": "भूगोल (Geography)",
+  "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+  "difficulty": "Easy",
+  "language": "hindi",
+  "config": {
+    "subject": "भूगोल (Geography)",
+    "customSubject": "",
+    "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+    "subtopic": "",
+    "language": "hindi",
+    "questionCount": 40,
+    "difficulty": "Easy",
+    "format": "single_select",
+    "timerMinutes": 14,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "जवाहर सुरंग (Jawahar Tunnel) किस प्राकृतिक पर्वतीय दर्रे में स्थित है?",
+      "explanation": "जवाहर सुरंग बनिहाल दर्रे (Banihal Pass) में स्थित है, जो जम्मू-कश्मीर में है। यह जम्मू को श्रीनगर से जोड़ता है।",
+      "hint": "यह दर्रा जम्मू और श्रीनगर को जोड़ता है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "बनिहाल दर्रा (Banihal Pass)",
+        "जोजिला दर्रा (Zoji La)",
+        "नाथुला दर्रा (Nathu La)",
+        "रोहतांग दर्रा (Rohtang Pass)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "बनिहाल दर्रा (Banihal Pass) किन दो स्थानों को जोड़ता है?",
+      "explanation": "बनिहाल दर्रा जम्मू को श्रीनगर से जोड़ने वाला प्रमुख पर्वतीय मार्ग है। इसी दर्रे में जवाहर सुरंग स्थित है।",
+      "hint": "यह जम्मू-कश्मीर के भीतर का मार्ग है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "श्रीनगर और लेह",
+        "जम्मू और श्रीनगर",
+        "मनाली और लेह",
+        "सिक्किम और ल्हासा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "आर्यों ने भारत में किस दर्रे से होकर प्रवेश किया था?",
+      "explanation": "आर्यों ने खैबर दर्रे (Khyber Pass) से होकर भारत में प्रवेश किया था। यह दर्रा वर्तमान में पाकिस्तान में स्थित है।",
+      "hint": "यह दर्रा वर्तमान में पाकिस्तान में है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "बनिहाल दर्रा",
+        "शिपकिला दर्रा",
+        "खैबर दर्रा (Khyber Pass)",
+        "बोमडिला दर्रा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "खैबर दर्रा (Khyber Pass) वर्तमान में किस देश में स्थित है?",
+      "explanation": "खैबर दर्रा वर्तमान में पाकिस्तान में स्थित है। ऐतिहासिक रूप से यह भारतीय उपमहाद्वीप में प्रवेश का मार्ग रहा है।",
+      "hint": "यह भारत के पश्चिम में स्थित पड़ोसी देश है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "नेपाल",
+        "म्यांमार",
+        "भूटान",
+        "पाकिस्तान (Pakistan)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "type": "single_select",
+      "question": "नाथुला दर्रा (Nathu La) भारत के किस राज्य में स्थित है?",
+      "explanation": "नाथुला दर्रा सिक्किम (Sikkim) राज्य में स्थित है। 1962 के भारत-चीन युद्ध में इसकी महत्वपूर्ण भूमिका रही थी।",
+      "hint": "यह पूर्वोत्तर का एक छोटा पहाड़ी राज्य है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "सिक्किम (Sikkim)",
+        "अरुणाचल प्रदेश",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "जेलेप ला दर्रा (Jelep La) किस राज्य में स्थित है?",
+      "explanation": "जेलेप ला दर्रा सिक्किम राज्य में स्थित है। यह नाथुला दर्रे के साथ सिक्किम के प्रमुख दर्रों में गिना जाता है।",
+      "hint": "यह नाथुला दर्रे वाले ही राज्य में है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "मणिपुर",
+        "सिक्किम (Sikkim)",
+        "जम्मू-कश्मीर",
+        "केरल"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "बोमडिला दर्रा (Bomdila Pass) भारत के किस राज्य में स्थित है?",
+      "explanation": "बोमडिला दर्रा अरुणाचल प्रदेश (Arunachal Pradesh) राज्य में स्थित है। यह पूर्वोत्तर हिमालय का प्रमुख दर्रा है।",
+      "hint": "यह भारत के सबसे पूर्वी राज्यों में से एक है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "सिक्किम",
+        "हिमाचल प्रदेश",
+        "अरुणाचल प्रदेश (Arunachal Pradesh)",
+        "मणिपुर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "type": "single_select",
+      "question": "तुजू दर्रा (Tuzu Pass) किस राज्य में स्थित है?",
+      "explanation": "तुजू दर्रा मणिपुर (Manipur) राज्य में स्थित है। यह इंफाल से म्यांमार जाने का मार्ग प्रदान करता है।",
+      "hint": "यह म्यांमार की सीमा के पास स्थित पूर्वोत्तर राज्य है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "अरुणाचल प्रदेश",
+        "उत्तराखंड",
+        "राजस्थान",
+        "मणिपुर (Manipur)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "शिपकिला दर्रा (Shipki La) किस राज्य में स्थित है?",
+      "explanation": "शिपकिला दर्रा हिमाचल प्रदेश (Himachal Pradesh) राज्य में स्थित है। यह भारत को तिब्बत से जोड़ने वाला मार्ग है।",
+      "hint": "यह उत्तर-पश्चिमी हिमालय का राज्य है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "हिमाचल प्रदेश (Himachal Pradesh)",
+        "सिक्किम",
+        "महाराष्ट्र",
+        "लद्दाख"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा दर्रा पश्चिमी घाट (Western Ghats) पर्वतमाला में स्थित नहीं है?",
+      "explanation": "पीपली घाट दर्रा राजस्थान में अरावली पर्वतमाला में स्थित है, जबकि थालघाट, भोरघाट और पालघाट पश्चिमी घाट के दर्रे हैं।",
+      "hint": "यह दर्रा मरुस्थलीय राज्य से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "थालघाट (Thal Ghat)",
+        "पीपली घाट (Pipli Ghat)",
+        "भोरघाट (Bhor Ghat)",
+        "पालघाट (Pal Ghat)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "पालघाट दर्रा (Pal Ghat) किन दो राज्यों को जोड़ता है?",
+      "explanation": "पालघाट दर्रा केरल और तमिलनाडु राज्यों को जोड़ता है। यह नीलगिरि और अन्नामलाई पहाड़ियों के बीच स्थित है।",
+      "hint": "यह दक्षिण भारत के दो पड़ोसी राज्यों के बीच है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "महाराष्ट्र और गुजरात",
+        "हिमाचल और लद्दाख",
+        "केरल और तमिलनाडु (Kerala and Tamil Nadu)",
+        "अरुणाचल और मणिपुर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "रोहतांग दर्रा (Rohtang Pass) किस पर्वत श्रेणी में स्थित है?",
+      "explanation": "रोहतांग दर्रा हिमाचल प्रदेश में पीर पंजाल श्रेणी (Pir Panjal Range) में स्थित है। यह मनाली को लेह से जोड़ता है।",
+      "hint": "यह मध्य हिमालय की एक प्रसिद्ध श्रेणी है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "अरावली श्रेणी",
+        "सतपुड़ा श्रेणी",
+        "नीलगिरि श्रेणी",
+        "पीर पंजाल श्रेणी (Pir Panjal Range)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 13,
+      "type": "single_select",
+      "question": "पीपली घाट दर्रा (Pipli Ghat) किस पर्वतीय भाग में स्थित है?",
+      "explanation": "पीपली घाट दर्रा राजस्थान में अरावली पर्वतमाला (Aravalli Range) में स्थित है। अरावली भारत की प्राचीन पर्वत श्रृंखलाओं में से है।",
+      "hint": "इसका विस्तार राजस्थान में है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "अरावली पर्वतमाला (Aravalli Range)",
+        "विंध्याचल श्रेणी",
+        "पूर्वी घाट",
+        "कारकोरम श्रेणी"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "बोंडिला दर्रा (Bomdila Pass) किस घाटी से तिब्बत जाने का मार्ग देता है?",
+      "explanation": "बोंडिला दर्रा अरुणाचल प्रदेश की तवांग घाटी (Tawang Valley) से तिब्बत जाने का मार्ग प्रदान करता है।",
+      "hint": "यह अरुणाचल प्रदेश की एक प्रसिद्ध घाटी है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "नुब्रा घाटी",
+        "तवांग घाटी (Tawang Valley)",
+        "स्पीति घाटी",
+        "कुल्लू घाटी"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "type": "single_select",
+      "question": "पालघाट दर्रा (Pal Ghat) किन दो पहाड़ियों के मध्य स्थित है?",
+      "explanation": "पालघाट दर्रा नीलगिरि और अन्नामलाई पहाड़ियों के मध्य स्थित है। यह केरल राज्य में आता है।",
+      "hint": "दोनों नाम दक्षिण भारत की पहाड़ियों के हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "कारकोरम और लद्दाख",
+        "अरावली और विंध्य",
+        "नीलगिरि और अन्नामलाई (Nilgiri and Annamalai)",
+        "पटकाई और नागा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "जोजिला दर्रा (Zoji La) किन दो स्थानों को जोड़ता है?",
+      "explanation": "जोजिला दर्रा श्रीनगर को लेह से जोड़ता है। यह हिमालय क्षेत्र का महत्वपूर्ण दर्रा है।",
+      "hint": "यह लद्दाख की ओर जाने वाला मार्ग है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "जम्मू और लेह",
+        "शिमला और मंडी",
+        "गंगटोक और दार्जिलिंग",
+        "श्रीनगर और लेह (Srinagar and Leh)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "कैलाश मानसरोवर यात्रा के लिए तीर्थयात्री किस दर्रे का उपयोग करते हैं?",
+      "explanation": "उत्तराखंड में कैलाश मानसरोवर यात्रा के लिए लिपुलेख दर्रे (Lipulekh Pass) का प्रयोग किया जाता है।",
+      "hint": "यह दर्रा उत्तराखंड राज्य से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "लिपुलेख दर्रा (Lipulekh Pass)",
+        "जोजिला दर्रा",
+        "थालघाट दर्रा",
+        "दीफू दर्रा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "निम्नलिखित में से किस दर्रे का राज्य सही सुमेलित नहीं है?",
+      "explanation": "नाथुला दर्रा सिक्किम राज्य में स्थित है, अरुणाचल प्रदेश में नहीं। लिपुलेख उत्तराखंड, रोहतांग हिमाचल प्रदेश और पालघाट केरल में हैं।",
+      "hint": "पूर्वोत्तर के राज्य का मिलान जाँचें।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "लिपुलेख – उत्तराखंड",
+        "नाथुला – अरुणाचल प्रदेश",
+        "रोहतांग – हिमाचल प्रदेश",
+        "पालघाट – केरल"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "माना दर्रा (Mana Pass) किस राज्य में स्थित है?",
+      "explanation": "माना दर्रा उत्तराखंड राज्य में स्थित है और उत्तराखंड को तिब्बत से जोड़ता है।",
+      "hint": "यह चारधाम वाले हिमालयी राज्य में है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "हिमाचल प्रदेश",
+        "सिक्किम",
+        "उत्तराखंड (Uttarakhand)",
+        "जम्मू-कश्मीर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा दर्रा हिमाचल प्रदेश में स्थित नहीं है?",
+      "explanation": "जेलेप ला सिक्किम में स्थित है, जबकि बड़ा लाचा ला, रोहतांग और शिपकिला हिमाचल प्रदेश में हैं।",
+      "hint": "इनमें से एक दर्रा पूर्वोत्तर भारत में है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "बड़ा लाचा ला (Bara Lacha La)",
+        "रोहतांग दर्रा",
+        "शिपकिला दर्रा",
+        "जेलेप ला (Jelep La)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "समुद्र तल से बड़ा लाचा ला दर्रा (Bara Lacha La) की ऊँचाई कितनी बताई गई है?",
+      "explanation": "हिमाचल प्रदेश में स्थित बड़ा लाचा ला दर्रा समुद्र तल से 4890 मीटर की ऊँचाई पर स्थित है।",
+      "hint": "यह लगभग 4900 मीटर के करीब है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "4890 मीटर (4890 m)",
+        "3200 मीटर",
+        "5600 मीटर",
+        "2100 मीटर"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "जम्मू और श्रीनगर को जोड़ने वाले गेटवे के रूप में किस दर्रे को जाना जाता है?",
+      "explanation": "बनिहाल दर्रे को जम्मू और श्रीनगर को जोड़ने वाले गेटवे के रूप में जाना जाता है।",
+      "hint": "इसी दर्रे में जवाहर सुरंग है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "बुर्जिल दर्रा",
+        "बनिहाल दर्रा (Banihal Pass)",
+        "काराकोरम दर्रा",
+        "शिपकिला दर्रा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 23,
+      "type": "single_select",
+      "question": "दीफू दर्रा (Diphu Pass) भारत और किस देश की सीमा पर स्थित है?",
+      "explanation": "दीफू दर्रा भारत और म्यांमार (Myanmar) की सीमा पर स्थित है और अरुणाचल प्रदेश में आता है।",
+      "hint": "यह भारत का पूर्वी पड़ोसी देश है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "नेपाल",
+        "भूटान",
+        "म्यांमार (Myanmar)",
+        "अफगानिस्तान"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "बुर्जिल तथा जोजिला दर्रा किस क्षेत्र से जुड़े हैं?",
+      "explanation": "बुर्जिल और जोजिला दर्रे जम्मू-कश्मीर क्षेत्र से संबंधित हैं।",
+      "hint": "ये उत्तर भारत के हिमालयी क्षेत्र में हैं।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "सिक्किम",
+        "उत्तराखंड",
+        "हिमाचल प्रदेश",
+        "जम्मू-कश्मीर (Jammu & Kashmir)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "तुजू दर्रा (Tuzu Pass) भारत को किस देश से जोड़ने वाला पर्वतीय मार्ग है?",
+      "explanation": "तुजू दर्रा भारत को म्यांमार (Myanmar) से जोड़ने वाला मार्ग है, जो मणिपुर से होकर गुजरता है।",
+      "hint": "यह मणिपुर के पूर्व में स्थित देश है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "म्यांमार (Myanmar)",
+        "श्रीलंका",
+        "ताजिकिस्तान",
+        "ईरान"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "भारत का सबसे ऊंचा दर्रा काराकोरम दर्रा (Karakoram Pass) वर्तमान में किस क्षेत्र में स्थित है?",
+      "explanation": "काराकोरम दर्रा भारत का सबसे ऊंचा दर्रा है और वर्तमान में लद्दाख (Ladakh) में स्थित है।",
+      "hint": "यह एक केंद्र शासित प्रदेश है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "हिमाचल प्रदेश",
+        "लद्दाख (Ladakh)",
+        "अरुणाचल प्रदेश",
+        "उत्तराखंड"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "सिक्किम को ल्हासा से जोड़ने वाला दर्रा कौन-सा है?",
+      "explanation": "जेलेप ला दर्रा सिक्किम को ल्हासा से जोड़ने वाला दर्रा है और यह सिक्किम में स्थित है।",
+      "hint": "यह सिक्किम के प्रमुख दर्रों में से एक है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "बनिहाल दर्रा",
+        "माना दर्रा",
+        "जेलेप ला दर्रा (Jelep La)",
+        "थालघाट दर्रा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "तुजू दर्रा (Tuzu Pass) इंफाल से किस स्थान जाने का मार्ग प्रदान करता है?",
+      "explanation": "तुजू दर्रा मणिपुर में स्थित है और इंफाल से म्यांमार जाने का मार्ग प्रदान करता है।",
+      "hint": "यह एक पड़ोसी देश है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "ढाका",
+        "थिम्पू",
+        "काठमांडू",
+        "म्यांमार (Myanmar)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी किस दर्रे के निकट से भारत में प्रवेश करती है?",
+      "explanation": "ब्रह्मपुत्र नदी अरुणाचल प्रदेश में यांग्याप दर्रे (Yangyap Pass) के निकट से भारत में प्रवेश करती है।",
+      "hint": "यह दर्रा अरुणाचल प्रदेश में है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "यांग्याप दर्रा (Yangyap Pass)",
+        "शिपकिला दर्रा",
+        "पालघाट दर्रा",
+        "खैबर दर्रा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "डोगेक्या श्रेणी में कौन-सा दर्रा स्थित है?",
+      "explanation": "डोगेक्या श्रेणी में सिक्किम राज्य का नाथुला दर्रा (Nathu La) स्थित है।",
+      "hint": "यह सिक्किम का सबसे चर्चित दर्रा है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "जोजिला दर्रा",
+        "नाथुला दर्रा (Nathu La)",
+        "रोहतांग दर्रा",
+        "बोमडिला दर्रा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "महाराष्ट्र में स्थित किस दर्रे से दिल्ली-मुंबई के प्रमुख सड़क व रेलमार्ग गुजरते हैं?",
+      "explanation": "थालघाट दर्रा (Thal Ghat) महाराष्ट्र में स्थित है, जिससे होकर दिल्ली और मुंबई के सड़क व रेलमार्ग गुजरते हैं।",
+      "hint": "यह पश्चिमी घाट का एक प्रमुख दर्रा है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "माना दर्रा",
+        "दीफू दर्रा",
+        "थालघाट दर्रा (Thal Ghat)",
+        "बुर्जिल दर्रा"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "हिमाचल प्रदेश का एक बड़ा पर्यटन आकर्षण स्थल कौन-सा दर्रा है?",
+      "explanation": "रोहतांग दर्रा (Rohtang Pass) हिमाचल प्रदेश में स्थित है और एक बड़ा पर्यटन आकर्षण स्थल है।",
+      "hint": "यह मनाली के पास स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "थालघाट दर्रा",
+        "जेलेप ला",
+        "तुजू दर्रा",
+        "रोहतांग दर्रा (Rohtang Pass)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "सतलुज नदी किस दर्रे के निकट से भारत में प्रवेश करती है?",
+      "explanation": "सतलुज नदी हिमाचल प्रदेश में शिपकिला दर्रे (Shipki La) के निकट से भारत में प्रवेश करती है।",
+      "hint": "यह हिमाचल प्रदेश का दर्रा है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "शिपकिला दर्रा (Shipki La)",
+        "यांग्याप दर्रा",
+        "बनिहाल दर्रा",
+        "भोरघाट दर्रा"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा दर्रा सतलुज नदी घाटी में स्थित है?",
+      "explanation": "शिपकिला दर्रा सतलुज नदी घाटी में स्थित है और भारत को तिब्बत से जोड़ता है।",
+      "hint": "इसी नदी के प्रवेश द्वार के पास यह दर्रा है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "नाथुला दर्रा",
+        "शिपकिला दर्रा (Shipki La)",
+        "दीफू दर्रा",
+        "पालघाट दर्रा"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा युग्म दर्रे और राज्य के संदर्भ में सही है?",
+      "explanation": "लिपुलेख दर्रा उत्तराखंड राज्य में स्थित है। अन्य दर्रों के राज्य विकल्पों में गलत दिए गए हैं।",
+      "hint": "कैलाश मानसरोवर मार्ग वाले राज्य को पहचानें।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "रोहतांग – सिक्किम",
+        "बोमडिला – हिमाचल प्रदेश",
+        "लिपुलेख – उत्तराखंड (Lipulekh – Uttarakhand)",
+        "नाथुला – मणिपुर"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "भोरघाट दर्रा (Bhor Ghat) किस राज्य में स्थित है?",
+      "explanation": "भोरघाट दर्रा महाराष्ट्र राज्य में स्थित है और पश्चिमी घाट पर्वतमाला का हिस्सा है।",
+      "hint": "यह थालघाट वाले ही राज्य में है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "केरल",
+        "राजस्थान",
+        "गुजरात",
+        "महाराष्ट्र (Maharashtra)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "अरुणाचल प्रदेश में स्थित दर्रों में से कौन-सा एक है?",
+      "explanation": "बोंडिला दर्रा अरुणाचल प्रदेश में स्थित है और तिब्बत तक मार्ग प्रदान करता है।",
+      "hint": "यह तवांग घाटी से जुड़ा है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "बोंडिला दर्रा (Bomdila Pass)",
+        "पीपली घाट",
+        "बनिहाल दर्रा",
+        "जेलेप ला"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "ब्रह्मपुत्र नदी भारत के किस राज्य से प्रवेश करती है?",
+      "explanation": "ब्रह्मपुत्र नदी भारत में अरुणाचल प्रदेश राज्य से प्रवेश करती है।",
+      "hint": "यह पूर्वोत्तर भारत का राज्य है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "सिक्किम",
+        "अरुणाचल प्रदेश (Arunachal Pradesh)",
+        "हिमाचल प्रदेश",
+        "मणिपुर"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "दीफू दर्रा (Diphu Pass) किस राज्य में स्थित है?",
+      "explanation": "दीफू दर्रा अरुणाचल प्रदेश राज्य में स्थित है और भारत-म्यांमार सीमा पर है।",
+      "hint": "यह यांग्याप वाले ही राज्य में है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "मणिपुर",
+        "केरल",
+        "अरुणाचल प्रदेश (Arunachal Pradesh)",
+        "उत्तराखंड"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "मनाली को लेह से जोड़ने वाला प्रमुख दर्रा कौन-सा है?",
+      "explanation": "बड़ा लाचा ला दर्रा हिमाचल प्रदेश में स्थित है और मनाली को लेह से जोड़ने वाले मार्गों में आता है।",
+      "hint": "यह 4890 मीटर की ऊँचाई पर स्थित है।",
+      "difficulty": "Easy",
+      "topic": "भारत के प्रमुख दर्रे (Mountain Passes)",
+      "reference": "",
+      "options": [
+        "थालघाट दर्रा",
+        "पालघाट दर्रा",
+        "तुजू दर्रा",
+        "बड़ा लाचा ला (Bara Lacha La)"
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "aiGeneratedDisclaimer": false,
+  "createdAt": "2026-12-22T13:21:00Z"
+}
