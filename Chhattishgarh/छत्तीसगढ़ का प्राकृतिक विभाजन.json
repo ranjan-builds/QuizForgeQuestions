@@ -1,0 +1,774 @@
+{
+  "id": "quiz_c7g4p9m2_k8x3r",
+  "title": "छत्तीसगढ़ का प्राकृतिक विभाजन",
+  "subject": "Chhattisgarh Geography",
+  "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन",
+  "difficulty": "Medium",
+  "language": "hindi",
+  "config": {
+    "subject": "Chhattisgarh Geography",
+    "customSubject": "",
+    "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+    "subtopic": "",
+    "language": "hindi",
+    "questionCount": 40,
+    "difficulty": "Medium",
+    "format": "single_select",
+    "timerMinutes": 14,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) को सामान्यतः कितने प्रमुख प्राकृतिक विभागों में विभाजित किया जाता है?",
+      "options": [
+        "तीन विभाग (Three divisions)",
+        "चार विभाग (Four divisions)",
+        "पाँच विभाग (Five divisions)",
+        "छह विभाग (Six divisions)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "छत्तीसगढ़ को मुख्यतः चार प्राकृतिक विभागों — पूर्वी बघेलखंड का पठार, जशपुर-सामरी पाट प्रदेश, महानदी बेसिन और दंडकारण्य का पठार — में बाँटा जाता है।",
+      "hint": "यह संख्या दिशाओं की मूल संख्या के बराबर है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "क्षेत्रफल की दृष्टि से छत्तीसगढ़ (Chhattisgarh) का सबसे छोटा प्राकृतिक विभाग कौन-सा है?",
+      "options": [
+        "पूर्वी बघेलखंड का पठार (Eastern Baghelkhand Plateau)",
+        "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region)",
+        "महानदी बेसिन (Mahanadi Basin)",
+        "दंडकारण्य का पठार (Dandakaranya Plateau)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) राज्य के उत्तरी-पूर्वी भाग में स्थित है और क्षेत्रफल के अनुसार सबसे छोटा प्राकृतिक विभाग है।",
+      "hint": "यह प्रदेश पाट भूमि के लिए प्रसिद्ध है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) का सबसे बड़ा प्राकृतिक विभाग क्षेत्रफल के आधार पर कौन-सा है?",
+      "options": [
+        "महानदी बेसिन (Mahanadi Basin)",
+        "दंडकारण्य का पठार (Dandakaranya Plateau)",
+        "पूर्वी बघेलखंड का पठार (Eastern Baghelkhand Plateau)",
+        "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "महानदी बेसिन (Mahanadi Basin) जिसे छत्तीसगढ़ का मैदान (Chhattisgarh Plain) भी कहा जाता है, राज्य के लगभग आधे से अधिक क्षेत्रफल पर फैला सबसे बड़ा विभाग है।",
+      "hint": "इसे राज्य का धान का कटोरा भी कहा जाता है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा उप-विभाग पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) का हिस्सा नहीं है?",
+      "options": [
+        "सुहागपुर बेसिन (Suhagpur Basin)",
+        "देवगढ़ की पहाड़ियाँ (Devgarh Hills)",
+        "सरगुजा बेसिन (Surguja Basin)",
+        "पेंड्रा-लोरमी का पठार (Pendra-Lormi Plateau)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "पेंड्रा-लोरमी का पठार (Pendra-Lormi Plateau) महानदी बेसिन (Mahanadi Basin) की सीमांत उच्चभूमि का भाग है, जबकि सुहागपुर, देवगढ़ और सरगुजा बेसिन पूर्वी बघेलखंड के पठार में आते हैं।",
+      "hint": "यह पठार बिलासपुर-मुंगेली क्षेत्र के पास स्थित है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 5,
+      "type": "matching",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के प्राकृतिक विभागों का उनकी प्रमुख विशेषताओं से सही मिलान कीजिए।",
+      "pairs": [
+        {
+          "left": "पूर्वी बघेलखंड का पठार (Eastern Baghelkhand Plateau)",
+          "right": "बस्तर की उच्चभूमि एवं बैलाडीला लौह अयस्क क्षेत्र (Bastar Highlands & Bailadila)"
+        },
+        {
+          "left": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region)",
+          "right": "महानदी एवं गंगा अपवाह तंत्रों के बीच जल-विभाजक (Water Divide)"
+        },
+        {
+          "left": "महानदी बेसिन (Mahanadi Basin)",
+          "right": "राज्य का सबसे ऊँचा एवं क्षेत्रफल में सबसे छोटा पाट प्रदेश (Highest & Smallest Pat)"
+        },
+        {
+          "left": "दंडकारण्य का पठार (Dandakaranya Plateau)",
+          "right": "छत्तीसगढ़ का मैदान एवं धान उत्पादन का प्रमुख क्षेत्र (Chhattisgarh Plain)"
+        }
+      ],
+      "correctMapping": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "explanation": "पूर्वी बघेलखंड का पठार महानदी और गंगा अपवाह तंत्रों के बीच जल-विभाजक है तथा जशपुर-सामरी पाट प्रदेश सबसे छोटा व ऊँचा पाट क्षेत्र है। महानदी बेसिन को छत्तीसगढ़ का मैदान कहा जाता है और दंडकारण्य का पठार दक्षिण में बैलाडीला लौह अयस्क के लिए जाना जाता है।",
+      "hint": "जल-विभाजक, पाट प्रदेश, मैदान और बैलाडीला को अलग-अलग पहचानें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) में मुख्यतः कौन-से जिले शामिल हैं?",
+      "options": [
+        "जशपुर, बलरामपुर और सरगुजा (Jashpur, Balrampur, Surguja)",
+        "कोरिया, सूरजपुर और मनेंद्रगढ़ (Korea, Surajpur, Manendragarh)",
+        "रायगढ़, जांजगीर और सक्ती (Raigarh, Janjgir, Sakti)",
+        "कांकेर, कोंडागाँव और नारायणपुर (Kanker, Kondagaon, Narayanpur)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) मुख्य रूप से जशपुर, बलरामपुर और सरगुजा के उच्च पठारी हिस्सों में फैला है।",
+      "hint": "यह समूह उत्तर-पूर्वी सीमा से सटा हुआ है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) में किस क्रम की चट्टानों की प्रमुखता मिलती है?",
+      "options": [
+        "गोंडवाना क्रम (Gondwana System)",
+        "विंध्य क्रम (Vindhyan System)",
+        "कड़प्पा क्रम (Cuddapah System)",
+        "दक्कन ट्रैप (Deccan Trap)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) में गोंडवाना क्रम (Gondwana System) की चट्टानें पाई जाती हैं, जो कोयला भंडार के लिए प्रसिद्ध हैं।",
+      "hint": "यह भूवैज्ञानिक क्रम भारत में कोयले के लिए जाना जाता है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 8,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) को कोयला संसाधनों की दृष्टि से महत्वपूर्ण माना जाता है।",
+      "reason": "इस क्षेत्र में गोंडवाना क्रम (Gondwana System) की तलछटी चट्टानों का विस्तार पाया जाता है।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 0,
+      "explanation": "गोंडवाना क्रम (Gondwana System) की चट्टानों में कोयले के भंडार मिलते हैं, इसलिए यहाँ कोयला संसाधनों की उपस्थिति का सीधा भूवैज्ञानिक कारण मौजूद है।",
+      "hint": "चट्टानों के क्रम और कोयला निर्माण के संबंध पर विचार करें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) में 'पाट' (Pat) शब्द का सामान्य भौगोलिक अर्थ क्या है?",
+      "options": [
+        "गहरी नदी घाटी (Deep River Valley)",
+        "समतल शीर्ष वाला ज्वालामुखीय/बेसाल्ट पठार (Flat-topped Plateau)",
+        "रेतीला तटीय मैदान (Sandy Coastal Plain)",
+        "चूना पत्थर की गुफा (Limestone Cave)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "छत्तीसगढ़ के संदर्भ में पाट (Pat) का अर्थ सपाट या समतल शीर्ष वाले पठार से है, जो लावा/बेसाल्ट एवं लैटेराइट आवरण से बने होते हैं।",
+      "hint": "मेनपाट और जारंगपाट की आकृति याद करें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा पाट जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) से संबंधित है?",
+      "options": [
+        "मैनपाट (Mainpat)",
+        "अबूझमाड़ (Abujhmad)",
+        "केशकाल घाटी (Keshkal Ghat)",
+        "छुईखदान बेसिन (Khairagarh-Chhuikhadan Basin)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "मैनपाट (Mainpat) सरगुजा जिले में स्थित प्रमुख पाट है, जिसे छत्तीसगढ़ का शिमला भी कहा जाता है।",
+      "hint": "यह तिब्बती शरणार्थी बसाहट के लिए भी चर्चित है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "महानदी बेसिन (Mahanadi Basin) को किन दो मुख्य उप-वर्गों में बाँटकर पढ़ा जाता है?",
+      "options": [
+        "छत्तीसगढ़ का मैदान और सीमांत उच्चभूमि (Chhattisgarh Plain & Border Highlands)",
+        "पाट प्रदेश और दंडकारण्य (Pat Region & Dandakaranya)",
+        "उत्तर बेसिन और दक्षिण बेसिन (North Basin & South Basin)",
+        "डेल्टा क्षेत्र और तटीय मैदान (Delta Zone & Coastal Plain)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "महानदी बेसिन (Mahanadi Basin) के मध्य भाग को छत्तीसगढ़ का मैदान (Chhattisgarh Plain) तथा इसके चारों ओर की पहाड़ियों को सीमांत उच्चभूमि (Border Highlands) कहते हैं।",
+      "hint": "एक भाग समतल मध्य भाग है और दूसरा परिधीय पहाड़ियाँ।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के मैदान में मुख्यतः किस प्रकार की चट्टानों का विस्तार मिलता है?",
+      "options": [
+        "कड़प्पा क्रम (Cuddapah System)",
+        "शिवालिक क्रम (Siwalik System)",
+        "राजमहल ट्रैप (Rajmahal Trap)",
+        "अरावली क्रम (Aravalli System)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "महानदी बेसिन (Mahanadi Basin) में कड़प्पा क्रम (Cuddapah System) की चट्टानें प्रमुख हैं, जिनमें चूना पत्थर और डोलोमाइट के व्यापक भंडार मिलते हैं।",
+      "hint": "सीमेंट उद्योग के कच्चे माल से इसका संबंध है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 13,
+      "type": "matching",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के उप-विभागों का उनके संबंधित मुख्य विभाग से मिलान कीजिए।",
+      "pairs": [
+        {
+          "left": "सिंगरौली बेसिन (Singrauli Basin)",
+          "right": "दंडकारण्य का पठार (Dandakaranya Plateau)"
+        },
+        {
+          "left": "पेंड्रा-लोरमी पठार (Pendra-Lormi Plateau)",
+          "right": "पूर्वी बघेलखंड का पठार (Eastern Baghelkhand Plateau)"
+        },
+        {
+          "left": "अबूझमाड़ पहाड़ियाँ (Abujhmad Hills)",
+          "right": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region)"
+        },
+        {
+          "left": "जमीरपाठ (Jamirpat)",
+          "right": "महानदी बेसिन (Mahanadi Basin)"
+        }
+      ],
+      "correctMapping": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "सिंगरौली बेसिन पूर्वी बघेलखंड के पठार का भाग है, पेंड्रा-लोरमी पठार महानदी बेसिन की सीमांत उच्चभूमि है, अबूझमाड़ दंडकारण्य में आता है और जमीरपाठ पाट प्रदेश से जुड़ा है।",
+      "hint": "उत्तर-दक्षिण दिशा के अनुसार क्षेत्रों को अलग करें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "दंडकारण्य के पठार (Dandakaranya Plateau) को सामान्यतः किस भौगोलिक क्षेत्र में रखा जाता है?",
+      "options": [
+        "उत्तरी छत्तीसगढ़ (Northern Chhattisgarh)",
+        "मध्य छत्तीसगढ़ (Central Chhattisgarh)",
+        "दक्षिणी छत्तीसगढ़ (Southern Chhattisgarh)",
+        "पूर्वी छत्तीसगढ़ (Eastern Chhattisgarh)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "दंडकारण्य का पठार (Dandakaranya Plateau) बस्तर संभाग सहित दक्षिणी छत्तीसगढ़ (Southern Chhattisgarh) में विस्तृत है।",
+      "hint": "इसे बस्तर का पठार भी कहा जाता है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 15,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "महानदी बेसिन (Mahanadi Basin) को छत्तीसगढ़ (Chhattisgarh) का धान का कटोरा कहा जाता है।",
+      "reason": "यह क्षेत्र राज्य के कुल भौगोलिक क्षेत्रफल का लगभग 80% भाग घेरता है।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 2,
+      "explanation": "महानदी बेसिन में जलोढ़/कन्हार-मटासी मृदा और सिंचाई सुविधाओं के कारण धान उत्पादन अधिक होता है, लेकिन इसका क्षेत्रफल 80% नहीं है।",
+      "hint": "केवल प्रतिशत के आँकड़े की सत्यता जाँचें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "कन्हार बेसिन (Kanhar Basin) और हसदो-रामपुर बेसिन (Hasdeo-Rampur Basin) किस प्राकृतिक विभाग के अंतर्गत आते हैं?",
+      "options": [
+        "पूर्वी बघेलखंड का पठार (Eastern Baghelkhand Plateau)",
+        "दंडकारण्य का पठार (Dandakaranya Plateau)",
+        "महानदी बेसिन (Mahanadi Basin)",
+        "बस्तर का मैदान (Bastar Plain)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "कन्हार और हसदो-रामपुर बेसिन उत्तरी छत्तीसगढ़ में पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) के उप-विभागों के रूप में माने जाते हैं।",
+      "hint": "ये दोनों नदियाँ उत्तरी क्षेत्र से जुड़ी हैं।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "बैलाडीला की पहाड़ियाँ (Bailadila Hills) किस खनिज के लिए विशेष रूप से प्रसिद्ध हैं?",
+      "options": [
+        "बॉक्साइट (Bauxite)",
+        "लौह अयस्क (Iron Ore)",
+        "चूना पत्थर (Limestone)",
+        "हीरा (Diamond)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "दंडकारण्य के पठार (Dandakaranya Plateau) में स्थित बैलाडीला की पहाड़ियाँ उच्च कोटि के लौह अयस्क (Iron Ore) के लिए प्रसिद्ध हैं।",
+      "hint": "इनका आकार बैल के कूबड़ जैसा माना जाता है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के प्राकृतिक विभाजन में 'सीमांत उच्चभूमि' (Border Highlands) का मुख्य कार्य क्या है?",
+      "options": [
+        "महानदी बेसिन को चारों ओर से घेरना (Encircling Mahanadi Basin)",
+        "केवल तटीय कटाव रोकना (Preventing Coastal Erosion)",
+        "रेगिस्तानीकरण को बढ़ाना (Increasing Desertification)",
+        "डेल्टा का निर्माण करना (Forming Deltas)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "सीमांत उच्चभूमि (Border Highlands) महानदी बेसिन (Mahanadi Basin) के चारों ओर स्थित पठारों और पहाड़ियों की मेखला है।",
+      "hint": "नाम में 'सीमांत' शब्द इसकी स्थिति बताता है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) में बॉक्साइट (Bauxite) का संचय मुख्यतः किस शैल-आवरण में मिलता है?",
+      "options": [
+        "लैटेराइट (Laterite)",
+        "बलुआ पत्थर (Sandstone)",
+        "स्लेट (Slate)",
+        "क्वार्ट्ज़ाइट (Quartzite)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "पाट प्रदेशों की ऊपरी सतह पर अपक्षय से बनी लैटेराइट (Laterite) मिट्टी/शैल-आवरण में बॉक्साइट (Bauxite) के भंडार मिलते हैं।",
+      "hint": "यह उष्णकटिबंधीय अपक्षय से बनी लाल-भूरी परत है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 20,
+      "type": "single_select",
+      "question": "सरगुजा बेसिन (Surguja Basin) और देवगढ़ की पहाड़ियाँ (Devgarh Hills) किस दिशा में स्थित हैं?",
+      "options": [
+        "उत्तरी छत्तीसगढ़ (Northern Chhattisgarh)",
+        "दक्षिणी छत्तीसगढ़ (Southern Chhattisgarh)",
+        "दक्षिण-पश्चिमी छत्तीसगढ़ (South-Western Chhattisgarh)",
+        "दक्षिण-पूर्वी छत्तीसगढ़ (South-Eastern Chhattisgarh)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "सरगुजा बेसिन (Surguja Basin) और देवगढ़ की पहाड़ियाँ (Devgarh Hills) उत्तरी छत्तीसगढ़ के पूर्वी बघेलखंड पठार क्षेत्र में स्थित हैं।",
+      "hint": "यह सरगुजा संभाग का हिस्सा है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 21,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) का क्षेत्रफल छत्तीसगढ़ (Chhattisgarh) के सभी प्राकृतिक विभागों में सबसे कम है।",
+      "reason": "यह प्रदेश मुख्यतः पूर्वी बघेलखंड के पठार के दक्षिण में स्थित एक विस्तृत नदी-मैदान है।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 2,
+      "explanation": "जशपुर-सामरी पाट प्रदेश सबसे छोटा विभाग अवश्य है, लेकिन यह नदी-मैदान नहीं बल्कि उच्च पाट पठार है।",
+      "hint": "पाट प्रदेश की स्थलाकृति मैदान से भिन्न होती है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "निम्नलिखित में से किस प्राकृतिक विभाग में धारवाड़ क्रम (Dharwar System) की चट्टानों का विशेष महत्व है?",
+      "options": [
+        "दंडकारण्य का पठार (Dandakaranya Plateau)",
+        "छत्तीसगढ़ का मध्य मैदान (Central Plain of Chhattisgarh)",
+        "जलोढ़ नदी कछार (Alluvial Riverine Tract)",
+        "समुद्री तटीय पट्टी (Coastal Strip)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "दंडकारण्य के पठार (Dandakaranya Plateau) में आर्कियन-धारवाड़ शैल समूह की उपस्थिति धात्विक खनिजों (विशेषकर लौह अयस्क) के लिए अनुकूल है।",
+      "hint": "यह दक्षिण भारत के खनिज पट्टे से जुड़ा क्षेत्र है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 23,
+      "type": "matching",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के भौगोलिक स्थलों का उनके संबद्ध विवरण से मिलान कीजिए।",
+      "pairs": [
+        {
+          "left": "मैनपाट (Mainpat)",
+          "right": "दक्षिण में लौह अयस्क पहाड़ी (Southern Iron Ore Hill)"
+        },
+        {
+          "left": "बैलाडीला (Bailadila)",
+          "right": "मध्य बेसिन की सीमांत उच्चभूमि (Border Upland of Basin)"
+        },
+        {
+          "left": "पेंड्रा-लोरमी (Pendra-Lormi)",
+          "right": "उत्तरी पाट क्षेत्र का पठार (Northern Pat Plateau)"
+        },
+        {
+          "left": "सुहागपुर (Suhagpur)",
+          "right": "पूर्वी बघेलखंड का बेसिन (Eastern Baghelkhand Basin)"
+        }
+      ],
+      "correctMapping": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "explanation": "मैनपाट उत्तरी पाट क्षेत्र का पठार है, बैलाडीला दक्षिण की लौह अयस्क पहाड़ी है, पेंड्रा-लोरमी महानदी बेसिन की सीमांत उच्चभूमि है और सुहागपुर पूर्वी बघेलखंड का बेसिन है।",
+      "hint": "प्रत्येक नाम के साथ उसकी दिशा और खनिज/आकृति मिलाएँ।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "पूर्वी बघेलखंड का पठार (Eastern Baghelkhand Plateau) किस अपवाह तंत्र के विभाजन में भूमिका निभाता है?",
+      "options": [
+        "गंगा और महानदी तंत्र (Ganga & Mahanadi Systems)",
+        "सिंधु और नर्मदा तंत्र (Indus & Narmada Systems)",
+        "कावेरी और कृष्णा तंत्र (Cauvery & Krishna Systems)",
+        "ब्रह्मपुत्र और ताप्ती तंत्र (Brahmaputra & Tapti Systems)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "उत्तरी उच्चभूमि व पूर्वी बघेलखंड का पठार (Eastern Baghelkhand Plateau) गंगा/सोन तथा महानदी अपवाह तंत्रों के बीच जल-विभाजक का कार्य करता है।",
+      "hint": "उत्तर की नदियाँ गंगा की ओर और मध्य की महानदी की ओर बहती हैं।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के प्राकृतिक विभाजन का अध्ययन करते समय 'बेसिन' (Basin) शब्द से क्या आशय है?",
+      "options": [
+        "नदी एवं उसकी सहायक नदियों द्वारा अपवाहित क्षेत्र (Drained Area)",
+        "केवल हिमनद निर्मित झील (Glacial Lake)",
+        "ज्वालामुखी का मुख (Volcanic Crater)",
+        "प्रवाल द्वीप समूह (Coral Archipelago)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "भूगोल में बेसिन (Basin) उस विस्तृत क्षेत्र को कहते हैं जिसका जल मुख्य नदी व उसकी सहायक नदियों द्वारा एकत्रित होकर बहाया जाता है।",
+      "hint": "महानदी बेसिन इसी अवधारणा का उदाहरण है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा विकल्प जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) की स्थिति का सबसे सटीक वर्णन करता है?",
+      "options": [
+        "छत्तीसगढ़ का उत्तर-पूर्वी उच्च पठारी भाग (North-Eastern Upland)",
+        "छत्तीसगढ़ का पश्चिमी रेतीला भाग (Western Sandy Tract)",
+        "छत्तीसगढ़ का दक्षिण-पश्चिमी तटीय भाग (South-Western Coast)",
+        "छत्तीसगढ़ का मध्य जलोढ़ दोआब (Central Alluvial Doab)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) राज्य के उत्तर-पूर्वी हिस्से में स्थित उच्च पठारी विभाग है।",
+      "hint": "झारखंड सीमा के निकट यह क्षेत्र पड़ता है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 27,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "पेंड्रा-लोरमी का पठार (Pendra-Lormi Plateau) महानदी बेसिन (Mahanadi Basin) के अध्ययन में महत्वपूर्ण है।",
+      "reason": "यह पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) का उप-विभाग नहीं है, बल्कि महानदी बेसिन की सीमांत उच्चभूमि से जुड़ा है।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 1,
+      "explanation": "दोनों कथन सत्य हैं कि पेंड्रा-लोरमी पठार महानदी बेसिन से जुड़ा है और पूर्वी बघेलखंड का हिस्सा नहीं है, परंतु यह तथ्य इसके महत्व की पूर्ण व्याख्या नहीं करता।",
+      "hint": "जाँचें कि क्या कारण केवल वर्गीकरण बताता है या महत्व का संपूर्ण कारण देता है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के किस प्राकृतिक विभाग में वनों का सघन विस्तार तथा जनजातीय बाहुल्य अधिक देखा जाता है?",
+      "options": [
+        "दंडकारण्य का पठार (Dandakaranya Plateau)",
+        "रायपुर-दुर्ग शहरी पट्टी (Raipur-Durg Urban Belt)",
+        "शिवनाथ-महानदी संगम मैदान (Seonath-Mahanadi Confluence)",
+        "जांजगीर-चांपा समतल क्षेत्र (Janjgir-Champa Plain)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "दंडकारण्य का पठार (Dandakaranya Plateau) सघन वनों, पहाड़ियों और जनजातीय जनसंख्या के लिए विशेष रूप से पहचाना जाता है।",
+      "hint": "बस्तर अंचल इसी पठार में आता है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 29,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) की MCQ तैयारी में प्राकृतिक विभाजन को दो भागों में बाँटकर पढ़ने का मुख्य लाभ क्या है?",
+      "options": [
+        "उत्तर व दक्षिण के विभागों की तुलना आसान होती है (Easier Comparison)",
+        "खनिजों की संख्या घट जाती है (Reduces Minerals)",
+        "जिलों की सीमाएँ समाप्त हो जाती हैं (Removes Borders)",
+        "वर्षा का वितरण एक समान हो जाता है (Equalizes Rainfall)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "विभागों को व्यवस्थित क्रम में पढ़ने से उत्तरी पठार-पाट क्षेत्रों और दक्षिणी-मध्य क्षेत्रों के उप-विभागों व चट्टानों में भ्रम नहीं होता।",
+      "hint": "यह एक अध्ययन-रणनीति से जुड़ा प्रश्न है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "निम्नलिखित में से किस क्षेत्र को 'छत्तीसगढ़ का मैदान' (Chhattisgarh Plain) के पर्याय के रूप में जाना जाता है?",
+      "options": [
+        "महानदी बेसिन (Mahanadi Basin)",
+        "सामरी पाट (Samri Pat)",
+        "जशपुर पाट (Jashpur Pat)",
+        "दंडकारण्य उच्चभूमि (Dandakaranya Highlands)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "महानदी और उसकी सहायक नदियों द्वारा निर्मित मध्य भाग को छत्तीसगढ़ का मैदान (Chhattisgarh Plain) कहा जाता है।",
+      "hint": "राज्य की सबसे बड़ी नदी इसी बेसिन में बहती है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) में उल्लिखित 'सुहागपुर' (Suhagpur) किस प्रकार की भौगोलिक इकाई है?",
+      "options": [
+        "बेसिन (Basin)",
+        "डेल्टा (Delta)",
+        "लगून (Lagoon)",
+        "द्वीप (Island)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "सुहागपुर बेसिन (Suhagpur Basin) पूर्वी बघेलखंड के पठार के प्रमुख उप-विभागों में गिना जाता है।",
+      "hint": "यह गोंडवाना कोयला क्षेत्र से जुड़ा बेसिन है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 32,
+      "type": "single_select",
+      "question": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) के संदर्भ में कौन-सा कथन सही है?",
+      "options": [
+        "यह क्षेत्रफल में सबसे छोटा प्राकृतिक विभाग है (Smallest Division)",
+        "यह राज्य का सबसे निचला तटीय क्षेत्र है (Lowest Coastal Area)",
+        "यह केवल रायपुर संभाग में स्थित है (Only in Raipur)",
+        "इसमें कोई पठारी भाग नहीं है (No Plateau)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) क्षेत्रफल की दृष्टि से सबसे छोटा और ऊँचाई की दृष्टि से विशिष्ट प्राकृतिक विभाग है।",
+      "hint": "तुलनात्मक आकार पर ध्यान दें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 33,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "दंडकारण्य का पठार (Dandakaranya Plateau) छत्तीसगढ़ (Chhattisgarh) के प्राकृतिक विभाजन का एक प्रमुख अंग है।",
+      "reason": "यह क्षेत्र मुख्य रूप से मध्य छत्तीसगढ़ के मैदान में स्थित है।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 2,
+      "explanation": "दंडकारण्य का पठार प्रमुख प्राकृतिक विभाग है, परंतु इसकी अवस्थिति मध्य मैदान में नहीं बल्कि दक्षिणी छत्तीसगढ़ में है।",
+      "hint": "दंडकारण्य की दिशा जाँचें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "महानदी बेसिन (Mahanadi Basin) के बाद अगला प्रमुख प्राकृतिक विभाग कौन-सा है जो दक्षिणी भाग की उच्चभूमि को दर्शाता है?",
+      "options": [
+        "दंडकारण्य का पठार (Dandakaranya Plateau)",
+        "मालवा का पठार (Malwa Plateau)",
+        "छोटानागपुर का मुख्य भाग (Main Chotanagpur)",
+        "मेघालय का पठार (Meghalaya Plateau)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "महानदी बेसिन के दक्षिण में दंडकारण्य का पठार (Dandakaranya Plateau) फैला है, जो दक्षिण छत्तीसगढ़ की प्रमुख भू-आकृतिक इकाई है।",
+      "hint": "यह बस्तर संभाग का आधार है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा जोड़ा सही है?",
+      "options": [
+        "देवगढ़ की पहाड़ियाँ — पूर्वी बघेलखंड का पठार (Devgarh Hills — Eastern Baghelkhand)",
+        "बैलाडीला — जशपुर-सामरी पाट (Bailadila — Jashpur-Samri Pat)",
+        "मैनपाट — महानदी मैदान (Mainpat — Mahanadi Plain)",
+        "सुहागपुर — दंडकारण्य (Suhagpur — Dandakaranya)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "देवगढ़ की पहाड़ियाँ (Devgarh Hills) पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) के अंतर्गत आती हैं।",
+      "hint": "उत्तरी छत्तीसगढ़ की पहाड़ियों को पहचानें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के प्राकृतिक विभाजन में किस विभाग का विस्तार सबसे कम जिलों में केंद्रित पाट-श्रृंखला के रूप में देखा जाता है?",
+      "options": [
+        "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region)",
+        "महानदी बेसिन (Mahanadi Basin)",
+        "दंडकारण्य का पठार (Dandakaranya Plateau)",
+        "रायपुर-दुर्ग बेसिन (Raipur-Durg Basin)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "जशपुर-सामरी पाट प्रदेश (Jashpur-Samri Pat Region) उत्तरी-पूर्वी सीमा पर स्थित सीमित व सुस्पष्ट पाट विभाग है।",
+      "hint": "यह सबसे छोटा प्राकृतिक विभाग है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के प्राकृतिक विभाजन के प्रश्न हल करते समय 'गोंडवाना क्रम' (Gondwana System) का उल्लेख आने पर किस संसाधन पर ध्यान जाता है?",
+      "options": [
+        "कोयला (Coal)",
+        "सोना (Gold)",
+        "नमक (Salt)",
+        "अबरख (Mica)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "गोंडवाना क्रम (Gondwana System) की चट्टानें भारत व छत्तीसगढ़ में कोयला (Coal) भंडार के लिए जानी जाती हैं।",
+      "hint": "ऊर्जा खनिज से संबंधित विकल्प चुनें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 38,
+      "type": "single_select",
+      "question": "निम्नलिखित में से किस प्राकृतिक विभाग का अध्ययन आगामी भाग में महानदी बेसिन के साथ किया जाता है?",
+      "options": [
+        "दंडकारण्य का पठार (Dandakaranya Plateau)",
+        "अरावली श्रेणी (Aravalli Range)",
+        "हिमालय तराई (Himalayan Terai)",
+        "कच्छ का रण (Rann of Kutch)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "छत्तीसगढ़ के प्राकृतिक विभाजन के दूसरे भाग में महानदी बेसिन (Mahanadi Basin) और दंडकारण्य का पठार (Dandakaranya Plateau) का अध्ययन किया जाता है।",
+      "hint": "यह दक्षिणी पठारी विभाग है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "छत्तीसगढ़ (Chhattisgarh) के किस प्राकृतिक विभाग में 'हसदो-रामपुर बेसिन' (Hasdeo-Rampur Basin) का उल्लेख मिलता है?",
+      "options": [
+        "पूर्वी बघेलखंड का पठार (Eastern Baghelkhand Plateau)",
+        "दंडकारण्य का पठार (Dandakaranya Plateau)",
+        "बस्तर का मैदान (Bastar Plain)",
+        "नर्मदा घाटी (Narmada Valley)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "हसदो-रामपुर बेसिन (Hasdeo-Rampur Basin) पूर्वी बघेलखंड के पठार (Eastern Baghelkhand Plateau) के उप-विभागों में सम्मिलित है।",
+      "hint": "यह उत्तरी कोयला क्षेत्र से जुड़ा बेसिन है।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "CGPSC व CG Vyapam परीक्षाओं के लिए प्राकृतिक विभाजन का मुख्य आधार क्या माना जाता है?",
+      "options": [
+        "उच्चावच, भूवैज्ञानिक संरचना और अपवाह तंत्र (Relief, Geology & Drainage)",
+        "केवल नगर निगमों की संख्या (Municipal Count)",
+        "केवल रेल लाइनों की लंबाई (Railway Length)",
+        "केवल भाषाई बोलियाँ (Dialects)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "प्राकृतिक विभाजन उच्चावच (Relief), शैल-संरचना (Geology) और अपवाह तंत्र (Drainage) के आधार पर किया जाता है।",
+      "hint": "भौतिक भूगोल के तीन मूल स्तंभ याद करें।",
+      "difficulty": "Medium",
+      "topic": "छत्तीसगढ़ का प्राकृतिक विभाजन (Physiographic Divisions of Chhattisgarh)",
+      "reference": ""
+    }
+  ],
+  "aiGeneratedDisclaimer": false,
+  "createdAt": "2026-12-24T16:26:00Z",
+  "updatedAt": "2026-12-24T16:37:02.127Z"
+}
