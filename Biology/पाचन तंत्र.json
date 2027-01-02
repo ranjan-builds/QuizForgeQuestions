@@ -1,0 +1,980 @@
+{
+  "id": "quiz_d8k3m9p2a7_x4n9q2w8",
+  "title": "पाचन तंत्र",
+  "subject": "Biology",
+  "topic": "पाचन तंत्र (Digestive System)",
+  "difficulty": "Medium",
+  "language": "hindi",
+  "config": {
+    "subject": "Biology",
+    "customSubject": "",
+    "topic": "पाचन तंत्र (Digestive System)",
+    "subtopic": "",
+    "language": "hindi",
+    "questionCount": 50,
+    "difficulty": "Medium",
+    "format": "single_select",
+    "timerMinutes": 17,
+    "includeExplanations": true,
+    "includeHints": true,
+    "includeLabels": true,
+    "includeReferences": false,
+    "negativeMarking": false,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "instantFeedback": true,
+    "customInstructions": ""
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single_select",
+      "question": "पाचन क्रिया में प्रोटीन (Protein) अंततः किस सरल पदार्थ में परिवर्तित हो जाता है?",
+      "options": [
+        "ग्लूकोज (Glucose)",
+        "अमीनो अम्ल (Amino Acid)",
+        "वसीय अम्ल (Fatty Acid)",
+        "ग्लिसरॉल (Glycerol)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "पाचन तंत्र में प्रोटीन एंजाइमों की सहायता से टूटकर अमीनो अम्ल (Amino Acid) में बदल जाता है। शरीर इन्हीं इकाइयों का उपयोग ऊतकों के निर्माण में करता है।",
+      "hint": "प्रोटीन की सबसे छोटी संरचनात्मक इकाई का नाम सोचें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 2,
+      "type": "single_select",
+      "question": "बड़ी आंत (Large Intestine) का प्रमुख कार्य निम्नलिखित में से क्या है?",
+      "options": [
+        "प्रोटीन का पूर्ण पाचन",
+        "वसा का इमल्सीकरण",
+        "जल का अवशोषण",
+        "पित्त रस का निर्माण"
+      ],
+      "correctAnswer": 2,
+      "explanation": "बड़ी आंत (Large Intestine) का मुख्य कार्य अपचित भोजन से जल और खनिज लवणों का अवशोषण करना है। इससे मल अर्ध-ठोस रूप में बनता है।",
+      "hint": "यह अंग भोजन को पचाने के बजाय तरल संतुलन बनाए रखता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 3,
+      "type": "single_select",
+      "question": "आहार नाल (Alimentary Canal) के किस भाग से हाइड्रोक्लोरिक अम्ल (HCl) का स्रावण होता है?",
+      "options": [
+        "ग्रसिका (Esophagus)",
+        "ग्रहणी (Duodenum)",
+        "आमाशय (Stomach)",
+        "मलाशय (Rectum)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "आमाशय (Stomach) की जठर ग्रंथियों से हाइड्रोक्लोरिक अम्ल (HCl) स्रावित होता है। यह माध्यम को अम्लीय बनाकर पेप्सिन को सक्रिय करता है।",
+      "hint": "यह थैलीनुमा अंग भोजन के मंथन का मुख्य केंद्र है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 4,
+      "type": "single_select",
+      "question": "दूध की प्रोटीन (Casein) को पचाने वाला प्रमुख एंजाइम कौन-सा है?",
+      "options": [
+        "लाइपेज (Lipase)",
+        "रेजिन (Resin)",
+        "रेनिन (Rennin)",
+        "माल्टेज (Maltase)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "रेनिन (Rennin) एंजाइम दूध की प्रोटीन कैसीन को दही जैसे थक्के में बदलकर उसके पाचन में सहायता करता है। यह शिशुओं में विशेष रूप से सक्रिय होता है।",
+      "hint": "इसका नाम एक अन्य एंजाइम रेनिन (Renin) से मिलता-जुलता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 5,
+      "type": "matching",
+      "question": "पाचन तंत्र के अंगों और स्रावों का उनके सही कार्यों या विशेषताओं से मिलान कीजिए।",
+      "pairs": [
+        {
+          "left": "यकृत (Liver)",
+          "right": "वसा का इमल्सीकरण करने वाला रस"
+        },
+        {
+          "left": "आमाशय (Stomach)",
+          "right": "अम्लीय माध्यम में अर्ध-पचित भोजन (काइम)"
+        },
+        {
+          "left": "छोटी आंत (Small Intestine)",
+          "right": "अधिकांश पोषक तत्वों का अवशोषण"
+        },
+        {
+          "left": "लार ग्रंथि (Salivary Gland)",
+          "right": "स्टार्च का आंशिक पाचन"
+        }
+      ],
+      "correctMapping": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "यकृत पित्त रस बनाता है जो वसा का इमल्सीकरण करता है और आमाशय में भोजन काइम कहलाता है। छोटी आंत में पोषक तत्वों का अवशोषण होता है तथा लार ग्रंथि स्टार्च का पाचन शुरू करती है।",
+      "hint": "पित्त, काइम, अवशोषण और स्टार्च के संबंध को देखें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 6,
+      "type": "single_select",
+      "question": "आमाशय में पाचन के बाद भोजन को किस नाम से जाना जाता है?",
+      "options": [
+        "बोलस (Bolus)",
+        "काइल (Chyle)",
+        "काइम (Chyme)",
+        "पेप्टोन (Peptone)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "आमाशय में जठर रस के साथ मिलने के बाद अर्ध-तरल भोजन काइम (Chyme) कहलाता है। यही मिश्रण आगे ग्रहणी में प्रवेश करता है।",
+      "hint": "यह शब्द मुख के बोलस के बाद की अवस्था को दर्शाता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 7,
+      "type": "single_select",
+      "question": "पचे हुए भोजन में उपस्थित विषाक्त पदार्थों को निष्क्रिय या अवशोषित करने का कार्य कौन करता है?",
+      "options": [
+        "अग्नाशय (Pancreas)",
+        "प्लीहा (Spleen)",
+        "पित्ताशय (Gallbladder)",
+        "यकृत (Liver)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "यकृत (Liver) शरीर की डिटॉक्सिफिकेशन प्रयोगशाला है जो विषाक्त पदार्थों को कम हानिकारक रूप में बदलता है। यह रक्त को छानने में भी मदद करता है।",
+      "hint": "यह मानव शरीर की सबसे बड़ी ग्रंथि है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 8,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "शिशुओं के आमाशय में रेनिन (Rennin) एंजाइम अधिक सक्रिय पाया जाता है।",
+      "reason": "शिशुओं का मुख्य आहार दूध होता है, इसलिए कैसीन प्रोटीन के पाचन के लिए यह आवश्यक है।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 0,
+      "explanation": "कथन और कारण दोनों सत्य हैं क्योंकि दूध आधारित आहार में कैसीन के पाचन हेतु रेनिन (Rennin) की भूमिका होती है। कारण सीधे इस सक्रियता को स्पष्ट करता है।",
+      "hint": "दुग्ध आहार और पाचक एंजाइम के अनुकूलन पर विचार करें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 9,
+      "type": "single_select",
+      "question": "आमाशय में वसा के पाचन की शुरुआत करने वाला एंजाइम कौन-सा है?",
+      "options": [
+        "ट्रिप्सिन (Trypsin)",
+        "एमाइलेज (Amylase)",
+        "गैस्ट्रिक लाइपेज (Gastric Lipase)",
+        "सुक्रोज (Sucrose)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "आमाशय में जठर लाइपेज (Gastric Lipase) वसा के पाचन की प्रारंभिक प्रक्रिया करता है। हालांकि वसा का मुख्य पाचन छोटी आंत में होता है।",
+      "hint": "वसा तोड़ने वाले एंजाइम के साथ आमाशय का विशेषण जोड़ें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 10,
+      "type": "single_select",
+      "question": "मानव लार (Saliva) में मुख्य रूप से कौन-से एंजाइम पाए जाते हैं?",
+      "options": [
+        "केवल पेप्सिन (Pepsin)",
+        "टायलिन (Ptyalin) और लाइसोजाइम (Lysozyme)",
+        "केवल रेनिन (Rennin)",
+        "ट्रिप्सिन (Trypsin) और लाइपेज (Lipase)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "लार में टायलिन (Ptyalin) स्टार्च को पचाता है और लाइसोजाइम (Lysozyme) जीवाणुओं को नष्ट करता है। इस प्रकार यह पाचन व सुरक्षा दोनों करता है।",
+      "hint": "एक एंजाइम शर्करा से जुड़ा है और दूसरा जीवाणु-रोधी है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 11,
+      "type": "single_select",
+      "question": "कड़वे स्वाद की संवेदना जीभ के किस भाग से सबसे अधिक होती है?",
+      "options": [
+        "अग्र भाग (Tip)",
+        "पार्श्व भाग (Sides)",
+        "पश्च भाग (Posterior)",
+        "मध्य भाग (Center)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "जीभ के पश्च भाग (Posterior) पर स्थित स्वाद कलिकाएँ कड़वे स्वाद के प्रति संवेदनशील होती हैं। मीठे स्वाद का अनुभव मुख्यतः अग्र भाग से होता है।",
+      "hint": "यह हिस्सा गले के सबसे निकट होता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 12,
+      "type": "single_select",
+      "question": "भ्रूणावस्था (Embryonic Stage) में लाल रक्त कणिकाओं (RBC) का निर्माण मुख्यतः कहाँ होता है?",
+      "options": [
+        "अस्थि मज्जा (Bone Marrow)",
+        "यकृत (Liver) और प्लीहा (Spleen)",
+        "थाइमस (Thymus)",
+        "वृक्क (Kidney)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "भ्रूणावस्था में लाल रक्त कणिकाओं का निर्माण यकृत (Liver) और प्लीहा (Spleen) में होता है। वयस्कों में यह कार्य मुख्यतः अस्थि मज्जा करती है।",
+      "hint": "जन्म से पहले दो प्रमुख अंग रक्त निर्माण संभालते हैं।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 13,
+      "type": "matching",
+      "question": "एंजाइमों या रसों का उनके मुख्य स्राव स्रोत से सही मिलान कीजिए।",
+      "pairs": [
+        {
+          "left": "पेप्सिन (Pepsin)",
+          "right": "अग्नाशय (Pancreas)"
+        },
+        {
+          "left": "इंसुलिन (Insulin)",
+          "right": "जठर ग्रंथि (Gastric Gland)"
+        },
+        {
+          "left": "पित्त रस (Bile Juice)",
+          "right": "लैंगरहैंस की द्वीपिकाएँ (Islets of Langerhans)"
+        },
+        {
+          "left": "अग्नाशयी लाइपेज (Pancreatic Lipase)",
+          "right": "यकृत (Liver)"
+        }
+      ],
+      "correctMapping": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "explanation": "पेप्सिन जठर ग्रंथि से, इंसुलिन अग्नाशय की लैंगरहैंस द्वीपिकाओं से, पित्त रस यकृत से और अग्नाशयी लाइपेज अग्नाशय से स्रावित होता है।",
+      "hint": "प्रोटीन, हार्मोन, पित्त और वसा के स्रोतों को अलग करें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 14,
+      "type": "single_select",
+      "question": "ब्रूनर ग्रंथियाँ (Brunner's Glands) आहार नाल के किस भाग में पाई जाती हैं?",
+      "options": [
+        "ग्रासनली (Esophagus)",
+        "ग्रहणी (Duodenum)",
+        "इलियम (Ileum)",
+        "कोलन (Colon)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ब्रूनर ग्रंथियाँ (Brunner's Glands) छोटी आंत के प्रथम भाग ग्रहणी (Duodenum) की सब-म्यूकोसा परत में मिलती हैं। ये क्षारीय श्लेष्मा स्रावित करती हैं।",
+      "hint": "यह आमाशय के ठीक बाद का भाग है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 15,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "पित्त रस (Bile Juice) में कोई पाचक एंजाइम नहीं पाया जाता है।",
+      "reason": "पित्त रस का निर्माण पित्ताशय (Gallbladder) में होता है, यकृत में नहीं।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 2,
+      "explanation": "पित्त रस में पाचक एंजाइम न होने का कथन सत्य है, परंतु इसका निर्माण यकृत (Liver) में होता है। पित्ताशय केवल पित्त का संग्रहण करता है।",
+      "hint": "निर्माण और संग्रहण के अंतर को जाँचें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 16,
+      "type": "single_select",
+      "question": "भोजन ग्रसनी (Pharynx) से होते हुए किस मार्ग से आमाशय तक पहुँचता है?",
+      "options": [
+        "श्वास नली (Trachea)",
+        "ग्रासनली (Esophagus)",
+        "वाहिनी (Duct)",
+        "लैक्टियल (Lacteal)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ग्रसनी से भोजन क्रमाकुंचन (Peristalsis) गति द्वारा ग्रासनली (Esophagus) से होते हुए आमाशय में पहुँचता है।",
+      "hint": "यह पेशीय नली भोजन को नीचे धकेलती है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 17,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा एंजाइम आमाशय में स्रावित नहीं होता है?",
+      "options": [
+        "पेप्सिन (Pepsin)",
+        "रेनिन (Rennin)",
+        "अग्नाशयी लाइपेज (Pancreatic Lipase)",
+        "जठर लाइपेज (Gastric Lipase)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "अग्नाशयी लाइपेज (Pancreatic Lipase) अग्नाशय से स्रावित होकर छोटी आंत में कार्य करता है। आमाशय में यह नहीं बनता।",
+      "hint": "इसके नाम में ही एक अन्य ग्रंथि छिपी है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 18,
+      "type": "single_select",
+      "question": "ग्रासनली से भोजन सर्वप्रथम आमाशय के किस भाग में प्रवेश करता है?",
+      "options": [
+        "पाइलोरिक (Pyloric)",
+        "कार्डियक (Cardiac)",
+        "फंडिक (Fundic)",
+        "सीकम (Cecum)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ग्रासनली से भोजन आमाशय के ऊपरी भाग कार्डियक (Cardiac) में प्रवेश करता है। पाइलोरिक भाग नीचे ग्रहणी से जुड़ता है।",
+      "hint": "हृदय के समीप स्थित भाग का नाम याद करें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 19,
+      "type": "single_select",
+      "question": "पित्त रस (Bile) अस्थायी रूप से कहाँ संचित रहता है?",
+      "options": [
+        "यकृत (Liver)",
+        "पित्ताशय (Gallbladder)",
+        "अग्नाशय (Pancreas)",
+        "ग्रहणी (Duodenum)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "यकृत द्वारा निर्मित पित्त पित्ताशय (Gallbladder) में जमा होता है और भोजन आने पर ग्रहणी में छोड़ा जाता है।",
+      "hint": "यह नाशपाती के आकार की छोटी थैली है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 20,
+      "type": "matching",
+      "question": "वर्णकों और रासायनिक यौगिकों का उनके संदर्भ से मिलान कीजिए।",
+      "pairs": [
+        {
+          "left": "बिलीरूबिन व बिलीवर्डिन",
+          "right": "मल में दुर्गंध का कारक"
+        },
+        {
+          "left": "इंडोल व स्कैटोल",
+          "right": "पित्त रस में पाए जाने वाले वर्णक"
+        },
+        {
+          "left": "ग्लाइकोजन (Glycogen)",
+          "right": "जंतुओं का संचित कार्बोहाइड्रेट"
+        },
+        {
+          "left": "लैक्टियल (Lacteal)",
+          "right": "वसा के अवशोषण से जुड़ी लसीका वाहिनी"
+        }
+      ],
+      "correctMapping": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "explanation": "बिलीरूबिन और बिलीवर्डिन पित्त वर्णक हैं, इंडोल व स्कैटोल मल की गंध से जुड़े हैं, ग्लाइकोजन संचित भोजन है तथा लैक्टियल वसा अवशोषण करती है।",
+      "hint": "वर्णक, गंध, संचित ऊर्जा और लसीका वाहिनी का मिलान करें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 21,
+      "type": "single_select",
+      "question": "मुख गुहा में स्टार्च का शर्करा में पाचन किसके द्वारा होता है?",
+      "options": [
+        "टायलिन (Ptyalin)",
+        "पेप्सिन (Pepsin)",
+        "ट्रिप्सिन (Trypsin)",
+        "माल्टेज (Maltase)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "लार में उपस्थित टायलिन (Ptyalin) एंजाइम स्टार्च को माल्टोज जैसी सरल शर्करा में तोड़ने की शुरुआत करता है।",
+      "hint": "यह लार का प्रमुख पाचक एंजाइम है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 22,
+      "type": "single_select",
+      "question": "अधिकतम पोषक तत्व रक्त में मुख्यतः कहाँ से अवशोषित होते हैं?",
+      "options": [
+        "आमाशय (Stomach)",
+        "बड़ी आंत (Large Intestine)",
+        "छोटी आंत (Small Intestine)",
+        "ग्रसनी (Pharynx)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "छोटी आंत (Small Intestine) में रसांकुर (Villi) के कारण सतही क्षेत्रफल बहुत अधिक होता है, जिससे अधिकांश पोषक तत्व अवशोषित होते हैं।",
+      "hint": "यह आहार नाल का सबसे लंबा भाग है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 23,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "यकृत में सर्वाधिक पुनरुदभवन (Regeneration) क्षमता पाई जाती है।",
+      "reason": "यकृत कोशिकाएँ क्षतिग्रस्त होने पर विभाजित होकर ऊतक की भरपाई कर सकती हैं।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 0,
+      "explanation": "यकृत की कोशिकाओं में विभाजन और पुनरुत्पादन की असाधारण क्षमता होती है, जिससे यह क्षति के बाद पुनः आकार प्राप्त कर सकता है।",
+      "hint": "अंग की मरम्मत क्षमता को देखें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 24,
+      "type": "single_select",
+      "question": "आमाशय में भोजन के पाचन के लिए किसकी विशेष आवश्यकता होती है?",
+      "options": [
+        "हार्मोन (Hormones)",
+        "एंजाइम (Enzymes)",
+        "विटामिन (Vitamins)",
+        "खनिज (Minerals)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "जटिल खाद्य अणुओं को सरल रूप में तोड़ने के लिए एंजाइम (Enzymes) जैव-उत्प्रेरक के रूप में अनिवार्य होते हैं।",
+      "hint": "ये प्रोटीन प्रकृति के जैविक उत्प्रेरक हैं।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 25,
+      "type": "single_select",
+      "question": "पेप्सिन (Pepsin) प्रकृति से क्या है?",
+      "options": [
+        "एक एंजाइम (Enzyme)",
+        "एक हार्मोन (Hormone)",
+        "एक विटामिन (Vitamin)",
+        "एक खनिज (Mineral)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "पेप्सिन (Pepsin) एक प्रोटीन-पाचक एंजाइम है जो आमाशय में प्रोटीन को पेप्टोन और प्रोटियोज में तोड़ता है।",
+      "hint": "यह जठर रस का सक्रिय घटक है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 26,
+      "type": "single_select",
+      "question": "पित्त (Bile) किस अंग द्वारा उत्पादित होता है?",
+      "options": [
+        "पित्ताशय (Gallbladder)",
+        "अग्नाशय (Pancreas)",
+        "यकृत (Liver)",
+        "वृक्क (Kidney)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "पित्त का संश्लेषण यकृत (Liver) द्वारा होता है, जबकि पित्ताशय केवल उसका संग्रहण करता है।",
+      "hint": "यह वही अंग है जो ग्लाइकोजन संग्रहीत करता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 27,
+      "type": "single_select",
+      "question": "किसे 'ट्रैफिक पुलिसमैन' (Traffic Policeman) के रूप में जाना जाता है?",
+      "options": [
+        "ग्रसनी (Pharynx)",
+        "एपिग्लॉटिस (Epiglottis)",
+        "यूवुला (Uvula)",
+        "स्फिक्टर (Sphincter)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "एपिग्लॉटिस (Epiglottis) निगलते समय श्वास नली के द्वार को ढककर भोजन को फेफड़ों में जाने से रोकता है।",
+      "hint": "यह उपास्थि से बनी ढक्कननुमा संरचना है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 28,
+      "type": "single_select",
+      "question": "जठर रस (Gastric Juice) का स्रावण कहाँ से होता है?",
+      "options": [
+        "यकृत (Liver)",
+        "अग्नाशय (Pancreas)",
+        "लार ग्रंथि (Salivary Gland)",
+        "आमाशय (Stomach)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "जठर रस आमाशय की भित्ति में स्थित जठर ग्रंथियों से स्रावित होता है, जिसमें HCl, पेप्सिन और श्लेष्मा होते हैं।",
+      "hint": "नाम से ही इसके स्थान का संकेत मिलता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 29,
+      "type": "matching",
+      "question": "आहार नाल के भागों और संबंधित संरचनाओं का सही मिलान कीजिए।",
+      "pairs": [
+        {
+          "left": "इलियम (Ileum)",
+          "right": "बड़ी आंत से जुड़ी अवशेषी संरचना"
+        },
+        {
+          "left": "वर्मीफॉर्म अपेंडिक्स",
+          "right": "छोटी आंत का अंतिम भाग"
+        },
+        {
+          "left": "ग्रहणी (Duodenum)",
+          "right": "पाचन व श्वसन का उभयनिष्ठ मार्ग"
+        },
+        {
+          "left": "ग्रसनी (Pharynx)",
+          "right": "आमाशय के बाद छोटी आंत का प्रथम भाग"
+        }
+      ],
+      "correctMapping": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "explanation": "इलियम छोटी आंत का अंतिम भाग है, अपेंडिक्स सीकम से जुड़ी अवशेषी संरचना है, ग्रहणी आमाशय के बाद आती है और ग्रसनी उभयनिष्ठ मार्ग है।",
+      "hint": "अंतिम, अवशेषी, प्रथम और उभयनिष्ठ को पहचानें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 30,
+      "type": "single_select",
+      "question": "आमाशय में प्रोटीन को पेप्टोन व प्रोटियोज में कौन परिवर्तित करता है?",
+      "options": [
+        "पेप्सिन (Pepsin)",
+        "एमाइलेज (Amylase)",
+        "लाइपेज (Lipase)",
+        "लैक्टेज (Lactase)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "अम्लीय माध्यम में पेप्सिन (Pepsin) प्रोटीन का आंशिक अपघटन करके पेप्टोन और प्रोटियोज बनाता है।",
+      "hint": "यह जठर रस का प्रमुख प्रोटीन-पाचक एंजाइम है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 31,
+      "type": "single_select",
+      "question": "मम्प्स (Mumps) रोग में किस ग्रंथि में सूजन व दर्द होता है?",
+      "options": [
+        "अधोजंभ ग्रंथि (Submandibular)",
+        "पैरोटिड ग्रंथि (Parotid Gland)",
+        "अवध्वनिक ग्रंथि (Sublingual)",
+        "अग्नाशय (Pancreas)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "मम्प्स (गलसुआ) में मुख्यतः पैरोटिड लार ग्रंथि (Parotid Gland) में सूजन व दर्द उत्पन्न होता है।",
+      "hint": "यह कान के नीचे स्थित सबसे बड़ी लार ग्रंथि है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 32,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "छोटी आंत आहार नाल का सबसे लंबा भाग है।",
+      "reason": "छोटी आंत मुख्य रूप से केवल जल का अवशोषण करती है।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 2,
+      "explanation": "छोटी आंत आहार नाल का सबसे लंबा भाग है, परंतु जल का मुख्य अवशोषण बड़ी आंत करती है; छोटी आंत पोषक तत्वों के पाचन व अवशोषण के लिए जानी जाती है।",
+      "hint": "अवशोषण के प्रकार को ध्यान में रखें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 33,
+      "type": "single_select",
+      "question": "निम्नलिखित में से कौन-सा भाग बड़ी आंत (Large Intestine) का नहीं है?",
+      "options": [
+        "सीकम (Cecum)",
+        "कोलन (Colon)",
+        "इलियम (Ileum)",
+        "मलाशय (Rectum)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "इलियम (Ileum) छोटी आंत का हिस्सा है, जबकि सीकम, कोलन और मलाशय बड़ी आंत के भाग हैं।",
+      "hint": "तीन विकल्प बड़ी आंत के क्रम में आते हैं।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 34,
+      "type": "single_select",
+      "question": "स्टार्च को माल्टोज (Maltose) में परिवर्तित करने का कार्य कौन करता है?",
+      "options": [
+        "टायलिन (Ptyalin)",
+        "रेनिन (Rennin)",
+        "पेप्सिन (Pepsin)",
+        "लाइपेज (Lipase)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "लार का एंजाइम टायलिन (Ptyalin) स्टार्च को माल्टोज में बदलता है।",
+      "hint": "यह मुख में सक्रिय होता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 35,
+      "type": "single_select",
+      "question": "वसा का इमल्सीकरण (Emulsification) किसके द्वारा किया जाता है?",
+      "options": [
+        "पित्त रस (Bile Juice)",
+        "जठर रस (Gastric Juice)",
+        "लार (Saliva)",
+        "HCl"
+      ],
+      "correctAnswer": 0,
+      "explanation": "पित्त रस के लवण वसा की बड़ी बूंदों को सूक्ष्म कणों में तोड़ते हैं, जिसे इमल्सीकरण कहते हैं।",
+      "hint": "यह यकृत से जुड़ा तरल है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 36,
+      "type": "single_select",
+      "question": "जंतुओं में संचित भोजन (Reserve Food) किसे कहा जाता है?",
+      "options": [
+        "स्टार्च (Starch)",
+        "सेलुलोज (Cellulose)",
+        "ग्लाइकोजन (Glycogen)",
+        "सुक्रोज (Sucrose)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "जंतुओं में अतिरिक्त ग्लूकोज ग्लाइकोजन (Glycogen) के रूप में यकृत और पेशियों में संचित रहता है।",
+      "hint": "इसे जंतु स्टार्च भी कहा जाता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 37,
+      "type": "single_select",
+      "question": "मानव शरीर की सबसे बड़ी लार ग्रंथि (Salivary Gland) कौन-सी है?",
+      "options": [
+        "पैरोटिड ग्रंथि (Parotid Gland)",
+        "अधोजंभ ग्रंथि (Submandibular)",
+        "अवध्वनिक ग्रंथि (Sublingual)",
+        "लैक्रिमल ग्रंथि (Lacrimal)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "पैरोटिड ग्रंथि (Parotid Gland) आकार में सबसे बड़ी लार ग्रंथि है।",
+      "hint": "यह गलसुआ से संबंधित है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 38,
+      "type": "matching",
+      "question": "पाचन से जुड़ी सामान्य अवधारणाओं का उनके सही विवरण से मिलान कीजिए।",
+      "pairs": [
+        {
+          "left": "फ्लोरोसिस (Fluorosis)",
+          "right": "ग्लूकोज से ग्लाइकोजन बनने की क्रिया"
+        },
+        {
+          "left": "ग्लाइकोजेनेसिस",
+          "right": "अधिक फ्लोराइड से दांतों का क्षय"
+        },
+        {
+          "left": "अग्नाशयी रस (Pancreatic Juice)",
+          "right": "अम्ल स्रावित करने वाली आमाशय कोशिकाएँ"
+        },
+        {
+          "left": "ऑक्सिंटिक कोशिकाएँ",
+          "right": "पूर्ण पाचक रस की संज्ञा"
+        }
+      ],
+      "correctMapping": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "explanation": "फ्लोरोसिस दांतों से जुड़ा है, ग्लाइकोजेनेसिस ग्लाइकोजन संश्लेषण है, अग्नाशयी रस पूर्ण पाचक रस है और ऑक्सिंटिक कोशिकाएँ HCl स्रावित करती हैं।",
+      "hint": "रोग, संश्लेषण, रस और कोशिका का मिलान करें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 39,
+      "type": "single_select",
+      "question": "पाचन तंत्र और श्वसन तंत्र का उभयनिष्ठ (Common) भाग कौन-सा है?",
+      "options": [
+        "ग्रासनली (Esophagus)",
+        "श्वास नली (Trachea)",
+        "ग्रसनी (Pharynx)",
+        "स्वर यंत्र (Larynx)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "ग्रसनी (Pharynx) वायु और भोजन दोनों के लिए साझा मार्ग प्रदान करती है।",
+      "hint": "यह मुख गुहा के पीछे स्थित है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 40,
+      "type": "single_select",
+      "question": "यकृत (Liver) के अध्ययन को विज्ञान की किस शाखा में रखा जाता है?",
+      "options": [
+        "नेफ्रोलॉजी (Nephrology)",
+        "हेपेटोलॉजी (Hepatology)",
+        "कार्डियोलॉजी (Cardiology)",
+        "न्यूरोलॉजी (Neurology)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "यकृत से संबंधित संरचना, रोग व कार्य के अध्ययन को हेपेटोलॉजी (Hepatology) कहते हैं।",
+      "hint": "हेपेटिक शब्द यकृत का पर्याय है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 41,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "अग्नाशयी रस को पूर्ण पाचक रस माना जाता है।",
+      "reason": "इसमें कार्बोहाइड्रेट, प्रोटीन और वसा तीनों को पचाने वाले एंजाइम उपस्थित होते हैं।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 0,
+      "explanation": "अग्नाशयी रस में एमाइलेज, ट्रिप्सिन और लाइपेज जैसे एंजाइम होते हैं, इसलिए इसे पूर्ण पाचक रस कहा जाता है।",
+      "hint": "तीनों मुख्य पोषक तत्वों के पाचन पर ध्यान दें।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 42,
+      "type": "single_select",
+      "question": "इंसुलिन (Insulin) हार्मोन का स्रावण किस ग्रंथि से होता है?",
+      "options": [
+        "अवटु ग्रंथि (Thyroid)",
+        "अग्नाशय (Pancreas)",
+        "अधिवृक्क (Adrenal)",
+        "पीयूष ग्रंथि (Pituitary)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "इंसुलिन अग्नाशय (Pancreas) की बीटा कोशिकाओं से स्रावित होकर रक्त शर्करा को नियंत्रित करता है।",
+      "hint": "यह मिश्रित ग्रंथि है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 43,
+      "type": "single_select",
+      "question": "लार का सामान्य pH मान लगभग कितना होता है?",
+      "options": [
+        "2.0",
+        "6.8",
+        "7.4",
+        "8.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "मानव लार का pH मान सामान्यतः लगभग 6.8 (हल्का अम्लीय) होता है।",
+      "hint": "यह उदासीन 7.0 से थोड़ा कम है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 44,
+      "type": "single_select",
+      "question": "लार मुख्य रूप से किसके पाचन में सहायक होती है?",
+      "options": [
+        "स्टार्च (Starch)",
+        "प्रोटीन (Protein)",
+        "सेलुलोज (Cellulose)",
+        "खनिज (Minerals)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "लार में मौजूद एमाइलेज/टायलिन स्टार्च का आंशिक पाचन मुख में ही शुरू कर देता है।",
+      "hint": "यह एक कार्बोहाइड्रेट है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 45,
+      "type": "single_select",
+      "question": "मानव आमाशय में पाचन में सहायक कौन-सा अम्ल बनता है?",
+      "options": [
+        "सल्फ्यूरिक अम्ल",
+        "नाइट्रिक अम्ल",
+        "हाइड्रोक्लोरिक अम्ल (HCl)",
+        "एसिटिक अम्ल"
+      ],
+      "correctAnswer": 2,
+      "explanation": "आमाशय में हाइड्रोक्लोरिक अम्ल (HCl) बनता है, जो सूक्ष्मजीवों को नष्ट करता है और पाचक एंजाइमों को सक्रिय करता है।",
+      "hint": "इसका रासायनिक सूत्र HCl है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 46,
+      "type": "single_select",
+      "question": "पित्त का प्रमुख कार्य निम्नलिखित में से क्या है?",
+      "options": [
+        "प्रोटीन का अवशोषण",
+        "वसा का इमल्सीकरण",
+        "जल का संग्रहण",
+        "रक्त का थक्का जमाना"
+      ],
+      "correctAnswer": 1,
+      "explanation": "पित्त लवण वसा का इमल्सीकरण करते हैं, जिससे लाइपेज एंजाइम अधिक प्रभावी ढंग से कार्य कर सके।",
+      "hint": "यह लिपिड के पाचन से संबंधित है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 47,
+      "type": "single_select",
+      "question": "कार्बोहाइड्रेट को ग्लाइकोजन के रूप में संग्रहीत करने वाला अंग कौन-सा है?",
+      "options": [
+        "यकृत (Liver)",
+        "आमाशय (Stomach)",
+        "फेफड़े (Lungs)",
+        "हृदय (Heart)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "यकृत (Liver) अतिरिक्त ग्लूकोज को ग्लाइकोजन में बदलकर संग्रहीत करता है।",
+      "hint": "यह उपापचय का प्रमुख केंद्र है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 48,
+      "type": "single_select",
+      "question": "इंसुलिन हार्मोन की खोज का श्रेय किसे दिया जाता है?",
+      "options": [
+        "बैंटिंग और बेस्ट (Banting & Best)",
+        "फ्लेमिंग",
+        "हार्वे",
+        "पाश्चर"
+      ],
+      "correctAnswer": 0,
+      "explanation": "इंसुलिन की खोज में बैंटिंग और बेस्ट (तथा वीडियो संदर्भ में उल्लिखित शोधकर्ताओं) का योगदान महत्वपूर्ण माना जाता है।",
+      "hint": "यह मधुमेह उपचार से जुड़ा हार्मोन है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 49,
+      "type": "assertion_reason",
+      "question": "निम्नलिखित कथन और कारण पर विचार कीजिए।",
+      "assertion": "मनुष्य के मुख में लार ग्रंथियों के तीन जोड़े पाए जाते हैं।",
+      "reason": "लार ग्रंथियाँ केवल रात्रि के समय ही सक्रिय रहती हैं।",
+      "options": [
+        "कथन और कारण दोनों सत्य हैं, और कारण कथन की सही व्याख्या करता है।",
+        "कथन और कारण दोनों सत्य हैं, लेकिन कारण कथन की सही व्याख्या नहीं करता।",
+        "कथन सत्य है, लेकिन कारण असत्य है।",
+        "कथन असत्य है, लेकिन कारण सत्य है।"
+      ],
+      "correctAnswer": 2,
+      "explanation": "मनुष्य में तीन जोड़ी लार ग्रंथियाँ (पैरोटिड, सबमैंडिबुलर और सबलिंगुअल) होती हैं, लेकिन ये दिन-रात निरंतर कार्य करती हैं।",
+      "hint": "ग्रंथियों की संख्या सही है या स्राव का समय।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    },
+    {
+      "id": 50,
+      "type": "single_select",
+      "question": "मानव शरीर का सबसे बड़ा आंतरिक अंग (Internal Organ) कौन-सा है?",
+      "options": [
+        "मस्तिष्क (Brain)",
+        "यकृत (Liver)",
+        "फेफड़ा (Lung)",
+        "गुर्दा (Kidney)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "यकृत (Liver) मानव शरीर का सबसे बड़ा आंतरिक अंग तथा सबसे बड़ी ग्रंथि है।",
+      "hint": "यह उदर गुहा के ऊपरी दाहिने भाग में स्थित होता है।",
+      "difficulty": "Medium",
+      "topic": "पाचन तंत्र (Digestive System)",
+      "reference": ""
+    }
+  ],
+  "aiGeneratedDisclaimer": false,
+  "createdAt": "2027-01-02T02:56:00Z",
+  "updatedAt": "2027-01-02T15:47:43.853Z"
+}
